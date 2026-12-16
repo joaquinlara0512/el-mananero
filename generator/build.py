@@ -12,6 +12,7 @@ import logging
 import os
 import re
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -142,6 +143,10 @@ def generate(today, now_utc) -> dict:
         if use_ai and sec_items:
             pieces = llm.write_section(sec["nombre"], [p for p, _ in sec_items],
                                        medical=(sec["id"] == "medicina"))
+            if not pieces:  # segundo intento tras una pausa (cuota por minuto o servidor ocupado)
+                time.sleep(90)
+                pieces = llm.write_section(sec["nombre"], [p for p, _ in sec_items],
+                                           medical=(sec["id"] == "medicina"))
         for p, slot in sec_items:
             piece = (pieces or {}).get(p["_id"]) or basic_piece(p)
             if p.get("lang") != "es" and not (pieces or {}).get(p["_id"]):

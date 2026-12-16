@@ -127,6 +127,8 @@ def rank_candidates(items: list[dict], slot: dict, used: list[dict], now: dateti
             hits = sum(1 for k in kws if k in text)
             if slot.get("require") and kws and hits == 0:
                 continue
+            if any(x in text for x in slot.get("excluir", [])):
+                continue
             age_h = (now - pub).total_seconds() / 3600 if pub else 30
             score = it["peso"] * (1.0 + 0.35 * min(hits, 4)) * (1.0 - min(age_h, 72) / 110)
             if prefer_spanish and it["lang"] != "es":

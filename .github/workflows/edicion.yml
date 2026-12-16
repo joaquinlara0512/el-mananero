@@ -2,10 +2,11 @@ name: Edición diaria
 
 on:
   schedule:
-    # Hora UTC. 07:17 UTC = 04:17 en Chile (horario de verano) / 03:17 (invierno).
-    - cron: "17 7 * * *"
+    # Hora UTC. 08:23 UTC = 05:23 en Chile (horario de verano) / 04:23 (invierno).
+    # Va justo después del reinicio diario de la cuota gratuita de Gemini (08:00 UTC).
+    - cron: "23 8 * * *"
     # Respaldo: si la primera ejecución falló o se atrasó, vuelve a intentar.
-    - cron: "41 9 * * *"
+    - cron: "41 10 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -28,7 +29,7 @@ concurrency:
 jobs:
   edicion:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 55
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}

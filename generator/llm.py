@@ -80,15 +80,16 @@ def ask_json(system: str, prompt: str):
         tag = f"{provider}:{model}"
         if tag in _dead:
             continue
-        for attempt in range(2):
+        for attempt in range(3):
             try:
                 fn = _gemini if provider == "gemini" else _groq
                 out = _parse_json(fn(model, system, prompt))
                 log.info("IA ok con %s", tag)
+                time.sleep(12)  # respeta el límite de solicitudes por minuto del plan gratuito
                 return out
             except Exception as e:
                 msg = str(e)
-                log.warning("IA falló con %s (intento %d): %s", tag, attempt + 1, msg[:200])
+                log.warning("IA falló con %s (intento %d): %s", tag, attempt + 1, re.sub(r'\s+', ' ', msg)[:400])
                 if msg.startswith(("404", "400", "401", "403")):
                     _dead.add(tag)
                     break
@@ -97,9 +98,9 @@ def ask_json(system: str, prompt: str):
                     if "per day" in msg.lower() or "PerDay" in msg:
                         _dead.add(tag)
                         break
-                    time.sleep(35)
+                    time.sleep(60)
                     continue
-                time.sleep(5)
+                time.sleep(20)
     return None
 
 

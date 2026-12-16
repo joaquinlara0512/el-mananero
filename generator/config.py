@@ -73,6 +73,8 @@ SECTIONS = [
                              "medicamento", "fármaco", "urgencia", "lista de espera", "estudio",
                              "investigación", "seremi", "cesfam", "salud mental"],
                 "require": True,
+                "excluir": ["detenido", "homicidio", "asesin", "matar", "crimen", "robo", "baleado",
+                            "carabineros", "fiscalía", "formalizado", "femicidio", "accidente de tránsito"],
                 "feeds": [
                     {"url": gn("Minsal OR \"salud pública\" Chile"), "lang": "es", "peso": 1.1},
                     {"url": gn("Chile salud hospital OR Fonasa OR ISP OR \"lista de espera\""), "lang": "es"},
