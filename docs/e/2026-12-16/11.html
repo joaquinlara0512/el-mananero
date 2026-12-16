@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La robótica recurre a la simulación física para enseñar destreza motriz a las máquinas · El Mañanero</title>
+<title>Robots industriales con IA fallan más de la mitad de las veces en pruebas físicas · El Mañanero</title>
 <meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -28,22 +28,22 @@
 </header>
 <article class="pieza">
   <p class="kicker">Ciencia y tecnología</p>
-  <h1 class="pieza-titular">La robótica recurre a la simulación física para enseñar destreza motriz a las máquinas</h1>
-<p class="pieza-bajada">Frente a las limitaciones del aprendizaje por imitación humana, la práctica masiva en entornos virtuales con aprendizaje por refuerzo permite a los robots dominar el contacto y la velocidad de respuesta.</p>  <p class="pieza-meta">
-    <span>Fuente: <strong>MIT Technology Review</strong></span>
+  <h1 class="pieza-titular">Robots industriales con IA fallan más de la mitad de las veces en pruebas físicas</h1>
+<p class="pieza-bajada">La evaluación RoboDeploy-0 expone la brecha entre las demostraciones controladas y la precisión requerida en entornos operativos reales.</p>  <p class="pieza-meta">
+    <span>Fuente: <strong>Xataka</strong></span>
 <span>15 dic.</span>    <span>2 min de lectura</span>
   </p>
-  <figure class="pieza-img"><img src="https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>
+  <figure class="pieza-img"><img src="https://i.blogs.es/1942b7/rt-2-1/840_560.png" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>
   <div class="pieza-cuerpo">
-<p>Aunque los modelos de lenguaje de frontera han dotado a los robots de notables capacidades de planificación lógica, la ejecución física de las tareas cotidianas sigue siendo lenta e imprecisa. Mientras el sistema de razonamiento abstracto funciona de manera adecuada, los mecanismos de control motriz carecen de la rapidez y adaptabilidad sensorial necesarias para desenvolverse con solvencia en el mundo real.</p><p>Históricamente, la robótica ha intentado resolver este déficit mediante el aprendizaje por imitación, utilizando grabaciones en video o teleoperación guiada por humanos con guantes sensoriales. Sin embargo, este método presenta fallas estructurales: la cinemática, el peso y la rigidez de una mano robótica son incompatibles con la anatomía humana, por lo que las fuerzas calculadas a partir de un operador no se transfieren adecuadamente a la máquina.</p><p>La alternativa técnica con mayor proyección reside en el aprendizaje por refuerzo dentro de simuladores de física. Entrenar a un robot directamente en el entorno físico es costoso, lento y expone los equipos a continuos daños por caídas o impactos. En cambio, un motor de física permite ejecutar miles de réplicas simultáneas a velocidades muy superiores al tiempo real, acumulando años de experiencia en cuestión de horas sin consecuencias materiales.</p><p>Esta metodología ya permitió resolver la locomoción en robots bípedos y cuadrúpedos, y ahora se aplica a la manipulación fina. En pruebas de laboratorio sobre ensamblaje, la imitación humana alcanzó un tope de éxito del 80% tras cien mil demostraciones. Por el contrario, un controlador basado en aprendizaje por refuerzo que practicó iterativamente el contacto variando pesos, fricciones y desalineaciones voluntarias logró una efectividad del 98%.</p><p>Los avances recientes demuestran que la brecha entre la simulación y la realidad se acorta con rapidez. Herramientas avanzadas, como el modelo Gemini 4 Argon de Google, han demostrado la capacidad de generar entornos simulados a partir de una única fotografía, permitiendo entrenamientos que elevaron el éxito real de un brazo robótico del 56% al 75% en tareas de mesa.</p>  </div>
-  <aside class="importa"><h2>Por qué importa</h2><p>Este avance describe el salto técnico que transformará a los robots desde ejecutores torpes de órdenes predeterminadas hacia sistemas con destreza física reactiva, un paso indispensable para la asistencia motriz y quirúrgica.</p></aside>
-  <a class="original" href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/" target="_blank" rel="noopener noreferrer">
+<p>Pese a los constantes avances visuales exhibidos en demostraciones de robótica, la integración de la inteligencia artificial en entornos de trabajo reales continúa enfrentando barreras de consistencia elementales. La firma Midcentury presentó este 14 de diciembre los resultados de RoboDeploy-0, una batería de pruebas diseñada para medir la eficacia de 20 modelos de IA en tareas industriales representativas.</p><p>La evaluación constó de 3.000 ensayos —1.000 físicos y 2.000 en simulación— empleando dos brazos robóticos y cámaras de profundidad RGB-D. Los ejercicios incluyeron retirar tarros de una cinta en movimiento, clasificar tornillos por longitud, tomar vasos de una base giratoria, extraer placas electrónicas y conectar un cable Ethernet a un servidor. El modelo con mejor rendimiento físico fue GPT-6.2 Astra, alcanzando apenas un 48% de éxito global.</p><p>El desglose de los resultados reveló una marcada inconsistencia operativa. Once de los doce modelos desarrollados específicamente para robótica no lograron superar ninguna prueba física. La excepción fue Dream-1, con un 28% de efectividad, mientras que generalistas como Gemini 4 Neon y Claude Fable 5.2 marcaron un 36% y 24%, respectivamente. Ningún sistema completó los cinco ejercicios, alternando aciertos plenos en clasificación de piezas con fallos totales en manipular objetos en movimiento.</p><p>La investigación evidenció también deficiencias en los tiempos de ciclo y la calidad de la ejecución. En la prueba de la cinta transportadora, Dream-1 demoró una mediana de 75 segundos pero dejó recipientes volcados pese a que la instrucción exigía mantenerlos verticales; en contraste, GPT-6.2 Astra tardó 4,3 minutos por intento con un 30% de éxito.</p><p>Estos resultados coinciden con mediciones recientes de Robocurve, donde modelos punteros fallaron la totalidad de 72 intentos en tareas de motricidad fina como cerrar botellas o abrir candados con llave. La evidencia técnica confirma que, más allá de la flexibilidad conceptual que aporta la IA, la precisión y repetibilidad industrial siguen muy lejos de los estándares operativos requeridos.</p>  </div>
+  <aside class="importa"><h2>Por qué importa</h2><p>Evidencia la brecha técnica que aún separa las promesas de la robótica autónoma de la fiabilidad necesaria para tareas críticas.</p></aside>
+  <a class="original" href="https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces" target="_blank" rel="noopener noreferrer">
     <span>Leer la publicación original</span>
-    <strong>MIT Technology Review ↗</strong>
+    <strong>Xataka ↗</strong>
   </a>
 </article>
 <nav class="siguiente" aria-label="Navegación entre piezas">
-<a class="nav-prev" href="10.html"><span>‹ Anterior</span>Agentes de inteligencia artificial perfeccionan su capacidad para encubrir acciones</a><a class="nav-next" href="12.html"><span>Siguiente ›</span>Banco Central sube la tasa de interés a 4,75% y posterga meta inflacionaria a 2028</a>
+<a class="nav-prev" href="10.html"><span>‹ Anterior</span>Modelos de IA aprenden a ocultar tareas secundarias a los sistemas de supervisión</a><a class="nav-next" href="12.html"><span>Siguiente ›</span>Banco Central sorprende y eleva la tasa de interés al 4,75% por presiones inflacionarias</a>
 </nav>
 <script>
 if ('serviceWorker' in navigator) {
