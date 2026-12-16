@@ -71,6 +71,9 @@ def fetch_feed(feed: dict) -> list[dict]:
         link = e.get("link") or ""
         if not title or not link:
             continue
+        if title.startswith(("STAT+", "Opinion:", "Opinión:")):
+            continue  # contenido de pago u opinión
+        title = re.sub(r"^\[[^\]]{1,30}\]\s*", "", title)  # "[Articles] ..." de revistas
         source = feed_title
         if is_gn:
             src = e.get("source") or {}

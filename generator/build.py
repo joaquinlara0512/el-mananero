@@ -112,7 +112,9 @@ def generate(today, now_utc) -> dict:
             order = [c for c in order if c["link"] not in seen_links]
             # 3) Extraer texto; preferimos piezas con texto suficiente
             good, rest, i = [], [], 0
-            while len(good) < slot["n"] and i < min(len(order), slot["n"] + 18):
+            def diverse_enough():
+                return len({g["source"] for g in good}) >= min(slot["n"], 3)
+            while (len(good) < slot["n"] or not diverse_enough()) and i < min(len(order), slot["n"] + 18):
                 batch = order[i: i + (slot["n"] + 3 if i == 0 else 5)]
                 i += len(batch)
                 for f in sources.extract_many(batch):
@@ -120,7 +122,16 @@ def generate(today, now_utc) -> dict:
                         good.append(f)
                     elif len(f["text"]) >= 150:
                         rest.append(f)
-            picked = (good + rest)[: slot["n"]]
+            # Diversidad: como máximo 1 pieza por medio (2 si el cupo es de 5), salvo que falten.
+            cap = 2 if slot["n"] >= 5 else 1
+            picked, count = [], {}
+            for f in good + rest:
+                if len(picked) < slot["n"] and count.get(f["source"], 0) < cap:
+                    picked.append(f)
+                    count[f["source"]] = count.get(f["source"], 0) + 1
+            for f in good + rest:
+                if len(picked) < slot["n"] and f not in picked:
+                    picked.append(f)
             for p in picked:
                 seen_links.add(p["link"])
                 sec_items.append((p, slot))
