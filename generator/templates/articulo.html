@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}{{ a.titular }} · {{ NOMBRE }}{% endblock %}
+{% block bodyclass %}lectura{% endblock %}
+{% block body %}
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">{{ NOMBRE }}</a>
+  <span class="mini-count">{{ a.n }}/{{ total }}</span>
+</header>
+
+<article class="pieza{% if a.capsula %} pieza-capsula{% endif %}">
+  <p class="kicker">{{ a.seccion_nombre }}{% if a.capsula %} · Cápsula{% endif %}</p>
+  <h1 class="pieza-titular">{{ a.titular }}</h1>
+  {% if a.bajada %}<p class="pieza-bajada">{{ a.bajada }}</p>{% endif %}
+  <p class="pieza-meta">
+    <span>Fuente: <strong>{{ a.fuente }}</strong></span>
+    {% if a.publicado %}<span>{{ a.publicado|fecha_corta }}</span>{% endif %}
+    <span>{{ a|minutos }} min de lectura</span>
+  </p>
+  {% if a.imagen %}
+  <figure class="pieza-img"><img src="{{ a.imagen }}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>
+  {% endif %}
+  <div class="pieza-cuerpo">
+    {% for p in a.cuerpo %}<p>{{ p }}</p>{% endfor %}
+  </div>
+  {% if a.nota %}<p class="pieza-nota">{{ a.nota }}.</p>{% endif %}
+  {% if a.importa %}
+  <aside class="importa"><h2>{% if a.capsula %}Para recordar{% else %}Por qué importa{% endif %}</h2><p>{{ a.importa }}</p></aside>
+  {% endif %}
+  <a class="original" href="{{ a.url }}" target="_blank" rel="noopener noreferrer">
+    <span>Leer la publicación original</span>
+    <strong>{{ a.fuente }} ↗</strong>
+  </a>
+</article>
+
+<nav class="siguiente" aria-label="Navegación entre piezas">
+  {% if prev %}<a class="nav-prev" href="{{ prev.slug }}"><span>‹ Anterior</span>{{ prev.titular }}</a>{% else %}<span></span>{% endif %}
+  {% if next %}<a class="nav-next" href="{{ next.slug }}"><span>Siguiente ›</span>{{ next.titular }}</a>
+  {% else %}<a class="nav-next" href="index.html"><span>Fin de la edición</span>Volver a la portada</a>{% endif %}
+</nav>
+{% endblock %}
+{% block scripts %}
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Archivo · {{ NOMBRE }}{% endblock %}
+{% block bodyclass %}archivo{% endblock %}
+{% block body %}
+<header class="minibar">
+  <a class="back" href="index.html">‹ Hoy</a>
+  <a class="mini-title" href="index.html">{{ NOMBRE }}</a>
+  <span class="mini-count"></span>
+</header>
+<main class="archivo-lista">
+  <h1 class="sec-title">Archivo de ediciones</h1>
+  <ol>
+  {% for e in archivo %}
+    <li><a href="e/{{ e.fecha }}/index.html">
+      <span class="arch-num">N.º {{ e.numero }}</span>
+      <span class="arch-fecha">{{ e.larga }}</span>
+      <span class="arch-lead">{{ e.lead }}</span>
+    </a></li>
+  {% endfor %}
+  </ol>
+</main>
+{% endblock %}

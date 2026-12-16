@@ -1,0 +1,184 @@
+"""Genera la edición del día de EL MAÑANERO.
+
+Uso:  python -m generator.build            # crea la edición de hoy si no existe y renderiza
+      python -m generator.build --force    # la vuelve a generar
+      python -m generator.build --render   # solo vuelve a renderizar el HTML
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import os
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from . import config, llm, render, sources
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+DATA = DOCS / "data"
+
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+log = logging.getLogger("mananero")
+
+
+def paragraphs_from_text(text: str, max_words: int = 380) -> list[str]:
+    paras = [p.strip() for p in re.split(r"\n+", text) if len(p.strip()) > 40]
+    out, words = [], 0
+    for p in paras:
+        out.append(p)
+        words += len(p.split())
+        if words >= max_words:
+            break
+    return out or [text[:1200]]
+
+
+def first_sentence(text: str, limit: int = 260) -> str:
+    text = text.strip()
+    m = re.match(r"(.{40,%d}?[.!?])(\s|$)" % limit, text)
+    return m.group(1) if m else text[:limit].rsplit(" ", 1)[0] + ("…" if len(text) > limit else "")
+
+
+def basic_piece(a: dict) -> dict:
+    body = paragraphs_from_text(a["text"]) if a.get("text") else [a.get("summary") or ""]
+    return {"titular": a["title"], "bajada": first_sentence(a.get("summary") or a.get("text", "")),
+            "cuerpo": body, "importa": None}
+
+
+def to_article(a: dict, piece: dict, section: dict, slot_id: str) -> dict:
+    cuerpo = piece.get("cuerpo") or []
+    if isinstance(cuerpo, str):
+        cuerpo = [p for p in cuerpo.split("\n") if p.strip()]
+    pub = a.get("published")
+    return {
+        "seccion": section["id"],
+        "seccion_nombre": section["nombre"],
+        "cupo": slot_id,
+        "titular": (piece.get("titular") or a["title"]).strip(),
+        "bajada": (piece.get("bajada") or "").strip(),
+        "cuerpo": [c.strip() for c in cuerpo if c and c.strip()],
+        "importa": (piece.get("importa") or None),
+        "fuente": a.get("source") or sources.domain(a["url"]),
+        "url": a.get("url") or a["link"],
+        "titulo_original": a["title"],
+        "imagen": a.get("image"),
+        "publicado": pub.isoformat() if pub else None,
+        "idioma_original": a.get("lang", "es"),
+        "nota": piece.get("nota"),
+    }
+
+
+def generate(today, now_utc) -> dict:
+    use_ai = llm.available()
+    log.info("Modo: %s", "IA (redacción editorial)" if use_ai else "básico (sin claves de IA)")
+
+    # 1) Recolectar candidatos por cupo
+    pools: dict[str, list[dict]] = {}
+    used: list[dict] = []
+    for sec in config.SECTIONS:
+        for slot in sec["slots"]:
+            items = sources.gather(slot["feeds"])
+            cands = sources.rank_candidates(items, slot, used, now_utc, prefer_spanish=not use_ai)
+            for i, c in enumerate(cands):
+                c["_id"] = f"{slot['id']}-{i}"
+            pools[slot["id"]] = cands
+            used += cands[: slot["n"] + 2]
+            log.info("Cupo %-15s %d candidatos", slot["id"], len(cands))
+
+    # 2) Selección (IA si hay; si no, heurística)
+    chosen_ids: dict[str, list[str]] = {}
+    if use_ai:
+        payload = [{"id_cupo": slot["id"], "n": slot["n"], "criterio": slot["criterio"],
+                    "candidatos": [{"id": c["_id"], "titular": c["title"], "fuente": c["source"],
+                                    "resumen": c["summary"][:220]} for c in pools[slot["id"]]]}
+                   for sec in config.SECTIONS for slot in sec["slots"]]
+        sel = llm.select(payload)
+        if isinstance(sel, dict):
+            chosen_ids = {k: [str(x) for x in v] for k, v in sel.items() if isinstance(v, list)}
+
+    seen_links: set[str] = set()
+    articles: list[dict] = []
+    for sec in config.SECTIONS:
+        sec_items: list[tuple[dict, dict]] = []
+        for slot in sec["slots"]:
+            pool = pools[slot["id"]]
+            by_id = {c["_id"]: c for c in pool}
+            order = [by_id[i] for i in chosen_ids.get(slot["id"], []) if i in by_id]
+            order += [c for c in pool if c not in order]  # completa con heurística
+            order = [c for c in order if c["link"] not in seen_links]
+            # 3) Extraer texto; preferimos piezas con texto suficiente
+            fetched = sources.extract_many(order[: slot["n"] + 4])
+            good = [f for f in fetched if len(f["text"]) >= 500]
+            rest = [f for f in fetched if f not in good and len(f["text"]) >= 150]
+            picked = (good + rest)[: slot["n"]]
+            if len(picked) < slot["n"]:
+                more = sources.extract_many(order[slot["n"] + 4: slot["n"] + 10])
+                picked += [f for f in more if len(f["text"]) >= 150][: slot["n"] - len(picked)]
+            for p in picked:
+                seen_links.add(p["link"])
+                sec_items.append((p, slot))
+            log.info("Cupo %-15s elegidas %d/%d", slot["id"], len(picked), slot["n"])
+
+        # 4) Redacción
+        pieces = None
+        if use_ai and sec_items:
+            pieces = llm.write_section(sec["nombre"], [p for p, _ in sec_items],
+                                       medical=(sec["id"] == "medicina"))
+        for p, slot in sec_items:
+            piece = (pieces or {}).get(p["_id"]) or basic_piece(p)
+            if p.get("lang") != "es" and not (pieces or {}).get(p["_id"]):
+                piece["nota"] = "Texto original en inglés"
+            articles.append(to_article(p, piece, sec, slot["id"]))
+
+        if sec["id"] == "cultura":
+            cap = sources.capsula_wikipedia(today)
+            if cap:
+                piece = (llm.write_capsula(cap) if use_ai else None) or {
+                    "titular": cap["title"], "bajada": cap["motivo"],
+                    "cuerpo": paragraphs_from_text(cap["text"], 420), "importa": None}
+                art = to_article(cap, piece, sec, "capsula")
+                art["capsula"] = True
+                art["fuente"] = "Wikipedia en español"
+                articles.append(art)
+
+    return {
+        "fecha": today.isoformat(),
+        "generado": now_utc.isoformat(),
+        "modo": "ia" if use_ai and any(a.get("importa") for a in articles) else "basico",
+        "articulos": articles,
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--render", action="store_true")
+    args = ap.parse_args()
+
+    tz = ZoneInfo(config.TIMEZONE)
+    now_utc = datetime.now(timezone.utc)
+    today = now_utc.astimezone(tz).date()
+    DATA.mkdir(parents=True, exist_ok=True)
+    path = DATA / f"{today.isoformat()}.json"
+
+    force = args.force or os.getenv("FORCE", "").lower() in ("1", "true", "yes")
+    if not args.render and (force or not path.exists()):
+        edition = generate(today, now_utc)
+        n = len(edition["articulos"])
+        log.info("Edición %s: %d/%d piezas", today, n, config.TOTAL)
+        if n < 6:
+            log.error("Muy pocas piezas; no se publica para no reemplazar una edición buena.")
+            sys.exit(1)
+        path.write_text(json.dumps(edition, ensure_ascii=False, indent=1), encoding="utf-8")
+    else:
+        log.info("La edición de %s ya existe; solo se renderiza.", today)
+
+    render.render_all(DOCS)
+
+
+if __name__ == "__main__":
+    main()

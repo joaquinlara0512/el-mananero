@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}{{ NOMBRE }} · {{ fecha }}{% endblock %}
+{% block bodyclass %}portada{% endblock %}
+{% block body %}
+<header class="masthead">
+  <div class="mast-top">
+    <span>Santiago de Chile</span>
+    <span class="mast-ed">Año {{ ROMANOS[(numero - 1) // 365] if numero <= 3650 else '' }} · N.º {{ numero }}</span>
+  </div>
+  <h1 class="mast-title"><a href="{{ root }}index.html">{{ NOMBRE }}</a></h1>
+  <p class="mast-motto">Lo esencial del día, antes del café</p>
+  <div class="mast-bar">
+    <span class="mast-date">{{ fecha }}</span>
+    <span>{{ total }} piezas</span>
+  </div>
+</header>
+
+<nav class="sumario" aria-label="Secciones">
+  {% for s in secciones %}<a href="#{{ s.id }}">{{ s.nombre }}</a>{% endfor %}
+</nav>
+
+<main class="edicion">
+{% for s in secciones %}
+  <section class="seccion seccion-{{ s.id }}" id="{{ s.id }}">
+    <h2 class="sec-title"><span class="sec-num">{{ ROMANOS[loop.index0] }}.</span>{{ s.nombre }}</h2>
+    <div class="sec-grid">
+    {% for a in s['items'] %}
+      {% set lead = loop.first and s.id in ('medicina', 'actualidad', 'ciencia') %}
+      <article class="nota{% if lead %} nota-lead{% endif %}{% if a.capsula %} nota-capsula{% endif %}">
+        <a class="nota-link" href="{{ here }}{{ a.slug }}" data-prefetch>
+          {% if a.capsula %}<p class="kicker">Cápsula de cultura general</p>
+          {% elif a.cupo == 'mundo' %}<p class="kicker">Internacional</p>
+          {% elif a.cupo == 'economia_chile' %}<p class="kicker">Chile</p>
+          {% elif a.cupo == 'economia_mundo' %}<p class="kicker">Mundo</p>
+          {% endif %}
+          {% if lead and a.imagen %}
+          <figure class="nota-img"><img src="{{ a.imagen }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>
+          {% endif %}
+          <h3 class="nota-titular">{{ a.titular }}</h3>
+          {% if a.bajada %}<p class="nota-bajada">{{ a.bajada }}</p>{% endif %}
+          <p class="meta">{{ a.fuente }} <span aria-hidden="true">·</span> {{ a|minutos }} min</p>
+        </a>
+      </article>
+    {% endfor %}
+    </div>
+  </section>
+{% endfor %}
+</main>
+
+<footer class="pie">
+  <p class="pie-orn" aria-hidden="true">❦</p>
+  <p><a href="{{ root }}archivo.html">Archivo de ediciones</a>{% if prev_date %} · <a href="{{ root }}e/{{ prev_date }}/index.html">Edición anterior</a>{% endif %}</p>
+  <p class="pie-small">Edición generada automáticamente{% if ed.modo == 'basico' %} (modo básico: extractos de las fuentes){% endif %}. Cada pieza enlaza a su publicación original.</p>
+</footer>
+{% endblock %}
