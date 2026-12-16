@@ -34,7 +34,7 @@ SECTIONS = [
         "slots": [
             {
                 "id": "medicina",
-                "n": 4,
+                "n": 3,
                 "criterio": (
                     "Investigaciones médicas, ensayos y estudios clínicos, nuevos tratamientos, "
                     "farmacología, aprobaciones regulatorias, guías clínicas y salud pública. "
@@ -60,7 +60,7 @@ SECTIONS = [
             },
             {
                 "id": "medicina_chile",
-                "n": 1,
+                "n": 2,
                 "criterio": (
                     "Medicina y salud EN CHILE: Minsal, ISP, Fonasa, hospitales y clínicas chilenas, "
                     "investigaciones de universidades chilenas, campañas sanitarias, brotes, listas de "
