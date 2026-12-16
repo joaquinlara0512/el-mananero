@@ -48,7 +48,7 @@ def _gemini(model: str, system: str, prompt: str) -> str:
         "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json",
                              "maxOutputTokens": 16000},
     }
-    r = requests.post(url, params={"key": key}, json=body, timeout=180)
+    r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=180)
     if r.status_code >= 400:
         raise RuntimeError(f"{r.status_code} {r.text[:300]}")
     data = r.json()
