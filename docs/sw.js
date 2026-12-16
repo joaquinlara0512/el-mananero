@@ -1,6 +1,6 @@
 /* Service worker de EL MAÑANERO: red primero para páginas (edición fresca),
    caché como respaldo para leer sin conexión. */
-const CACHE = 'mananero-v4';
+const CACHE = 'mananero-v5';
 const CORE = ['./', './index.html', './archivo.html', './assets/style.css?v=3', './manifest.webmanifest',
               './assets/icons/icon-192.png'];
 

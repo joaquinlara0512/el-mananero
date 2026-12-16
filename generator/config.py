@@ -34,7 +34,7 @@ SECTIONS = [
         "slots": [
             {
                 "id": "medicina",
-                "n": 5,
+                "n": 4,
                 "criterio": (
                     "Investigaciones médicas, ensayos y estudios clínicos, nuevos tratamientos, "
                     "farmacología, aprobaciones regulatorias, guías clínicas y salud pública. "
@@ -56,9 +56,32 @@ SECTIONS = [
                     {"url": ELPAIS.format("salud"), "lang": "es"},
                     {"url": GN_HEALTH, "lang": "es"},
                     {"url": gn('"estudio" OR "ensayo clínico" OR "investigadores" salud'), "lang": "es"},
-                    {"url": gn("Minsal OR \"salud pública\" Chile"), "lang": "es"},
                 ],
-            }
+            },
+            {
+                "id": "medicina_chile",
+                "n": 1,
+                "criterio": (
+                    "Medicina y salud EN CHILE: Minsal, ISP, Fonasa, hospitales y clínicas chilenas, "
+                    "investigaciones de universidades chilenas, campañas sanitarias, brotes, listas de "
+                    "espera, políticas de salud y guías clínicas nacionales. Debe ser una noticia "
+                    "chilena, no internacional."
+                ),
+                "keywords": ["salud", "minsal", "hospital", "médic", "paciente", "enfermedad", "vacuna",
+                             " isp", "fonasa", "isapre", "cáncer", "virus", "tratamiento", "cirugía",
+                             "clínica", "sanitari", "epidemi", "brote", "influenza", "covid",
+                             "medicamento", "fármaco", "urgencia", "lista de espera", "estudio",
+                             "investigación", "seremi", "cesfam", "salud mental"],
+                "require": True,
+                "feeds": [
+                    {"url": gn("Minsal OR \"salud pública\" Chile"), "lang": "es", "peso": 1.1},
+                    {"url": gn("Chile salud hospital OR Fonasa OR ISP OR \"lista de espera\""), "lang": "es"},
+                    {"url": gn("Chile estudio OR investigación médicos OR universidad salud"), "lang": "es"},
+                    {"url": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml", "lang": "es"},
+                    {"url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml", "lang": "es"},
+                    {"url": "https://www.theclinic.cl/feed/", "lang": "es"},
+                ],
+            },
         ],
     },
     {

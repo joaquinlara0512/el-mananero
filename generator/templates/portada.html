@@ -30,7 +30,7 @@
         <a class="nota-link" href="{{ here }}{{ a.slug }}" data-prefetch>
           {% if a.capsula %}<p class="kicker">Cápsula de cultura general</p>
           {% elif a.cupo == 'mundo' %}<p class="kicker">Internacional</p>
-          {% elif a.cupo == 'economia_chile' %}<p class="kicker">Chile</p>
+          {% elif a.cupo in ('economia_chile', 'medicina_chile') %}<p class="kicker">Chile</p>
           {% elif a.cupo == 'economia_mundo' %}<p class="kicker">Mundo</p>
           {% endif %}
           {% if lead and a.imagen %}

@@ -123,7 +123,7 @@ def generate(today, now_utc) -> dict:
                     elif len(f["text"]) >= 150:
                         rest.append(f)
             # Diversidad: como máximo 1 pieza por medio (2 si el cupo es de 5), salvo que falten.
-            cap = 2 if slot["n"] >= 5 else 1
+            cap = 2 if slot["n"] >= 4 else 1
             picked, count = [], {}
             for f in good + rest:
                 if len(picked) < slot["n"] and count.get(f["source"], 0) < cap:
