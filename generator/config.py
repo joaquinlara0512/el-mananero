@@ -53,7 +53,6 @@ SECTIONS = [
                     {"url": "https://www.who.int/rss-feeds/news-english.xml", "lang": "en"},
                     {"url": "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss", "lang": "en", "peso": 1.3},
                     {"url": "https://www.thelancet.com/rssfeed/lancet_online.xml", "lang": "en", "peso": 1.3},
-                    {"url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml", "lang": "en"},
                     {"url": ELPAIS.format("salud"), "lang": "es"},
                     {"url": GN_HEALTH, "lang": "es"},
                     {"url": gn('"estudio" OR "ensayo clínico" OR "investigadores" salud'), "lang": "es"},
@@ -75,9 +74,8 @@ SECTIONS = [
                     {"url": GN_TOP_CL, "lang": "es", "peso": 1.2},
                     {"url": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml", "lang": "es"},
                     {"url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml", "lang": "es"},
-                    {"url": "https://www.elmostrador.cl/feed/", "lang": "es"},
+                    {"url": "https://www.theclinic.cl/feed/", "lang": "es"},
                     {"url": "https://www.ciperchile.cl/feed/", "lang": "es", "peso": 1.1},
-                    {"url": "https://www.biobiochile.cl/static/rss/nacional.xml", "lang": "es"},
                 ],
             },
             {
@@ -135,7 +133,6 @@ SECTIONS = [
                              "economía", "inflación", "tasa", "hacienda", "cobre"],
                 "feeds": [
                     {"url": LATERCERA.format("pulso"), "lang": "es", "peso": 1.1},
-                    {"url": "https://www.elmostrador.cl/mercados/feed/", "lang": "es"},
                     {"url": gn("economía Chile OR \"Banco Central\" OR IPC OR Imacec OR desempleo"), "lang": "es"},
                 ],
             },

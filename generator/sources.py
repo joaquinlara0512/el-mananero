@@ -127,9 +127,9 @@ def rank_candidates(items: list[dict], slot: dict, used: list[dict], now: dateti
             age_h = (now - pub).total_seconds() / 3600 if pub else 30
             score = it["peso"] * (1.0 + 0.35 * min(hits, 4)) * (1.0 - min(age_h, 72) / 110)
             if prefer_spanish and it["lang"] != "es":
-                score *= 0.35
+                score *= 0.6
             if it["google_news"]:
-                score *= 0.9
+                score *= 0.7  # enlaces indirectos: más difíciles de leer completos
             it = dict(it, score=round(score, 4))
             out.append(it)
         if len(out) >= slot["n"] * 3:
@@ -156,6 +156,7 @@ def resolve_google_news(url: str) -> str:
         res = gnewsdecoder(url, interval=1)
         if res.get("status") and res.get("decoded_url"):
             return res["decoded_url"]
+        log.info("Google Noticias no decodificado: %s", str(res.get("message"))[:120])
     except Exception as e:
         log.info("No se pudo decodificar enlace de Google Noticias: %s", e)
     return url
@@ -168,6 +169,7 @@ def extract_article(item: dict) -> dict:
     url = resolve_google_news(item["link"])
     item = dict(item, url=url, text="")
     if "news.google.com" in url:
+        item["text"] = item.get("summary", "")
         return item
     try:
         r = session.get(url, timeout=20)
@@ -191,7 +193,9 @@ def extract_article(item: dict) -> dict:
 
 
 def extract_many(items: list[dict]) -> list[dict]:
-    with cf.ThreadPoolExecutor(max_workers=6) as ex:
+    # Google Noticias limita las consultas en paralelo: esos enlaces van de a uno.
+    workers = 2 if any(i["google_news"] for i in items) else 6
+    with cf.ThreadPoolExecutor(max_workers=workers) as ex:
         return list(ex.map(extract_article, items))
 
 

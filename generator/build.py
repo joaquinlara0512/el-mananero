@@ -111,13 +111,16 @@ def generate(today, now_utc) -> dict:
             order += [c for c in pool if c not in order]  # completa con heurística
             order = [c for c in order if c["link"] not in seen_links]
             # 3) Extraer texto; preferimos piezas con texto suficiente
-            fetched = sources.extract_many(order[: slot["n"] + 4])
-            good = [f for f in fetched if len(f["text"]) >= 500]
-            rest = [f for f in fetched if f not in good and len(f["text"]) >= 150]
+            good, rest, i = [], [], 0
+            while len(good) < slot["n"] and i < min(len(order), slot["n"] + 18):
+                batch = order[i: i + (slot["n"] + 3 if i == 0 else 5)]
+                i += len(batch)
+                for f in sources.extract_many(batch):
+                    if len(f["text"]) >= 500:
+                        good.append(f)
+                    elif len(f["text"]) >= 150:
+                        rest.append(f)
             picked = (good + rest)[: slot["n"]]
-            if len(picked) < slot["n"]:
-                more = sources.extract_many(order[slot["n"] + 4: slot["n"] + 10])
-                picked += [f for f in more if len(f["text"]) >= 150][: slot["n"] - len(picked)]
             for p in picked:
                 seen_links.add(p["link"])
                 sec_items.append((p, slot))
