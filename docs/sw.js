@@ -1,6 +1,6 @@
 /* Service worker de EL MAÑANERO: red primero para páginas (edición fresca),
    caché como respaldo para leer sin conexión. */
-const CACHE = 'mananero-v3';
+const CACHE = 'mananero-v4';
 const CORE = ['./', './index.html', './archivo.html', './assets/style.css?v=3', './manifest.webmanifest',
               './assets/icons/icon-192.png'];
 
@@ -25,7 +25,7 @@ self.addEventListener('fetch', e => {
   if (!sameOrigin && !isFont) return;           // imágenes externas: directo a la red
   const isPage = req.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('.json');
   if (isPage) {
-    e.respondWith(fetch(req).then(res => {
+    e.respondWith(fetch(req, { cache: 'no-cache' }).then(res => {
       const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res;
     }).catch(() => caches.match(req).then(r => r || caches.match('./index.html'))));
   } else {
