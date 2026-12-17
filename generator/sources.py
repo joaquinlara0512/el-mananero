@@ -38,8 +38,21 @@ def domain(url: str) -> str:
     return host[4:] if host.startswith("www.") else host
 
 
-def similar(a: str, b: str) -> float:
-    return SequenceMatcher(None, a.lower(), b.lower()).ratio()
+_COMUNES = {"El", "La", "Los", "Las", "Un", "Una", "En", "Por", "Con", "Del", "Chile", "Chilean",
+            "The", "A", "An", "In", "De", "Al", "Tras", "Gobierno", "Estados", "Unidos", "EE.", "UU."}
+
+
+def _nombres(t: str) -> set[str]:
+    return {w.strip(".,:;«»\"'()¿?¡!") for w in t.split()
+            if w[:1].isupper() and len(w) > 2} - _COMUNES
+
+
+def similar(a: str, b: str, nombres: bool = False) -> float:
+    """Parecido entre titulares: texto casi igual o, con nombres=True, mismos nombres propios."""
+    ratio = SequenceMatcher(None, a.lower(), b.lower()).ratio()
+    if nombres and len(_nombres(a) & _nombres(b)) >= 2:
+        return max(ratio, 0.9)
+    return ratio
 
 
 # ---------------------------------------------------------------- feeds
@@ -143,8 +156,10 @@ def rank_candidates(items: list[dict], slot: dict, used: list[dict], now: dateti
 
     unique: list[dict] = []
     for it in out:
-        if any(it["link"] == u["link"] or similar(it["title"], u["title"]) > 0.72
-               for u in unique + used):
+        if any(it["link"] == u["link"] or similar(it["title"], u["title"], nombres=True) > 0.72
+               for u in unique):
+            continue
+        if any(it["link"] == u["link"] or similar(it["title"], u["title"]) > 0.72 for u in used):
             continue
         unique.append(it)
         if len(unique) >= limit:
