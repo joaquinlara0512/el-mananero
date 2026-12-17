@@ -2,11 +2,15 @@ name: Edición diaria
 
 on:
   schedule:
-    # Hora UTC. 08:23 UTC = 05:23 en Chile (horario de verano) / 04:23 (invierno).
-    # Va justo después del reinicio diario de la cuota gratuita de Gemini (08:00 UTC).
+    # Hora UTC. GitHub puede atrasar las tareas programadas, así que hay varios intentos:
+    # el primero que corre genera la edición y los demás solo verifican que ya existe.
+    # 08:23 UTC = 05:23 en Chile (verano) / 04:23 (invierno), tras el reinicio de la cuota de Gemini.
     - cron: "23 8 * * *"
-    # Respaldo: si la primera ejecución falló o se atrasó, vuelve a intentar.
-    - cron: "41 10 * * *"
+    - cron: "53 8 * * *"
+    - cron: "37 9 * * *"
+    - cron: "19 10 * * *"
+    - cron: "7 11 * * *"
+    - cron: "43 12 * * *"
   workflow_dispatch:
     inputs:
       force:
