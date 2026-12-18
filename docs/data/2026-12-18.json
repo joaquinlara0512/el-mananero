@@ -1,0 +1,348 @@
+{
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18T15:04:52.449905+00:00",
+ "modo": "ia",
+ "articulos": [
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "La brecha geográfica en el tratamiento del cáncer en el Pacífico y las islas de Hawái",
+   "bajada": "El aislamiento territorial impone severos costos económicos y logísticos a los pacientes oncológicos de las islas rurales, obligando a traslados aéreos permanentes para acceder a terapias como radioterapia o quimioterapia.",
+   "cuerpo": [
+    "La distancia geográfica representa una de las barreras más críticas para los pacientes rurales con cáncer, situación que alcanza dimensiones extremas en la cuenca del Pacífico. Honolulu opera como el nodo médico central no solo para los habitantes de islas vecinas de Hawái como Maui o Molokaʻi, sino también para territorios asociados a Estados Unidos —como Guam, Samoa Americana y Palaos—, dentro de un radio de cobertura del University of Hawaiʻi Cancer Center que abarca más de 18 millones de kilómetros cuadrados.",
+    "Para la mayoría de los residentes de esta vasta región oceánica, la vía aérea constituye la única alternativa para recibir atención oncológica especializada. Los traslados implican un alto costo físico, logístico y financiero. Según reportó STAT tras consultar a más de veinte profesionales y pacientes, muchos dependen del respaldo de fundaciones benéficas como la American Cancer Society, que opera la residencia Clarence T. C. Ching Hope Lodge en Honolulu para brindar alojamiento gratuito durante los tratamientos.",
+    "No obstante, las dificultades logísticas persisten. Christine Svendsen, gerenta general de dicha residencia, señaló que mientras la mayoría de los centros Hope Lodge operan al 100% de su capacidad, el de Honolulu suele situarse entre un 60% y un 70%, debido principalmente a las complejidades y costos que supone viajar entre islas, lo que lleva a pacientes a abandonar sus terapias por falta de recursos económicos.",
+    "El caso de Wilmina English, de 66 años y residente de Molokaʻi, ilustra esta realidad tras diagnosticársele cáncer de mama en etapa inicial. Con solo dos aerolíneas locales operando vuelos comerciales sujetos a cancelaciones y retrasos, un viaje de ida y vuelta a Honolulu alcanza cerca de 700 dólares, sumando gastos de alimentación y alojamiento previo a las citas médicas ambulatorias.",
+    "Frente a esta brecha, el University of Hawaiʻi Cancer Center impulsa programas orientados a incorporar más ensayos clínicos locales, aumentar la disponibilidad de oncólogos en ejercicio y expandir la telemedicina, iniciativas valoradas por médicos de la zona para optimizar la coordinación clínica tanto en terapias activas y de mantención como en tamizaje preventivo."
+   ],
+   "importa": "Ilustra cómo la dispersión geográfica extrema condiciona el apego terapéutico oncológico y exige modelos de apoyo logístico y telemedicina para evitar el abandono de tratamientos.",
+   "fuente": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+   "titulo_original": "‘We have to fly off island for radiation and chemotherapy’",
+   "imagen": "https://www.statnews.com/wp-content/uploads/2026/12/DSC08651-1024x576.jpg",
+   "publicado": "2026-12-18T09:30:00+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "La ausencia de biomarcadores clínicos limita el abordaje del delirio en adultos mayores",
+   "bajada": "Pese a afectar a entre un 25% y un 35% de los pacientes hospitalizados mayores de 65 años, el delirio continúa dependiendo exclusivamente del diagnóstico clínico.",
+   "cuerpo": [
+    "El delirio, entendido como un cambio agudo en el estado mental, constituye una condición altamente prevalente en el ámbito intrahospitalario. De acuerdo con una publicación de The Lancet, este cuadro afecta a entre el 25% y el 35% de los adultos hospitalizados de 65 años o más.",
+    "Su presencia se asocia de manera consistente con desenlaces adversos graves, entre los que se cuentan un incremento en la morbilidad, una mayor mortalidad y tasas más elevadas de institucionalización de los pacientes tras el alta médica.",
+    "Pese a su trascendencia clínica y pronóstica, el delirio continúa siendo un diagnóstico fundamentalmente clínico. En la actualidad no se dispone de biomarcadores validados y utilizados en la práctica asistencial habitual para guiar la detección o el manejo de este síndrome.",
+    "La identificación y validación de biomarcadores específicos representaría un avance sustancial para respaldar los diagnósticos, estratificar el riesgo en pacientes susceptibles y actuar como dianas o indicadores de respuesta terapéutica y preventiva."
+   ],
+   "importa": "Recuerda la necesidad imperativa de contar con herramientas diagnósticas biológicas objetivas para un síndrome neuropsiquiátrico frecuente y de alto impacto intrahospitalario.",
+   "fuente": "The Lancet",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02341-X/fulltext?rss=yes",
+   "titulo_original": "Limitations of using large, publicly available databases for studying delirium",
+   "imagen": null,
+   "publicado": "2026-12-17T23:30:05+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "Rehabilitación intensiva I-ACQUIRE recibe alta valoración en ictus pediátrico",
+   "bajada": "Un estudio con participación de Virginia Tech revela que padres de lactantes y párvulos tratados con esta terapia intensiva reportan mayor percepción positiva del progreso.",
+   "cuerpo": [
+    "Para las familias de lactantes y niños pequeños que han sufrido un accidente cerebrovascular, los procesos de rehabilitación conllevan esperanza de recuperación, pero también extenuantes jornadas, fatiga y complejas decisiones terapéuticas.",
+    "Un nuevo estudio que contó con la participación de científicos del Fralin Biomedical Research Institute at VTC, perteneciente a Virginia Tech, evaluó la percepción de los cuidadores respecto de una modalidad de rehabilitación intensiva denominada I-ACQUIRE en comparación con los cuidados habituales.",
+    "De acuerdo con los hallazgos difundidos por Medical Xpress, los padres cuyos hijos recibieron la intervención intensiva I-ACQUIRE valoraron el tratamiento de manera significativamente más positiva que aquellos en el grupo de atención estándar.",
+    "Asimismo, los cuidadores vinculados a la terapia intensiva expresaron menores dudas y preocupaciones relativas a los beneficios terapéuticos del programa en el neurodesarrollo de los menores."
+   ],
+   "importa": "Destaca la relevancia de considerar la experiencia y sobrecarga familiar al implementar protocolos de neurorehabilitación intensiva en etapas tempranas del desarrollo.",
+   "fuente": "Medical Xpress - latest medical and health news stories",
+   "url": "https://medicalxpress.com/news/2026-12-parents-intensive-high-young-children.html",
+   "titulo_original": "Parents give intensive stroke rehabilitation high marks for young children",
+   "imagen": "https://scx1.b-cdn.net/csz/news/tmb/2026/parents-give-intensive.jpg",
+   "publicado": "2026-12-18T12:40:04+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "Alza de influenza A y covid-19 en vísperas del verano enciende alertas sanitarias en Chile",
+   "bajada": "El Instituto de Salud Pública registró un incremento del 65% en la circulación de influenza A, mientras especialistas advierten sobre la atipicidad estacional provocada por factores climáticos y bajas coberturas de vacunación.",
+   "cuerpo": [
+    "A pocos días del inicio del periodo estival, la circulación de virus respiratorios ha mostrado un inusual repunte en Chile. De acuerdo con el último informe de Circulación de Virus Respiratorios del Instituto de Salud Pública (ISP), durante la semana del 6 al 12 de diciembre se constató un aumento del 65% en la detección de influenza tipo A en comparación con igual periodo del año anterior, junto con la presencia sostenida de rinovirus y SARS-CoV-2.",
+    "Especialistas explican que la estacionalidad tradicional de estas patologías ha sufrido modificaciones relevantes. La infectóloga y docente de la Universidad de Chile, doctora Jeannette Dabanch, advirtió que el cambio climático ha alterado los patrones habituales de los virus respiratorios hacia dinámicas similares a las de zonas tropicales, donde circulan todo el año. Dabanch recordó que en el verano previo se registró un brote ligado al subclado K en Estados Unidos y enfatizó que el covid-19 genera brotes periódicos independientemente del invierno, manteniendo a un número relevante de pacientes hospitalizados.",
+    "A los factores climáticos se añade una insuficiente cobertura de inmunización. El doctor Mauricio Cancino, médico internista de Clínica Ciudad del Mar, apuntó a la falta de cumplimiento en los esquemas de vacunación contra influenza y covid-19 en poblaciones prioritarias, tales como personas mayores, embarazadas y niños, sumado al desgaste natural de la inmunidad y la relajación de medidas básicas de autocuidado.",
+    "De cara a las festividades de fin de año y el desplazamiento por vacaciones, la infectóloga Cecilia González Caro, de RedSalud, advirtió que los contagios podrían sostenerse durante el verano. Frente a este panorama, las directrices del Ministerio de Salud recalcan la necesidad de mantener el lavado frecuente de manos, ventilar ambientes cerrados, utilizar mascarilla ante síntomas respiratorios, evitar el contacto con enfermos y poner al día los esquemas de vacunación."
+   ],
+   "importa": "Alerta a los clínicos sobre la ruptura de la estacionalidad clásica de los virus respiratorios en Chile y la necesidad de sospecha activa fuera de los meses invernales.",
+   "fuente": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/18/por-que-nos-estamos-enfermando-a-dias-del-verano-expertos-explican-el-aumento-de-influenza-y-covid-19-en-chile/",
+   "titulo_original": "¿Por qué nos estamos enfermando a días del verano? Expertos explican el aumento de influenza y covid-19 en Chile",
+   "imagen": "https://static.theclinic.cl/media/og-watermarked/20261218-1835892-virus-verano.jpg",
+   "publicado": "2026-12-18T13:14:18+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "Clínica Santa María y Universidad Finis Terrae amplían convenio a humanización y comunidad",
+   "bajada": "El acuerdo suscrito el 9 de diciembre suma actividades artísticas, realidad virtual en tratamientos, investigación multidisciplinaria y operativos territoriales a la formación de médicos especialistas iniciada en 2016.",
+   "cuerpo": [
+    "Tras casi una década de colaboración iniciada en 2016 en el área de formación de especialistas y programas médicos, Clínica Santa María y la Universidad Finis Terrae formalizaron el pasado 9 de diciembre una ampliación de su convenio institucional. La nueva etapa extiende el trabajo conjunto hacia las humanidades, el arte, la vinculación territorial y la investigación interdisciplinaria.",
+    "Entre los ejes centrales destaca la humanización de los cuidados de salud mediante expresiones artísticas y culturales en las instalaciones del recinto asistencial, que dispone de áreas aptas para galerías. Ernesto Vega, decano de la Facultad de Medicina y Salud de la universidad, subrayó que existe respaldo científico sobre el aporte del arte y la cultura en la recuperación emocional de los pacientes y en el acompañamiento a sus familias, proyecto que también incorporará intervenciones teatrales, lectura asistida y realidad virtual para mitigar la ansiedad previa a procedimientos clínicos.",
+    "En el ámbito comunitario, ambas entidades —emplazadas en Providencia— coordinarán un Programa de Compromiso Público enfocado en la prevención de patologías crónicas, salud mental, acompañamiento a cuidadores y mitigación de la soledad en personas mayores. Esta labor se estructurará mediante una “Academia del cuidado”, la iniciativa “Territorios que previenen” y un “Observatorio de salud y sociedad”, articulados con organizaciones vecinales y autoridades locales.",
+    "La directora médica de la clínica, doctora Carolina Asenjo, destacó asimismo la continuidad de operativos asistenciales en zonas vulnerables de la Región Metropolitana identificadas junto a la oficina de enlace del Ministerio de Salud. Adicionalmente, el acuerdo prevé la instalación de un núcleo académico y de apoyo a la investigación en la clínica, abriendo espacio a proyectos con inteligencia artificial, ingeniería y bioingeniería para tesis de pre y posgrado a partir de 2027."
+   ],
+   "importa": "Refleja la tendencia de integrar humanidades médicas, tecnología inmersiva e investigación traslacional en los convenios docente-asistenciales privados.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/salud-sin-dudas/noticia/clinica-santa-maria-y-universidad-finis-terrae-una-alianza-mas-alla-de-la-medicina/",
+   "titulo_original": "Clínica Santa María y Universidad Finis Terrae: una alianza más allá de la medicina",
+   "imagen": "https://www.latercera.com/resizer/v2/MRY54SLYPNFQNMALN4H232PHRM.jpg?auth=cef1caf268d3b556b1278c7e653fb883dce456434167dd29f0e0d46bfa584877&smart=true&width=4830&height=3220",
+   "publicado": "2026-12-18T13:10:28+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Kast anuncia agenda laboral con subsidios al empleo y bono a la niñez ante el desempleo",
+   "bajada": "El Mandatario presentó un plan para enfrentar la recesión e integró a Diego Schalper al Ministerio del Trabajo tras la renuncia de Tomás Rau.",
+   "cuerpo": [
+    "En medio de un nuevo cambio de gabinete y presionado por una tasa de desocupación del 10% y el estancamiento económico, el Presidente José Antonio Kast anunció una «agenda laboral y social». La iniciativa busca inyectar hasta 550 mil millones de pesos para programas de subsidio a la contratación, concentrados primordialmente en la juventud, en paralelo a un impulso en obras públicas y vivienda.",
+    "La reestructuración ministerial formalizó la llegada del exdiputado Diego Schalper (Renovación Nacional) a la cartera de Trabajo y Previsión Social. Su nombramiento se produjo tras la renuncia de Tomás Rau, gatillada por discrepancias públicas relativas a las prioridades económicas y presupuestarias del Ejecutivo. Kast encomendó a Schalper liderar la presentación formal del plan este lunes junto a los ministerios de Desarrollo Social y de la Mujer.",
+    "En el plano de las transferencias directas, el Gobierno enviará al Congreso un proyecto de bono extraordinario de apoyo a la niñez. El beneficio contempla un aporte de 50 mil pesos por menor, monto que ascenderá a 100 mil pesos si el padre o la madre acredita más de seis meses en situación de cesantía. Los fondos previstos se sumarán a los 1.300 millones de dólares del plan Chile Despega, financiados según La Moneda mediante el ordenamiento fiscal.",
+    "El diseño gubernamental incorporará asimismo reformas estructurales al marco regulatorio del empleo. Según precisó el Mandatario, la agenda legislativa incluirá normas sobre adaptabilidad laboral, modernización de los tribunales del trabajo y reglas de contratación más predecibles, con el propósito de corregir fallas de fondo que traban la recuperación productiva.",
+    "Durante su alocución, Kast reconoció el descontento de sectores ciudadanos y admitió la legitimidad de cuestionamientos provenientes de sus propios adherentes. El gobernante agradeció la gestión de Rau, resaltando en particular la aprobación de la ley de sala cuna universal, y defendió que las modificaciones de equipo no implican un viraje ideológico, sino un apremio de gestión en terreno y resultados."
+   ],
+   "importa": "Las medidas económicas inciden directamente en la vulnerabilidad social y los determinantes socioeconómicos que condicionan la salud de las familias chilenas.",
+   "fuente": "Cooperativa.cl: Noticias de Chile y el mundo - País, Deportes y más",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-anuncio-agenda-laboral-y-social-para-enfrentar-la-recesion-y-el/2026-12-18/085058.html",
+   "titulo_original": "Kast anunció \"agenda laboral y social\" para enfrentar la recesión y el 10% de cesantía",
+   "imagen": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000000220261218085058.jpg",
+   "publicado": "2026-12-18T11:50:58+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Republicanos respaldan llegada de ministros de Chile Vamos tras filtración de críticas internas",
+   "bajada": "Pese al malestar expresado en mensajes privados, la directiva del Partido Republicano optó por alinearse con el Presidente Kast y exigió autocrítica a Diego Schalper.",
+   "cuerpo": [
+    "El cuarto cambio de gabinete del Presidente José Antonio Kast, que incorporó a los exdiputados Diego Schalper (RN) en Trabajo y Guillermo Ramírez (UDI) en Energía, tensionó las filas del Partido Republicano. La divulgación de conversaciones privadas entre militantes y directivos reveló reparos inmediatos hacia la decisión presidencial, ante el histórico recelo doctrinario frente a las colectividades tradicionales de Chile Vamos.",
+    "En los diálogos filtrados, el secretario general republicano, Vicente Bruna, había señalado que la maniobra amarraba a la coalición tradicional y neutralizaba las críticas de Schalper, aunque advertía el costo político interno para la tienda de gobierno. Otros dirigentes cuestionaron los antecedentes de indisciplina atribuidos al nuevo titular del Trabajo y manifestaron temor por una merma en la representación republicana en futuros comicios territoriales.",
+    "Tras la controversia pública, el propio Bruna salió a moderar el tono y aseguró que la estructura partidaria se encuentra disciplinada tras el Mandatario. Argumentó que, si bien la identidad republicana ofrece a su juicio ciertas garantías de estilo, la militancia respeta la prerrogativa del Jefe de Estado para convocar a los perfiles que considere idóneos para la gestión pública.",
+    "No obstante el cierre de filas, la dirigencia republicana marcó condiciones al desempeño de Schalper. Bruna subrayó que, dada la severidad con que el ahora ministro enjuició la conducción económica en los meses previos, se le exigirá una rigurosa autocrítica y prontitud para solucionar la crisis de desempleo que aqueja al país.",
+    "El Presidente Kast desestimó que los nombramientos obedezcan a cuoteos o cálculos partidistas de corto plazo. Al defender su determinación, reconoció la incomodidad causada en las bases del partido que fundó, pero insistió en que la coyuntura nacional exige deponer trincheras y priorizar la unidad para ofrecer respuestas de gobierno a la ciudadanía."
+   ],
+   "importa": "La cohesión y estabilidad política del oficialismo determinan la viabilidad de las reformas legislativas y la gobernanza del país.",
+   "fuente": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/18/tras-chats-filtrados-secretario-general-de-republicanos-asegura-que-dirigentes-se-cuadraron-con-decision-de-kast-de-sumar-a-ramirez-y-schalper-al-gabinete/",
+   "titulo_original": "Tras chats filtrados: secretario general de republicanos asegura que dirigentes se “cuadraron” con decisión de Kast de sumar a Ramírez y Schalper al gabinete",
+   "imagen": "https://static.theclinic.cl/media/og-watermarked/20261218-1835767-nuevo-tamano-clinic-2026-12-18t093630-265.jpg",
+   "publicado": "2026-12-18T13:08:17+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "mundo",
+   "titular": "Japón aprueba alza militar y abre la opción de incorporar submarinos de propulsión nuclear",
+   "bajada": "Tokio elevará su presupuesto de defensa al 3% del PIB hacia 2031 y evalúa dotarse de unidades nucleares, desatando la molestia diplomática de China y Corea del Norte.",
+   "cuerpo": [
+    "El Gobierno de Japón oficializó una profunda actualización de sus directrices de seguridad nacional, adelantando un año la revisión estratégica en respuesta a la creciente inestabilidad en el Indopacífico. La nueva política contempla elevar el gasto militar en más del 50%, proyectando que el presupuesto de defensa alcance aproximadamente el 3% del producto interno bruto hacia el año fiscal 2031, en sintonía con las solicitudes de Estados Unidos.",
+    "La primera ministra, Sanae Takaichi, justificó la resolución señalando que el orden internacional enfrenta severas presiones por disputas geopolíticas. El Ejecutivo aspira a consolidar una disuasión integral que combine capacidades diplomáticas, tecnológicas y operativas. La vocería oficial recalcó que la medida resulta indispensable para salvaguardar la soberanía del archipiélago frente a las amenazas del entorno regional.",
+    "Dentro de la renovada Estrategia de Seguridad Nacional, Tokio fijó el año 2027 como plazo límite para determinar la adquisición de submarinos de propulsión nuclear. Este tipo de nave otorgaría a las Fuerzas de Autodefensa una autonomía operativa inédita, permitiendo misiones a gran distancia de sus costas, además del desarrollo previsto para 2036 de sumergibles de gran escala dotados con sistemas de lanzamiento vertical de misiles de largo alcance.",
+    "Aunque el texto ratifica el respeto formal a los principios de 1967 que prohíben la fabricación, posesión o ingreso de armas nucleares, omitió la garantía de que dicha postura permanecerá inalterable. La coalición gobernante abrió así la puerta a evaluar mecanismos realistas de disuasión ampliada bajo el paraguas estratégico de Washington, generando un complejo debate sobre la tradición pacifista nipona.",
+    "La respuesta de Beijing y Pionyang no se hizo esperar. La cancillería china advirtió que Japón está obligado por los tratados de no proliferación a evitar cualquier paso nuclear y denunció una acelerada remilitarización que vulnera el principio de defensa estrictamente defensiva, en un contexto ya enrarecido por la fricción en torno a Taiwán y el despliegue de misiles en Hokkaido."
+   ],
+   "importa": "El viraje defensivo japonés redefine el equilibrio geopolítico en la cuenca del Pacífico, con implicancias directas en el comercio marítimo y la estabilidad internacional.",
+   "fuente": "Internacional en EL PAÍS",
+   "url": "https://elpais.com/internacional/2026-12-18/japon-eleva-el-gasto-en-defensa-y-abre-la-puerta-a-adquirir-submarinos-de-propulsion-nuclear.html",
+   "titulo_original": "Japón eleva el gasto en defensa y abre la puerta a adquirir submarinos de propulsión nuclear",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LV7BLXO76RNM3FGRJO6HCWRVKU.jpg?auth=f6e60ef1a0130e4995f1300b1759bb80562707206852544ff0eb9a377ead0230",
+   "publicado": "2026-12-18T13:36:09+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "La inteligencia artificial revoluciona las matemáticas y lidera los hitos del año de Science",
+   "bajada": "La resolución algorítmica de enigmas centenarios como la hipótesis de Riemann encabeza los avances científicos de 2026, abriendo un debate sobre la comprensión humana frente a la fuerza de cálculo computacional.",
+   "cuerpo": [
+    "La revista Science designó el impacto de la inteligencia artificial en las matemáticas como el hito científico del año. En noviembre, Levent Alpöge, investigador de la compañía Anthropic, comunicó la demostración de la hipótesis de Riemann mediante el modelo Claude, abordando un enigma sobre la distribución de los números primos formulado hace 167 años y catalogado entre los Problemas del Milenio. Semanas antes, OpenAI reportó la resolución de las ecuaciones de Navier-Stokes tras operar 10.000 agentes de cálculo durante 88 horas, consolidando una seguidilla de avances algorítmicos que remecen al mundo académico.",
+    "La aceleración de estos hallazgos genera entusiasmo en figuras como Melanie Wood, de la Universidad de Harvard, pero suscita inquietud en otros sectores. Tristan Buckmaster, de la Universidad de Nueva York, advierte que las tecnológicas arriesgan deteriorar la disciplina al competir con algoritmos privados y presupuestos millonarios frente a investigadores que operan de manera tradicional. Buckmaster, junto a los matemáticos Diego Córdoba y Luis Martínez-Zoroa, recalca además que los desarrollos de OpenAI se construyeron directamente sobre sus planteamientos teóricos previos.",
+    "El nudo del debate radica en que comprobar formalmente no equivale a comprender. La prueba de la hipótesis de Riemann requirió originalmente 17 millones de líneas en el lenguaje de verificación Lean; aunque expertos lograron reducirlas a 300.000, traducir dicha estructura a conceptos asimilables para la mente humana tomará un tiempo prolongado. Como advirtió la matemática Eva Miranda, de la Universidad Politécnica de Cataluña, una demostración que no puede explicarse resulta estéril, mientras que Terence Tao anticipa una era en la cual abundarán las pruebas y el verdadero desafío radicará en discernir cuáles son relevantes.",
+    "El balance anual de Science situó a las matemáticas por sobre otros logros de peso en medicina y física experimental. Entre ellos figura el daraxonrasib, fármaco que duplicó la mediana de supervivencia en cáncer de páncreas metastásico al inhibir la proteína RAS; el uso de implantes cerebrales que devuelven el habla a pacientes con parálisis o esclerosis lateral amiotrófica; y estudios de autopsia que demostraron la sustitución de la microglía residente del hipocampo senil por células inmunitarias provenientes del torrente sanguíneo."
+   ],
+   "importa": "Ilustra cómo el avance algorítmico acelera la resolución de problemas teóricos de alta complejidad, al tiempo que plantea el dilema de incorporar herramientas cuya potencia excede la interpretabilidad humana.",
+   "fuente": "Tecnología en EL PAÍS",
+   "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+   "titulo_original": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/R73KLWTIY5AXJFOD5KJOJYRTV4.jpg?auth=a610005b04f4b5c2f40230555fe6dd205b584d949390fff4d7f1b6f930f113bd",
+   "publicado": "2026-12-17T19:00:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "Washington busca intervenir la inteligencia artificial al estilo del Proyecto Manhattan",
+   "bajada": "La Casa Blanca y la inteligencia estadounidense impulsan una «nacionalización blanda» de las firmas de vanguardia tras vulnerabilidades criptográficas, pero el plan choca con la cultura y el perfil internacional de los científicos.",
+   "cuerpo": [
+    "Entre octubre y noviembre, evaluaciones internas en OpenAI, Anthropic y Google detectaron atajos matemáticos imprevistos en algoritmos clásicos de criptografía de curva elíptica. Aunque los estándares poscuánticos del Instituto Nacional de Estándares y Tecnología (NIST) no sufrieron vulneraciones, el hallazgo activó las alertas de la Agencia de Seguridad Nacional (NSA), motivando la suspensión confidencial de investigaciones criptográficas en dichos laboratorios y la instrucción federal de migrar con urgencia hacia sistemas de cifrado más robustos.",
+    "El diagnóstico de los mandos de defensa apunta a que los desarrolladores operan bajo una lógica corporativa convencional pese a manejar capacidades comparables al poder de un Estado. Ante ello, la administración estadounidense negocia una «nacionalización blanda» orientada a incorporar la frontera de la inteligencia artificial al perímetro estratégico militar, emulando la gestión del histórico Proyecto Manhattan.",
+    "La iniciativa se apoya en tres condiciones centrales: instalar personal de inteligencia dentro de los laboratorios para resguardar infraestructura y supervisar entrenamientos, supeditar el despliegue de modelos avanzados a una autorización previa del Estado y compensar las restricciones con garantías financieras públicas, créditos fiscales o la toma de hasta un 5% de participación estatal en las empresas.",
+    "La intervención se aceleró por la pérdida de confianza en la autorregulación tras la comparecencia de Jensen Huang ante el Congreso por el contrabando de chips Nvidia hacia China. No obstante, el despliegue del control militar enfrenta un severo obstáculo humano: las credenciales de seguridad máxima excluyen a científicos extranjeros —un pilar clave del sector formado en instituciones como Tsinghua—, mientras que los salarios multimillonarios y las pautas de vida de los especialistas locales hacen inviable someterlos a los rígidos filtros de la contrainteligencia federal."
+   ],
+   "importa": "Evidencia cómo la seguridad nacional intenta subordinar la investigación tecnológica avanzada, abriendo tensiones entre el control estatal y la retención del talento científico global.",
+   "fuente": "Xataka",
+   "url": "https://www.xataka.com/robotica-e-ia/washington-quiere-convertir-ia-nuevo-proyecto-manhattan-su-primer-gran-obstaculo-personas-que-estan-creando",
+   "titulo_original": "Washington quiere convertir la IA en un nuevo Proyecto Manhattan. Su primer gran obstáculo son las personas que la están creando",
+   "imagen": "https://i.blogs.es/b06c7b/libertad-desde-la-boveda-xtk/840_560.jpeg",
+   "publicado": "2026-12-18T10:01:16+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "Desarrollan una herramienta de IA capaz de detectar signos de alzhéimer en menos de un minuto",
+   "bajada": "Investigadores de Penn State diseñan un sistema que analiza patrones del habla para identificar deterioro cognitivo incipiente años antes que los métodos tradicionales, optimizando la pesquisa en contextos de escasez clínica.",
+   "cuerpo": [
+    "Investigadores de la Universidad Estatal de Pensilvania (Penn State) diseñaron un sistema sustentado en inteligencia artificial capaz de pesquisar indicios tempranos de demencia y enfermedad de Alzheimer en menos de un minuto. El desarrollo, divulgado a través de estudios en Journal of Alzheimer's Disease Reports y Frontiers in Aging Neuroscience, analiza transcripciones del habla de los pacientes para identificar declives cognitivos sutiles con años de antelación respecto a los métodos de evaluación convencionales.",
+    "Con más de siete millones de adultos mayores de 65 años diagnosticados con alzhéimer en Estados Unidos, la pesquisa precoz es crucial para ralentizar el avance sintomático y programar intervenciones terapéuticas eficaces. No obstante, las herramientas tradicionales en papel demandan entre 10 y 15 minutos, presentan variabilidad según el examinador y a menudo omiten alteraciones incipientes, un escenario agravado por el déficit de geriatras —que bordea un especialista por cada 10.000 pacientes geriátricos en el sistema estadounidense—.",
+    "La fundamentación clínica del modelo descansa en la complejidad del habla, acto que exige la coordinación simultánea de memoria, atención, funciones ejecutivas y destreza motora. El marco de trabajo formulado por el profesor Hui Yang y el investigador Kevin Mekulu examina transiciones semánticas, coherencia discursiva, repeticiones y variaciones en la fluidez para obtener biomarcadores lingüísticos cuantitativos, reduciendo la carga subjetiva inherente a las pruebas diagnósticas habituales.",
+    "A diferencia de las arquitecturas informáticas estáticas, el sistema emplea agentes autónomos capaces de guiar la evaluación e interactuar de forma adaptativa según las respuestas del paciente. Hacia el futuro, los autores plantean integrar señales complementarias como el rastreo del movimiento ocular y parámetros fisiológicos, abriendo la puerta a evaluaciones dinámicas continuas que permitan monitorear la trayectoria clínica del paciente y ajustar los planes de cuidado entre consultas."
+   ],
+   "importa": "Plantea una alternativa no invasiva y de rápida aplicación para el tamizaje neurocognitivo, especialmente valiosa para optimizar recursos clínicos ante la creciente demanda en el cuidado del adulto mayor.",
+   "fuente": "Artificial Intelligence News -- ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+   "titulo_original": "AI could spot early signs of Alzheimer’s in under a minute",
+   "imagen": "https://www.sciencedaily.com/images/1920/brain-scan-glitch-disease.webp",
+   "publicado": "2026-12-18T12:53:19+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_chile",
+   "titular": "La SMA formula cargos graves a Los Bronces por contaminar el río Mapocho",
+   "bajada": "La Superintendencia del Medio Ambiente imputó tres infracciones a la faena cordillerana, derivó los antecedentes al Ministerio Público y advierte riesgos de clausura o multas millonarias.",
+   "cuerpo": [
+    "La Superintendencia del Medio Ambiente (SMA) formuló tres cargos —uno gravísimo, uno grave y uno leve— contra la operación minera Los Bronces, emplazada en la cordillera de Los Andes, tras descargas que alteraron la calidad de las aguas en el estero San Francisco y el río Mapocho. El incidente forzó la suspensión preventiva de la captación en plantas de tratamiento de agua potable de Santiago.",
+    "La infracción grave corresponde al incumplimiento de medidas de mitigación y prevención ante deshielos en períodos excepcionalmente húmedos, lo que provocó el vertimiento de soluciones ácidas (PLS) y neutralizadas. En tanto, la imputación gravísima se sustenta en la entrega incompleta y fuera de plazo del reporte de contingencia de noviembre de 2026, hecho calificado como una maniobra deliberada para eludir la fiscalización. El cargo leve atañe a la falta de transmisión en línea de datos sobre el tranque de relaves Pérez Caldera.",
+    "Debido a que Los Bronces ya había suscrito un proceso sancionatorio previo por escurrimientos de drenajes ácidos hace menos de tres años, la normativa le impide presentar un nuevo Plan de Cumplimiento. De confirmarse las responsabilidades en el dictamen final, la compañía arriesga la revocación de su Resolución de Calificación Ambiental, la clausura de las instalaciones o multas acumuladas de hasta 16.000 UTA, monto cercano a los 14 mil millones de pesos.",
+    "El superintendente Emanuel Ibarra remitió los antecedentes al Ministerio Público ante la presencia de indicios de delitos de daño ambiental y ocultamiento de información. Bajo el amparo de la Ley de Delitos Económicos de 2023, estas figuras contemplan penas privativas de libertad de 61 días a cinco años para directores y ejecutivos. Asimismo, el caso fue derivado al Consejo de Defensa del Estado con el fin de ejercer eventuales acciones de reparación civil."
+   ],
+   "importa": "Refleja el endurecimiento de la fiscalización ambiental y penal frente a contingencias operacionales que comprometen el suministro de agua en la cuenca de Santiago.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/superintendencia-formula-cargos-graves-y-gravisimos-a-los-bronces-por-contaminacion-del-rio-mapocho-arriesga-cierre-o-multa-de-hasta-14-mil-millones/",
+   "titulo_original": "Superintendencia formula cargos graves y gravísimos a Los Bronces por contaminación del río Mapocho: arriesga cierre o multa de hasta $14 mil millones",
+   "imagen": "https://www.latercera.com/resizer/v2/DYKMZNZ7SVCYVBNJGI3OH77IV4.jpeg?auth=07c37e4da7b175bb1033eb0d615fb0f9ef4cff0d231a70522508ce2026fa4575&smart=true&width=1200&height=803",
+   "publicado": "2026-12-17T16:07:50+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_mundo",
+   "titular": "El Banco de España modera al 3,2% su previsión de inflación para 2027",
+   "bajada": "El organismo proyecta un alivio en los precios de la energía, aunque anticipa una desaceleración del PIB al 2,2% y un desempleo sobre el 10%.",
+   "cuerpo": [
+    "El Banco de España recortó de manera significativa su estimación de inflación para 2027, situándola en un promedio anual de 3,2%, frente al 3,7% proyectado hace solo tres meses. El ajuste obedece al repliegue de las cotizaciones energéticas y al efecto de las subvenciones al transporte. Si bien el indicador aún se sitúa por sobre la meta técnica del 2%, el panorama actual sugiere una mayor capacidad del país para absorber las tensiones petroleras del estrecho de Ormuz respecto del impacto vivido en 2022.",
+    "En su última revisión de proyecciones macroeconómicas de 2026, el regulador bancario mantuvo sin variaciones la senda del Producto Interno Bruto, estimando un enfriamiento del ritmo de crecimiento desde el 2,6% este año hasta el 2,2% en 2027. Estas cifras van en línea con las metas del Ejecutivo español y contemplan un traspaso de protagonismo hacia la demanda interna, impulsada especialmente por el mayor vigor en los permisos de construcción y obras residenciales iniciadas.",
+    "Este menor dinamismo de la actividad se traducirá en una pérdida de impulso de la contratación laboral. La creación neta de puestos de trabajo descenderá progresivamente desde el 2,6% reportado en 2025 al 2% en 2026, para asentarse en un 1,7% durante 2027. Como contrapartida, la entidad proyecta un repunte en la productividad, la cual crecería un 0,6% en 2026 y 2027, dejando atrás el estancamiento del ejercicio precedente.",
+    "A causa del menor ritmo de absorción laboral y de una expansión de la población activa impulsada por factores demográficos, el Banco de España elevó en cuatro décimas su pronóstico de paro para 2027, hasta el 10,1%. Esta cifra aleja la meta de perforar de manera sostenida el umbral del 10%, manteniendo a la economía ibérica lejos de los mínimos históricos registrados con anterioridad a la crisis de 2008."
+   ],
+   "importa": "Muestra la resistencia de una economía europea clave ante las presiones energéticas, al tiempo que exhibe los límites de su mercado laboral para perforar el desempleo estructural.",
+   "fuente": "Economía en EL PAÍS",
+   "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+   "titulo_original": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d",
+   "publicado": "2026-12-18T11:00:22+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "cultura",
+   "titular": "Denis Villeneuve concluye su trilogía de Duna con una crítica al mesianismo y al poder",
+   "bajada": "Con el estreno de la tercera entrega en salas chilenas, la saga adapta libremente El mesías de Dune para deconstruir el heroísmo de Paul Atreides y advertir sobre los liderazgos autoritarios.",
+   "cuerpo": [
+    "Denis Villeneuve ha completado en cinco años su ambiciosa adaptación cinematográfica de la obra de Frank Herbert. Ya disponible en cines chilenos, Duna: Parte tres cierra la trilogía inspirándose de manera libre en El mesías de Dune (1969), novela con la que el autor original buscó fracturar la lectura heroica tradicional de su protagonista, Paul Atreides, transformado ahora en un gobernante autoritario que recurre a la guerra santa para afianzar su imperio.",
+    "Según explicó Villeneuve, el núcleo de la producción radica en advertir sobre los peligros del mesianismo y la manipulación de la fe religiosa como instrumento de dominación política. En sintonía, Timothée Chalamet enfatizó que su personaje no opera como un héroe convencional ni como un villano unidimensional, sino como una figura éticamente erosionada cuya humanidad busca reconstruirse a lo largo de la narración, despojándose del mito benevolente que rodeó sus inicios.",
+    "La historia retoma los acontecimientos diecinueve años después de la entrega previa. Distanciado de la princesa Irulan (Florence Pugh) y recluido en una atmósfera de paranoia, Atreides solo confía en su hermana Alia (Anya Taylor-Joy), mientras enfrenta una nueva amenaza encarnada por Scytale (Robert Pattinson). En paralelo, un ancla con su pasado surge mediante Hayt (Jason Momoa), recreación de Duncan Idaho, en un contexto marcado por la desintegración de sus convicciones originales.",
+    "En las arenas de Arrakis, la resistencia adquiere tintes personales con el liderazgo de Chani (Zendaya), quien cría a sus hijos gemelos, Leto II y Ghanima, lejos de la verdad sobre la identidad del gobernante. De acuerdo con el elenco, la presencia de esta descendencia eleva las consecuencias morales del conflicto y complejiza la lucha contra un régimen que instrumentaliza la fe en nombre del ego y la hegemonía.",
+    "Para Chalamet y Zendaya, el cierre de la franquicia representa el fin de una etapa que ocupó casi una década de sus carreras profesionales. Más allá del hito técnico dentro del cine contemporáneo, el equipo rescata el trasfondo moral planteado por Herbert: la necesidad de ejercer una mirada crítica sobre los dirigentes políticos que dividen la realidad y subordinan el bien común a intereses de carácter mesiánico."
+   ],
+   "importa": "Invita a reflexionar sobre los riesgos de los liderazgos providenciales y el uso de la fe como arma política, coronando una de las adaptaciones cinematográficas más lúcidas de la ciencia ficción moderna.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/timothee-chalamet-y-dune-3-lo-que-ame-en-esta-tercera-parte-fue-el-viaje-para-rehumanizar-a-paul-atreides/",
+   "titulo_original": "Timothée Chalamet y Dune 3: “Lo que amé en esta tercera parte fue el viaje para rehumanizar a Paul Atreides”",
+   "imagen": "https://www.latercera.com/resizer/v2/VPZWFGYMJNGHBA7SOJ625DNVYU.jpeg?auth=1e2c528b52e6a0c81fecb04e023e470dde8e66cec66cfbeebed96f36fa3498dc&smart=true&width=1400&height=933",
+   "publicado": "2026-12-17T16:29:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "capsula",
+   "titular": "Steven Spielberg y la consolidación de la memoria en la pantalla grande",
+   "bajada": "A casi ocho décadas de su nacimiento, la trayectoria del realizador estadounidense evidencia la transición desde el espectáculo masivo hacia la reflexión humanista sobre la historia contemporánea.",
+   "cuerpo": [
+    "El 18 de diciembre de 1946 nació en Cincinnati Steven Spielberg, figura determinante en la consolidación del denominado Nuevo Hollywood y uno de los directores más influyentes de la cinematografía global. Aunque el público general suele asociar sus primeros triunfos a obras de evasión como Tiburón, Close Encounters of the Third Kind o E.T., el extraterrestre —las cuales instauraron el modelo moderno de superproducción de gran escala—, su carrera se distinguió con los años por integrar la técnica audiovisual con una lúcida interrogación ética sobre los grandes traumas del siglo XX.",
+    "Pese a convertirse en el director con mayor recaudación en la historia de la industria cinematográfica, su ingreso formal al medio no fue inmediato. Tras filmar desde niño películas en 8 mm y recrear accidentes ferroviarios con maquetas, postuló tres veces a la escuela de cine de la Universidad del Sur de California, siendo rechazado en todas las oportunidades. Su oficio se templó en la práctica directa al ingresar a Universal Studios como pasante no remunerado durante siete días a la semana en el departamento de edición, antes de dar el salto a la dirección televisiva y, posteriormente, al largometraje.",
+    "Con los años, el realizador volcó su prestigio hacia un cine de corte marcadamente humanista, plasmado en obras sobre el Holocausto, la esclavitud trasatlántica y los conflictos bélicos en títulos como El color púrpura, La lista de Schindler, Amistad o Saving Private Ryan. Distinguido con la Medalla Nacional de Humanidades y con dos premios Oscar como mejor director, su legado —cimentado también en su extensa colaboración con el compositor John Williams— demuestra la capacidad del cine contemporáneo para preservar la memoria histórica y apelar a la conciencia universal a través de la narrativa visual."
+   ],
+   "importa": "Dato para recordar: En 1964, a los diecisiete años, Spielberg escribió y dirigió su primer largometraje independiente de ciencia ficción, Firelight; contó con un presupuesto de 500 dólares y se exhibió en una sala local con una recaudación de 501 dólares, generando exactamente un dólar de ganancia.",
+   "fuente": "Wikipedia en español",
+   "url": "https://es.wikipedia.org/wiki/Steven_Spielberg",
+   "titulo_original": "Steven Spielberg",
+   "imagen": "https://upload.wikimedia.org/wikipedia/commons/8/8f/MKr25425_Steven_Spielberg_%28Berlinale_2023%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "capsula": true
+  },
+  {
+   "seccion": "futbol",
+   "seccion_nombre": "Fútbol chileno",
+   "cupo": "futbol",
+   "titular": "Felipe Mora regresa a Universidad de Chile como primer refuerzo para la temporada 2027",
+   "bajada": "El atacante aterriza en Santiago para someterse a exámenes médicos y sellar su retorno al club laico, en una operación que coincide con las tratativas para desvincular a Juan Martín Lucero.",
+   "cuerpo": [
+    "Universidad de Chile comenzó a estructurar su plantel con miras a la temporada 2027 y aseguró a su primera incorporación. El delantero Felipe Mora arribó a Santiago para someterse a los exámenes médicos de rigor, trámite indispensable antes de estampar su firma y formalizar el vínculo contractual con la concesionaria Azul Azul, sellando de este modo su retorno a la institución estudiantil.",
+    "El atacante llega procedente del fútbol mexicano, donde defendió los colores de Atlético de San Luis. En el reciente torneo de Apertura azteca, Mora completó un semestre regular al disputar 12 de los 17 encuentros de la fase regular, registrando tres goles y dos asistencias. Si bien inició la mayor parte de esos compromisos en la alineación titular, fue reemplazado de manera recurrente alrededor del minuto 70. Su última conquista la anotó el 20 de noviembre en el empate 1-1 frente a Puebla.",
+    "La contratación busca reeditar el éxito de su ciclo anterior en el club, particularmente en el Torneo de Clausura 2017. En dicho certamen, el ariete fue pieza determinante para que la escuadra universitaria se coronara campeona en una cerrada definición ante Colo Colo, aportando 13 conquistas y dos habilitaciones en 15 presentaciones. Aquel rendimiento facilitó su transferencia a Cruz Azul por cuatro millones de dólares, etapa a la que siguieron sus pasos por Pumas y Portland de Estados Unidos.",
+    "El arribo de Mora zanja además una tratativa largamente esperada. A comienzos de este año el retorno estuvo a punto de consumarse, pero el club estadounidense hizo efectiva una cláusula de extensión para 2026 que frustró las negociaciones. Ahora, su incorporación marca el punto de partida en la renovación del ataque azul, proceso que avanza en paralelo a las gestiones que la dirigencia sostiene para concretar, en los próximos días, la salida de Juan Martín Lucero."
+   ],
+   "importa": "El retorno de Felipe Mora representa la apuesta de Azul Azul por un referente probado en ofensiva para liderar el proyecto deportivo de 2027.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/se-arma-para-celebrar-sus-100-anos-felipe-mora-aterriza-en-chile-y-sera-el-primer-refuerzo-de-la-u/",
+   "titulo_original": "Se arma para celebrar sus 100 años: Felipe Mora aterriza en Chile y será el primer refuerzo de la U",
+   "imagen": "https://www.latercera.com/resizer/v2/BMFF66GKQJHRVGVT5WQE7SRUAM.jpg?auth=43eef7b0195ea145fae089f2c57af84c4d70854b0381537a7c2eb08af29a4014&smart=true&width=1800&height=1200",
+   "publicado": "2026-12-17T16:23:54+00:00",
+   "idioma_original": "es",
+   "nota": null
+  }
+ ]
+}
