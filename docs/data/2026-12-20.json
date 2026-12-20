@@ -1,0 +1,348 @@
+{
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20T14:37:07.043675+00:00",
+ "modo": "ia",
+ "articulos": [
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "Modelo predictivo optimiza la dosificación de hierro en mujeres",
+   "bajada": "Un algoritmo de aprendizaje automático calcula la eficiencia individual de absorción intestinal para evitar sobrecargas y efectos adversos.",
+   "cuerpo": [
+    "Un equipo de investigadores diseñó un modelo de aprendizaje automático capaz de predecir la eficiencia con la que el organismo femenino absorbe el hierro. La herramienta busca personalizar las pautas de suplementación desde el inicio del tratamiento, dejando atrás los esquemas estandarizados.",
+    "El objetivo clínico es doble: identificar de forma oportuna a las pacientes que precisan dosis más elevadas para reponer sus depósitos y evitar concentraciones excesivas en quienes metabolizan el mineral con mayor facilidad, reduciendo así la incidencia de efectos secundarios gastrointestinales.",
+    "En un estudio preliminar de tamaño reducido, aquellas mujeres clasificadas por el algoritmo con un perfil de absorción eficiente recibieron la mitad de la dosis diaria habitual prescrita al resto de las participantes. Al término del seguimiento, no se observaron diferencias estadísticamente significativas en la recuperación de sus depósitos de hierro.",
+    "Pese a los resultados promisorios, los autores advierten que se trata de una cohorte pequeña, por lo que se requieren ensayos clínicos a mayor escala antes de validar la adopción sistemática de este algoritmo en la práctica médica ambulatoria."
+   ],
+   "importa": "Permite proyectar esquemas de reposición de hierro adaptados a la fisiología individual, reduciendo la intolerancia digestiva y mejorando la adherencia terapéutica.",
+   "fuente": "Medical Xpress - latest medical and health news stories",
+   "url": "https://medicalxpress.com/news/2026-12-tailor-iron-deficiency-treatment-women.html",
+   "titulo_original": "New research could help tailor iron deficiency treatment to women's individual needs",
+   "imagen": "https://scx1.b-cdn.net/csz/news/tmb/2026/woman-taking-a-pill.jpg",
+   "publicado": "2026-12-19T13:00:10+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "La diversidad genética global optimiza el diagnóstico de patologías raras por IA",
+   "bajada": "Sistemas computacionales entrenados solo en cohortes occidentales pierden precisión al evaluar pacientes de otros orígenes ancestrales.",
+   "cuerpo": [
+    "Las plataformas de inteligencia artificial aplicadas al diagnóstico de enfermedades genéticas raras presentan sesgos relevantes si su entrenamiento se restringe a poblaciones de origen europeo u occidental, según demostró un consorcio científico internacional.",
+    "El estudio, en el que participaron especialistas del Hospital Universitario de Bonn, la Universidad de Bonn y el Hospital Universitario de Colonia, comprobó que la falta de diversidad en los datos de referencia compromete de manera directa la exactitud diagnóstica en personas con otros antecedentes ancestrales.",
+    "Para subsanar esta limitación, el equipo evaluó modelos alimentados con bases de datos globales más representativas, logrando un incremento sustancial en el rendimiento y la sensibilidad de las herramientas algorítmicas frente a mutaciones complejas.",
+    "Los investigadores enfatizan que la equidad en el acceso a la medicina de precisión requiere incorporar cohortes multiétnicas desde las fases tempranas del desarrollo de software clínico, previniendo disparidades diagnósticas."
+   ],
+   "importa": "Evidencia la necesidad de exigir modelos diagnósticos entrenados con genomas diversos para evitar errores en poblaciones no caucásicas.",
+   "fuente": "Medical Xpress - latest medical and health news stories",
+   "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+   "titulo_original": "Global patient data helps AI spot rare genetic disorders more accurately",
+   "imagen": "https://scx1.b-cdn.net/csz/news/tmb/2026/global-patient-data-he.jpg",
+   "publicado": "2026-12-19T19:00:08+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "Desarrollan linfocitos T de banco capaces de atacar tumores sólidos por tres vías",
+   "bajada": "La terapia celular experimental busca sortear la heterogeneidad molecular que facilita la evasión tumoral en neoplasias sólidas.",
+   "cuerpo": [
+    "Científicos del Centro de Investigación de Células Madre Broad de la Universidad de California en Los Ángeles (UCLA) desarrollaron una terapia experimental basada en células T de disponibilidad inmediata («off-the-shelf») diseñadas para reconocer el cáncer mediante tres mecanismos moleculares diferenciados.",
+    "La plataforma fue concebida para abordar uno de los mayores obstáculos en la oncología de tumores sólidos: la marcada heterogeneidad celular intratumoral, fenómeno que permite a ciertos clones carentes del antígeno diana evadir los tratamientos monoclonales o celulares convencionales.",
+    "Al dotar a los linfocitos T con un triple sistema de reconocimiento, el diseño busca reducir drásticamente el escape inmunitario y consolidar respuestas citotóxicas más duraderas y homogéneas dentro del microambiente tumoral.",
+    "El trabajo, publicado en la revista científica Proceedings of the National Academy of Sciences (PNAS), constituye una prueba de concepto en etapa preclínica, cuyos perfiles de seguridad y eficacia deberán ser evaluados en futuros ensayos en humanos."
+   ],
+   "importa": "Abre la ruta hacia inmunoterapias celulares alogénicas y multivalentes capaces de neutralizar la evasión antagónica de los tumores sólidos.",
+   "fuente": "Medical Xpress - latest medical and health news stories",
+   "url": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html",
+   "titulo_original": "Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways",
+   "imagen": "https://scx1.b-cdn.net/csz/news/tmb/2025/t-cell.jpg",
+   "publicado": "2026-12-19T16:40:01+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "La baja densidad ósea vertebral se asocia a un deterioro cognitivo acelerado",
+   "bajada": "Un estudio de Johns Hopkins en más de 700 pacientes vincula la debilidad esquelética con lesiones tempranas en la sustancia blanca cerebral.",
+   "cuerpo": [
+    "Un equipo de investigadores de la Facultad de Medicina de la Universidad Johns Hopkins descubrió que una menor densidad mineral ósea a nivel vertebral se asocia con una declinación cognitiva global más acelerada y con una mayor progresión de lesiones microestructurales en la sustancia blanca cerebral asociadas a la edad.",
+    "El trabajo, publicado en la revista Radiology de la Sociedad Radiológica de Norteamérica (RSNA), corresponde a un análisis secundario longitudinal sobre la cohorte del Multi-Ethnic Study of Atherosclerosis (MESA). Mediante un algoritmo de aprendizaje profundo desarrollado por el profesor Shadpour Demehri, se calculó la densidad mineral ósea volumétrica (vBMD) de las vértebras torácicas en 2.086 tomografías computarizadas de tórax sin contraste. La cohorte final analizada comprendió a 715 participantes que disponían además de resonancias magnéticas cerebrales multimodales y baterías neuropsicológicas, con seguimiento longitudinal en más de 400 casos.",
+    "Los análisis de neuroimagen revelaron que los valores reducidos de vBMD basal se correlacionaron con una acumulación significativa de hiperintensidades de sustancia blanca en el cuerpo calloso —estructura crítica para las funciones ejecutivas, memoria de trabajo y atención—, así como con una reducción pronunciada de la anisotropía fraccional en el brazo anterior de la cápsula interna.",
+    "La doctora Sara Momtazmanesh, líder del estudio, y el doctor Demehri precisaron que los datos no demuestran una relación causal directa entre osteoporosis y demencia. La hipótesis principal apunta a un síndrome metabólico compartido durante el envejecimiento —mediado por resistencia a la insulina, dislipidemia y déficit estrogénico posmenopáusico— que cataliza simultáneamente la degeneración del tejido óseo y cerebral.",
+    "Los autores destacan que las TC de tórax solicitadas de rutina en adultos ofrecen una oportunidad para el cribado oportunista de la masa ósea y el riesgo neurodegenerativo conjunto mediante inteligencia artificial, facilitando abordajes preventivos tempranos."
+   ],
+   "importa": "Plantea el aprovechamiento de tomografías de tórax de rutina para pesquisar riesgo de deterioro cognitivo vinculado a vías metabólicas de fragilidad ósea.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/tendencias/noticia/cientificos-descubren-un-vinculo-entre-la-debilidad-osea-y-un-envejecimiento-cerebral-mas-rapido-esto-dice-su-estudio/",
+   "titulo_original": "Científicos descubren un vínculo entre la debilidad ósea y un envejecimiento cerebral más rápido: esto dice su estudio",
+   "imagen": "https://www.latercera.com/resizer/v2/NGFM3TY5ZVAD5GQ6MDPNUJXCRM.jpg?auth=12e4c6e52341f6ae624f78415d986e670e871035e320e432f9ddad08a1dcddb0&smart=true&width=3540&height=2000",
+   "publicado": "2026-12-20T12:01:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "Decretan alerta sanitaria y emergencia agrícola por contaminación en el río Mapocho",
+   "bajada": "Descargas de desechos vinculadas a Los Bronces obligaron a restringir el agua de riego y activar monitoreos en toda la Región Metropolitana.",
+   "cuerpo": [
+    "El Gobierno de Chile declaró este sábado emergencia agrícola y alerta sanitaria para la totalidad de las comunas de la Región Metropolitana, a raíz de un nuevo evento de contaminación en las aguas del río Mapocho atribuido a descargas y desechos provenientes del yacimiento Los Bronces.",
+    "La determinación fue adoptada tras una serie de reuniones de coordinación en terreno entre el delegado presidencial metropolitano, Germán Codina, los subsecretarios de Salud Pública y Agricultura, y los representantes de las juntas de vigilancia de los canales de la cuenca metropolitana.",
+    "Las medidas sanitarias y agropecuarias buscan salvaguardar la salud de la población ante riesgos hídricos y ordenar el uso del agua de riego. A través de este decreto, la Secretaría Regional Ministerial de Agricultura quedó facultada para levantar un catastro de los predios y cultivos afectados, cuantificar daños productivos y articular la entrega de asistencia de emergencia a los regantes perjudicados.",
+    "Las autoridades metropolitanas informaron que se mantendrá un monitoreo continuo de los parámetros del cauce para determinar el alcance del impacto ambiental y definir la eventual reapertura de las compuertas de captación agrícola."
+   ],
+   "importa": "Advierte sobre riesgos de exposición e inocuidad alimentaria derivados de la restricción del agua de riego en el principal cinturón agrícola de la capital.",
+   "fuente": "Cooperativa.cl: Noticias de Chile y el mundo - País, Deportes y más",
+   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por/2026-12-19/233842.html",
+   "titulo_original": "Gobierno decretó emergencia agrícola en la Región Metropolitana por contaminación del río Mapocho",
+   "imagen": "https://www.cooperativa.cl/noticias/site/artic/20261219/imag/foto_0000000320261219233842.png",
+   "publicado": "2026-12-20T02:38:42+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Kast reestructura su gabinete económico e incorpora a Chile Vamos ante crisis de desempleo",
+   "bajada": "El Mandatario ejecutó su cuarto ajuste ministerial tras alcanzar una desocupación del 10%, integrando a dirigentes políticos de peso y equilibrando la influencia de Hacienda.",
+   "cuerpo": [
+    "La tasa de desocupación del trimestre agosto-octubre, que alcanzó la barrera psicológica del 10% y superó el millón de personas sin trabajo, obligó al Presidente José Antonio Kast a replantear su esquema original de gobierno. A un año de su victoria electoral, el Mandatario selló el ingreso formal de Chile Vamos a La Moneda con el juramento de Diego Schalper (RN) en Trabajo y Previsión Social, Guillermo Ramírez (UDI) en Energía y Ximena Rincón en Economía, dejando atrás su apuesta inicial por perfiles estrictamente técnicos e independientes.",
+    "El ajuste ministerial descomprime un complejo escenario interno gatillado por las diferencias de enfoque económico entre los secretarios de Estado y el titular de Hacienda, Jorge Quiroz. Las discrepancias ya habían forzado la salida de Iván Poduje del Ministerio de Vivienda a inicios de mes y precipitaron la renuncia de Tomás Rau en Trabajo, quien había hecho públicas sus desavenencias con la conducción fiscal de Quiroz. La crisis derivó en un quiebre parlamentario cuando quince diputados oficialistas desoyeron a Hacienda y respaldaron un proyecto opositor para restituir un Ingreso Familiar de Emergencia.",
+    "Frente a la presión política y social, el Ejecutivo optó por adelantar un paquete de medidas de estímulo inmediato. La Moneda confirmó una inyección cercana a los 540 millones de dólares para financiar programas de subsidios al empleo, recursos que se sumarán a los 1.300 millones de dólares del plan «Chile Despega», además de un bono extraordinario de hasta 100 mil pesos por menor de edad, iniciativas que el propio ministro Quiroz debió estructurar por instrucción presidencial pese a sus reparos iniciales.",
+    "Con estos nombramientos, el gobierno busca construir un contrapeso político para Hacienda y contener las tensiones con los partidos de la coalición. La división de carteras que antes operaban como biministerios y la llegada de parlamentarios de trayectoria a ministerios estratégicos intentan asegurar una interlocución más fluida con el Congreso, en un momento donde la recuperación del mercado laboral se ha consolidado como la principal urgencia de la administración."
+   ],
+   "importa": "El viraje político del Ejecutivo y los nuevos subsidios fiscales inciden directamente en las condiciones de empleo, la inversión y la estabilidad económica del país.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/la-crisis-del-desempleo-que-golpeo-la-linea-de-flotacion-del-gobierno/",
+   "titulo_original": "La crisis de desempleo desarma el plan de Kast y golpea a Quiroz",
+   "imagen": "https://www.latercera.com/resizer/v2/S2WEZ2RUKBE2HEVQFWHATMIKDI.jpg?auth=cd09996f951967816be5ccb75723cf01410a44a4cb39914d63886b5e4e77e579&smart=true&width=5933&height=3955",
+   "publicado": "2026-12-20T09:00:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Schalper asume Trabajo y plantea revisar la ley de 40 horas y la normativa Karin",
+   "bajada": "El nuevo secretario de Estado descartó comprometerse con la meta de desempleo del 6,5% fijada por Hacienda y priorizó la estabilidad laboral en medio de la crisis de cesantía.",
+   "cuerpo": [
+    "En sus primeras declaraciones como ministro del Trabajo y Previsión Social, Diego Schalper (RN) delineó las prioridades de su gestión tras asumir la cartera en un escenario marcado por una desocupación nacional del 10%. El exdiputado, que llegó a La Moneda en reemplazo de Tomás Rau, sostuvo que evaluará la implementación de la ley de 40 horas laborales y la reciente legislación sobre acoso laboral, conocida como Ley Karin.",
+    "Respecto a la reducción de la jornada laboral impulsada durante la administración anterior, Schalper afirmó estar a favor de su revisión, argumentando que si bien la conciliación entre la vida familiar y laboral resulta indispensable, dicha condición exige ante todo estabilidad en las fuentes de trabajo. En la misma línea, apuntó a la Ley Karin, señalando que el objetivo de garantizar un clima adecuado de trabajo no debe derivar en dinámicas que terminen judicializando de manera excesiva las relaciones laborales en las empresas.",
+    "El titular del Trabajo también tomó distancia de la meta planteada por el ministro de Hacienda, Jorge Quiroz, quien había fijado el objetivo de cerrar el mandato con un 6,5% de desocupación. Schalper argumentó que el contexto de incertidumbre global y local desaconseja atarse a cifras rígidas, y definió como ejes prioritarios la facilitación de contrataciones, el acompañamiento financiero a las familias mediante un fondo adicional de 550 millones de dólares y el fortalecimiento de la capacitación técnica.",
+    "Consultado por el rol de Hacienda y las discrepancias que gatillaron la salida de su antecesor, el secretario de Estado definió el vínculo con Quiroz como una «tensión productiva». Schalper aseguró sentirse en pie de igualdad dentro del equipo económico y recalcó que la necesaria disciplina fiscal debe conjugarse con empatía social para responder al complejo momento laboral que enfrentan los hogares."
+   ],
+   "importa": "Las posibles modificaciones a las normas de jornada y convivencia laboral tocan directamente la gestión de equipos y las condiciones de contratación en el sector productivo y de salud.",
+   "fuente": "Cooperativa.cl: Noticias de Chile y el mundo - País, Deportes y más",
+   "url": "https://www.cooperativa.cl/noticias/pais/trabajo/ministro-schalper-tenemos-que-revisar-las-40-horas/2026-12-20/091538.html",
+   "titulo_original": "Ministro Schalper: \"Tenemos que revisar las 40 horas\"",
+   "imagen": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000000220261220091538.png",
+   "publicado": "2026-12-20T12:15:38+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "mundo",
+   "titular": "Netanyahu encabeza masiva protesta en Tel Aviv para forzar la caída del gobierno de Eisenkot",
+   "bajada": "El ex primer ministro reunió a miles de manifestantes contra el nuevo Ejecutivo y sus apoyos parlamentarios árabes, en una movilización que culminó con once detenidos y diez policías heridos.",
+   "cuerpo": [
+    "Una masiva manifestación liderada por el ex primer ministro Benjamín Netanyahu congregó a miles de personas en Tel Aviv con el propósito explícito de desestabilizar y derribar al gobierno que encabeza su sucesor, Gadi Eisenkot. La movilización, convocada tras la pérdida de la mayoría parlamentaria del Likud en los comicios de octubre, derivó en graves incidentes cuando grupos de participantes cortaron la autopista de circunvalación, encendieron barricadas y lanzaron pirotecnia, obligando a la policía a utilizar carros lanzagua.",
+    "El balance oficial de los disturbios arrojó once manifestantes detenidos y diez agentes heridos, entre ellos un uniformado impactado por una pedrada. Por motivos de seguridad, Netanyahu no subió al estrado principal —donde se encontraban sus antiguos ministros Israel Katz e Itamar Ben Gvir—, sino que intervino desde una estructura adyacente cuyas imágenes fueron transmitidas por macropantallas, desde donde calificó a la actual administración como un «gobierno de partidarios del terrorismo» y prometió mantener la presión callejera semana a semana.",
+    "La jornada estuvo marcada por una fuerte carga retórica contra la minoría árabe del país y sus representantes legislativos, quienes facilitaron la investidura de la coalición de Eisenkot sin formar parte de ella. Entre la multitud se repitieron consignas de odio y cánticos hostiles contra la población palestina, además de acusaciones dirigidas al ministro de Seguridad, Yair Golán, a quien los oradores tildaron de autoritario por el despliegue policial frente a los desórdenes recientes.",
+    "El primer ministro Eisenkot emitió una condena pública ante el clima de incitación y los episodios de violencia registrados en días previos, que incluyeron hostigamientos a periodistas, persecución a parlamentarios y ataques a ciudadanos árabes en el espacio público. Los incidentes reflejan la profunda polarización política e identitaria en Israel, mientras la oposición derechista busca instrumentalizar la calle para quebrar la frágil coalición de gobierno."
+   ],
+   "importa": "La desestabilización política en Israel profundiza la tensión en Medio Oriente, con repercusiones inmediatas en la diplomacia internacional y la seguridad regional.",
+   "fuente": "Internacional en EL PAÍS",
+   "url": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
+   "titulo_original": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JTIRZYCHZBIZRD5YIE3G3NWJ2I.jpg?auth=19f15dbbbffed649e74d9f858209c4b522e91efc95171fe5fe89f31dfcc80661",
+   "publicado": "2026-12-19T21:13:03+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "OpenAI afirma haber resuelto otro de los problemas del milenio en matemáticas",
+   "bajada": "La compañía atribuyó la solución de la conjetura de Birch y Swinnerton-Dyer a un modelo interno, aunque el resultado aún debe someterse al escrutinio de la comunidad científica.",
+   "cuerpo": [
+    "OpenAI anunció haber hallado la solución a la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Premio del Milenio que durante seis décadas ha eludido a los matemáticos. La afirmación fue comunicada por el científico Dan Roberts a través de una publicación informal en la red social X, señalando una actualización en el repositorio de la empresa ligada a estas complejas ecuaciones sobre curvas elípticas.",
+    "La propuesta incluye un manuscrito de 900 páginas desarrollado por un modelo interno no revelado y una demostración computacional formulada en el lenguaje de programación Lean, lo que permite verificar la validez de los pasos lógicos sin necesidad de desentrañar el razonamiento subyacente. Sin embargo, el trabajo no cuenta todavía con revisión independiente ni con la homologación formal del Instituto Clay de Matemáticas.",
+    "De acuerdo con los estatutos del Instituto Clay, que otorga un galardón de un millón de dólares por cada enigma superado, cualquier respuesta debe publicarse y sostener al menos dos años de riguroso análisis para obtener la aceptación global. Hasta la fecha, el único de estos desafíos resuelto formalmente ha sido la conjetura de Poincaré, elucidada a principios de siglo por Grigori Perelman, quien rechazó la recompensa económica.",
+    "Este hito se suma a una serie de anuncios recientes generados por sistemas avanzados: en septiembre, OpenAI declaró haber resuelto el problema de Navier-Stokes, y en noviembre, Anthropic planteó una solución a la hipótesis de Riemann mediante su modelo Claude. Pese a que algunos especialistas consideran que los planteamientos preliminares parecen sólidos, la proliferación de artículos generados por inteligencia artificial ha desatado críticas en la comunidad científica.",
+    "Diversos investigadores señalan una sobrecarga en la tarea de auditar estos extensos documentos y cuestionan la falta de transparencia sobre los costos de cómputo y las metodologías empleadas. A su vez, el presidente del Instituto Clay, Martin Bridson, recordó que las bases del premio fueron redactadas en una era previa a la inteligencia artificial, dejando en suspenso si las resoluciones asistidas por máquinas serán formalmente admitidas."
+   ],
+   "importa": "Evidencia cómo la inteligencia artificial está tensionando las reglas tradicionales de validación científica y desafiando los límites del descubrimiento intelectual humano.",
+   "fuente": "AI | The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "titulo_original": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "publicado": "2026-12-20T11:59:15+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "La Unión Europea licita la plataforma de software para conectar sus fábricas de IA",
+   "bajada": "Bruselas destinará hasta 20 millones de euros a un sistema abierto e interoperable que busca afianzar la soberanía tecnológica frente a los gigantes de la nube.",
+   "cuerpo": [
+    "La Unión Europea ha abierto una convocatoria destinada a desarrollar una plataforma de software soberana, abierta e interoperable para articular su red de factorías de inteligencia artificial. El bloque comunitario prevé financiar hasta el 50 % de una única propuesta seleccionada, con un presupuesto asignado de entre 5 y 20 millones de euros, y un plazo de postulación que permanecerá vigente hasta el 6 de abril de 2027.",
+    "La iniciativa está dirigida a consorcios integrados por las entidades anfitrionas de las factorías junto a pequeñas y medianas empresas o firmas emergentes con experiencia en el rubro. El desarrollo adjudicado deberá cubrir integralmente el ciclo de vida del aprendizaje automático —desde la adquisición y gestión de datos hasta el entrenamiento, ajuste fino e inferencia—, además de integrarse directamente con la EuroHPC Federation Platform, la arquitectura que coordina los supercomputadores del continente.",
+    "Esta medida responde a la necesidad geopolítica de reducir la dependencia respecto a proveedores tecnológicos foráneos. En la actualidad, gigantes estadounidenses como Amazon, Microsoft y Google concentran de manera conjunta el 70 % del mercado europeo de computación en la nube, mientras que las alternativas locales apenas alcanzan un 15 %, según datos de Synergy Research. Depositar el código en un repositorio comunitario busca precaver bloqueos comerciales y condiciones impuestas por terceros.",
+    "A través de la Empresa Común EuroHPC, Europa ya coordina la implementación de 19 fábricas de inteligencia artificial, 13 subsedes para empresas emergentes y 12 superordenadores de gran capacidad, entre ellos los sistemas de exaescala JUPITER y Alice Recoque. No obstante, analistas señalan que la partida de 20 millones resulta modesta frente a los más de 20.000 millones de euros de inversión privada proyectados para las infraestructuras físicas, recordando además tropiezos previos en la búsqueda de consensos comunitarios, como el proyecto Gaia-X."
+   ],
+   "importa": "Da cuenta del esfuerzo europeo por resguardar la autonomía de sus datos y de su infraestructura crítica frente al predominio de las corporaciones tecnológicas estadounidenses.",
+   "fuente": "Xataka",
+   "url": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+   "titulo_original": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+   "imagen": "https://i.blogs.es/0f4c55/nube-europea-de-datos-cuanticos/840_560.jpeg",
+   "publicado": "2026-12-20T10:31:12+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "Un sondeo en Doñana revela el impacto de un tsunami ocurrido hace 44.000 años",
+   "bajada": "El análisis geoquímico de sedimentos a 32 metros de profundidad constató la intrusión de aguas oceánicas provocada presumiblemente por un colapso en las islas Canarias.",
+   "cuerpo": [
+    "Un equipo de investigadores del Instituto Geológico y Minero de España, junto a científicos de las universidades de Sevilla, Huelva y Autónoma de Madrid, descubrió evidencias de un cataclismo marino en el Parque Nacional de Doñana. A través de un sondeo de 93 metros practicado cerca del Palacio de las Nuevas, los expertos identificaron un depósito sedimentario compatible con un tsunami acaecido entre 44.000 y 50.000 años atrás.",
+    "La atención científica se centró en una capa de 30 centímetros situada a 32 metros de profundidad, denominada PLN-23. Pese a haberse formado en un entorno de marisma dulce o salobre, el estrato presentaba una granulometría notablemente más gruesa e integraba fósiles de mar abierto, como espículas de equinodermos, fragmentos de briozoos y foraminíferos planctónicos, componentes incompatibles con las dinámicas habituales de tempestades o marejadas estacionales.",
+    "La corroboración del fenómeno provino del estudio geoquímico de tierras raras en una decena de muestras inéditas. La capa conflictiva arrojó las concentraciones más elevadas de todo el registro geológico analizado, alcanzando 46,3 partes por millón de lantano frente a rangos habituales de entre 21,9 y 37,9 partes por millón. Tres modelos estadísticos calibrados con estos parámetros confirmaron de manera unánime el origen ligado a un tsunami pretérito.",
+    "Durante aquel periodo, el nivel del mar se situaba sensiblemente por debajo del actual, desplazando la línea costera entre 7 y 30 kilómetros mar adentro hacia el Atlántico. Como detonante más plausible de esta colosal masa de agua, los autores sugieren un monumental derrumbe de laderas registrado en el archipiélago canario hace aproximadamente 50.000 años, cuyos efectos habrían alcanzado el suroeste ibérico.",
+    "El hallazgo amplía el registro de eventos catastróficos en Doñana, donde previamente se habían documentado episodios similares acaecidos hace 4.060 y 3.550 años. Asimismo, el trabajo aporta una metodología clave para reconocer «firmas crípticas», permitiendo identificar tsunamis prehistóricos cuyos rastros geomorfológicos han desaparecido a simple vista por la degradación sedimentaria."
+   ],
+   "importa": "Ilustra cómo el registro geológico profundo y la geoquímica permiten reconstruir riesgos naturales remotos pero recurrentes que desafían la aparente estabilidad de un territorio.",
+   "fuente": "Xataka",
+   "url": "https://www.xataka.com/ecologia-y-naturaleza/geologos-analizan-sondeo-93-metros-donana-revela-tsunami-que-inundo-marismas-hace-al-44-000-anos",
+   "titulo_original": "Los geólogos analizan un sondeo de 93 metros en Doñana: revela un tsunami que inundó las marismas hace al menos 44.000 años",
+   "imagen": "https://i.blogs.es/075612/vista_de_las_marismas_del_parque_donana/840_560.jpeg",
+   "publicado": "2026-12-20T14:31:08+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_chile",
+   "titular": "Nuevos actores buscan ingresar al mercado de AFP tras la reforma de pensiones",
+   "bajada": "Profesionales del sector financiero impulsan proyectos como AFP Contigo y Multiplica ante la futura licitación de carteras de afiliados, que busca dinamizar el sistema e incidir en las comisiones.",
+   "cuerpo": [
+    "La reforma previsional aprobada en enero de 2025 ha comenzado a dinamizar el interés de inversionistas por ingresar al mercado de administradoras de fondos de pensiones en Chile. A través de la sociedad Inversiones y Asesorías Geras SpA, constituida a fines de septiembre, los ejecutivos Felipe Zaldívar, Alan Briones y Paolo Miranda iniciaron gestiones ante la Superintendencia de Pensiones para informarse sobre la obtención del certificado provisional que permite fundar una nueva entidad, denominada preliminarmente AFP Contigo.",
+    "La iniciativa reúne perfiles técnicos con trayectoria en la industria financiera local e internacional. Paolo Miranda, ingeniero civil industrial de la Universidad Católica y con posgrado en Berkeley, lideró estrategias cuantitativas en BlackRock y Citadel en Estados Unidos. Alan Briones acumula experiencia como ejecutivo de operaciones y tecnología en Banchile Inversiones y Prudential AGF. Por su parte, el abogado y docente Felipe Zaldívar encabezó asesorías legales corporativas en Santander Chile, participando en operaciones de adquisición en el sector.",
+    "El atractivo responde a una modificación sustantiva introducida por el marco legal: la sustitución de la licitación de nuevos cotizantes por subastas periódicas de una fracción de la cartera existente. La normativa establece que cada dos años se licitará el equivalente al 10% de los afiliados no pensionados, seleccionados al azar, adjudicándose a la gestora que presente la comisión más baja. Este mecanismo pretende presionar a la baja las tarifas actuales —que oscilan entre el 0,46% y el 1,45% de la remuneración imponible— con miras a un primer proceso en agosto de 2027 y traspasos efectivos a mediados de 2028.",
+    "El proyecto se suma a otras propuestas en trámite. La gestora Multiplica, encabezada por Nicolás Glisser, ya obtuvo la autorización de existencia provisional del regulador para estructurar formalmente su operación. Fintual, en tanto, solicitó el mismo certificado tras constatar una alta disposición de sus clientes a integrarse al sistema previsional mediante su plataforma, mientras que la firma Launchpad Capital evalúa impulsar una administradora bajo el nombre de Impulsa.",
+    "Estas iniciativas buscan abrir espacio en un mercado compuesto por siete entidades que gestionan los recursos de 12,2 millones de afiliados, donde Modelo y Provida concentran la mayor participación por número de cotizantes, seguidas por Uno, Habitat, Planvital, Capital y Cuprum."
+   ],
+   "importa": "La eventual entrada de nuevos competidores y la licitación obligatoria de afiliados modificarán el costo de administración y las alternativas para gestionar los fondos de retiro individuales.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/afp-contigo-el-nuevo-proyecto-que-se-suma-para-ingresar-a-la-industria/",
+   "titulo_original": "“AFP Contigo”: El nuevo proyecto que se suma al interés por ingresar a la industria",
+   "imagen": "https://www.latercera.com/resizer/v2/VXARCXDUVFDN3POIQPOCOPMARY.jpg?auth=67a4fd28cd1deb1544d53dac16c3b33c93e15a6bd8f95247da08e7f7b0dc1966&smart=true&width=2687&height=1791",
+   "publicado": "2026-12-20T10:00:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_mundo",
+   "titular": "El mercado inmobiliario muestra signos de enfriamiento ante el alza de tasas",
+   "bajada": "El endurecimiento monetario de los bancos centrales frena la compraventa y las hipotecas en octubre, marcando un cambio de ciclo sin previsión de desplome.",
+   "cuerpo": [
+    "Los registros de octubre reflejan una desaceleración en el mercado inmobiliario, evidenciada por un frenazo en las transacciones de compraventa y en la contratación de préstamos hipotecarios. Aunque el balance acumulado en el año se mantiene en terreno positivo, los indicadores apuntan a una fase más restrictiva en el sector.",
+    "La causa principal radica en las alzas de tasas de interés implementadas por los bancos centrales para contener la inflación. Esta política monetaria ha elevado el costo medio de los créditos para vivienda, ejerciendo una presión financiera directa sobre los compradores que previsiblemente continuará durante los próximos meses.",
+    "El segmento de los arriendos exhibe una pérdida de dinamismo similar. Los valores actuales limitan la capacidad de gasto de los sectores de ingresos medios y bajos, reduciendo el margen de absorción de la demanda, a la espera de eventuales ajustes legislativos.",
+    "Pese al cambio de tendencia, los análisis descartan un desplome de la actividad debido a que los inventarios de oferta continúan contenidos. No obstante, el nuevo entorno financiero plantea un ajuste de expectativas tanto para propietarios como para quienes buscan financiamiento."
+   ],
+   "importa": "El encarecimiento del crédito ilustra cómo la política monetaria global restringe el acceso al financiamiento y condiciona las decisiones de inversión en activos reales.",
+   "fuente": "Economía en EL PAÍS",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
+   "titulo_original": "Las claves: el freno del mercado inmobiliario en octubre es otra señal del cambio de ritmo",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/Z74WMDQPZRIKTOJKKTA2NDJTZU.jpg?auth=a9b6525e013e649e0ce37f27c0aeee66203232b56cf626fe66b6467237a7f17e",
+   "publicado": "2026-12-20T04:40:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "cultura",
+   "titular": "La Biblioteca Pública de Nueva York incorpora el extenso archivo personal de Isabel Allende",
+   "bajada": "El acervo de 46 metros de documentos, que abarca desde los años sesenta hasta 2025 con cartas íntimas y manuscritos, ingresará a la histórica Colección Berg para relevar la literatura de la diáspora latinoamericana.",
+   "cuerpo": [
+    "La Biblioteca Pública de Nueva York (NYPL) incorporará a sus fondos el archivo documental de Isabel Allende, tras un ofrecimiento formal realizado por el equipo de la escritora chilena de 84 años. El acervo reúne cerca de 46 metros lineales de material físico y digital que cubre desde la década de 1960 hasta 2025, integrando manuscritos, alrededor de 20 mil fotografías y videos familiares, además de un voluminoso intercambio epistolar profesional, personal y con sus lectores.",
+    "Los documentos pasarán a integrar la célebre Colección Berg, reservada tradicionalmente a figuras de las letras en lengua inglesa como Charles Dickens, Virginia Woolf y Vladimir Nabokov. Con este ingreso, la institución abre una línea enfocada en las diásporas y el exilio latinoamericano en Estados Unidos. La curadora mexicana Paloma Celis Carbajal y la conservadora Carolyn Vega destacaron que el hito adquiere un cariz crítico frente al actual clima de deportaciones y retórica antimigratoria en el país norteamericano, validando los aportes culturales migrantes.",
+    "Entre los testimonios de mayor valor histórico destacan las cartas que la autora envió a su madre, Francisca «Panchita» Llona. En una de ellas, escrita cuatro días después del golpe de Estado de 1973 en Chile, Allende relata con crudeza el horror inicial y el impacto de la violencia en las poblaciones. Los textos dan cuenta también del rol de su madre como una primera lectora sumamente crítica y exigente, cuyas anotaciones al margen acompañaron la gestación y evolución de sus obras.",
+    "La preservación del material, evaluado en California por el equipo curatorial en un estado impecable, permitirá a los investigadores adentrarse en la génesis de sus ficciones y en su estrecho vínculo con el público. El archivo evidencia que Allende solía responder de forma personalizada y sin plantillas a la correspondencia de sus seguidores, una dinámica que alcanzó una especial intensidad emocional en torno a las cartas desgarradoras motivadas por la publicación de Paula."
+   ],
+   "importa": "Permite dimensionar el impacto global y la memoria íntima de la autora chilena más leída, resguardando un registro clave de la historia reciente y de la literatura migrante.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/de-cartas-desgarradoras-a-su-hija-a-fotos-ineditas-por-que-el-colosal-archivo-de-isabel-allende-quedo-en-nueva-york/",
+   "titulo_original": "De cartas desgarradoras a su hija a fotos inéditas: por qué el colosal archivo de Isabel Allende quedó en Nueva York",
+   "imagen": "https://www.latercera.com/resizer/v2/XKMRCGZSQNCYDGA6I2MLLSDATQ.jpg?auth=0645646a5aa9d4e27ee4b073699e78d40a2e0b0518715b459c039917d03e088c&smart=true&width=1200&height=800",
+   "publicado": "2026-12-19T23:41:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "capsula",
+   "titular": "De amarradero fluvial a potencia atlántica: el origen milenario de Portugal",
+   "bajada": "La evolución del país ibérico conjuga más de tres milenios de mestizaje cultural con una notable transición hacia uno de los sistemas de bienestar más sólidos de Europa.",
+   "cuerpo": [
+    "El origen del nombre de Portugal se remonta a la Antigüedad tardía. Su etimología más aceptada proviene del latín Portus Cale, un enclave fortificado y amarradero documentado en el siglo V por el cronista Hidacio en las proximidades de la actual Vila Nova de Gaia y Oporto, aunque también se ha planteado la derivación de Portus-Galliae o relatos mitológicos como el del caudillo griego Catelo. Más allá de su designación, este territorio atlántico acumula más de 3.100 años de estratificación humana: fenicios —quienes fundaron Lisboa hacia el 1000 a. C., asociándose legendariamente con Ulises—, celtas, romanos, suevos, visigodos y musulmanes configuraron la base cultural que precedió a la proclamación de Alfonso I como rey en 1139, hecho que transformó el antiguo condado en un reino soberano.",
+    "Durante los siglos XV y XVI, aquella matriz territorial se proyectó hacia ultramar hasta erigir un imperio que enlazó a Brasil con las Indias Orientales. No obstante, las secuelas de las guerras napoleónicas y la ulterior independencia brasileña abrieron un periodo convulso que precipitó, en 1910, la caída de una monarquía con 771 años de vigencia. Tras una prolongada dictadura instaurada en 1933 y derrocada por las armas en 1974, la nación abandonó definitivamente su esquema de posesiones distantes para reinsertarse plenamente en el cauce continental europeo e ingresar en 1986 a la Unión Europea.",
+    "La trayectoria de este Estado demuestra cómo una potencia ultramarina de vocación expansiva logró redefinirse como una sociedad pacífica, globalizada y plenamente democrática. En la actualidad, Portugal mantiene un Índice de Desarrollo Humano considerado muy alto, una elevada tasa de alfabetización y el decimonoveno lugar mundial en calidad de vida. Para el lector contemporáneo, destaca el desarrollo de uno de los servicios sanitarios más eficientes del planeta, prueba de una institucionalidad que canalizó su dilatada herencia histórica hacia la protección de la salud pública."
+   ],
+   "importa": "Dato para recordar: El nombre de Portugal proviene de 'Portus Cale', amarradero citado en el siglo V por el historiador Hidacio, mientras que su capital, Lisboa, fue establecida por navegantes fenicios hacia el 1000 a. C.",
+   "fuente": "Wikipedia en español",
+   "url": "https://es.wikipedia.org/wiki/Portugal",
+   "titulo_original": "Portugal",
+   "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/langes-960px-Flag_of_Portugal_%28official%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "capsula": true
+  },
+  {
+   "seccion": "futbol",
+   "seccion_nombre": "Fútbol chileno",
+   "cupo": "futbol",
+   "titular": "Jorge Uauy advierte que prohibición de casas de apuestas dejaría a clubes sin cumplir compromisos",
+   "bajada": "El dirigente deportivo cuestiona que la eliminación de patrocinios se tramite en la ley de reajuste y alerta sobre el impacto financiero en las instituciones.",
+   "cuerpo": [
+    "En una reciente entrevista, el dirigente deportivo Jorge Uauy abordó la iniciativa legal que busca prohibir la publicidad de las casas de apuestas en el fútbol chileno. Si bien reconoció que la ludopatía y el acceso de menores a estas plataformas son problemas reales y urgentes que requieren regulación, criticó que se intente resolver una materia de tal complejidad mediante una prohibición incorporada en la ley de reajuste del sector público, eludiendo una discusión especializada.",
+    "Uauy enfatizó que el debate sobre la protección de la infancia y la salud pública debe darse en el marco del proyecto específico sobre apuestas en línea que lleva años de tramitación en el Senado. En dicha instancia, argumentó, corresponde escuchar a especialistas, organizaciones de infancia y entidades deportivas, en lugar de legislar de forma apresurada sin evaluar debidamente las consecuencias colaterales de la medida.",
+    "El dirigente alertó sobre la delicada situación económica que atraviesan las instituciones nacionales. Según datos analizados en su programa de trabajo sobre una muestra de clubes de Primera División, por cada 100 pesos de ingresos, una gran parte ya está comprometida en costos de producción, mientras que varios equipos registran pérdidas operativas importantes. La eliminación abrupta de estos patrocinios dejaría a varios planteles sin capacidad para cumplir contratos vigentes.",
+    "Los antecedentes públicos revelan que los 16 elencos de la máxima categoría contaban al inicio de la temporada 2026 con patrocinios de plataformas de apuestas, siendo el auspiciador principal en doce de ellos. Uauy advirtió que los presupuestos integrales de los clubes sostienen actividades deficitarias, por lo que un recorte repentino pondría en riesgo directo el desarrollo del fútbol formativo y femenino.",
+    "Finalmente, el representante recordó que la actividad profesional genera miles de empleos directos e indirectos, además de involucrar a gran cantidad de niños y jóvenes en series formativas. Si bien sostuvo que el objetivo a largo plazo es lograr un fútbol menos dependiente de estas fuentes de financiamiento, insistió en que los cambios estructurales requieren tiempo y una transición ordenada para evitar un colapso financiero sistémico."
+   ],
+   "importa": "Permite comprender la compleja trama financiera del fútbol nacional y el debate regulatorio en torno a los auspicios de casas de apuestas.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/jorge-uauy-la-eliminacion-abrupta-de-las-casas-de-apuestas-dejaria-a-clubes-sin-cumplir-con-compromisos-adquiridos/",
+   "titulo_original": "Jorge Uauy: “La eliminación abrupta de las casas de apuestas dejaría a clubes sin cumplir con compromisos adquiridos”",
+   "imagen": "https://www.latercera.com/resizer/v2/4WGVKNAEHJCOFE52RUOFWURI5U.jpeg?auth=c2e30b8234455fd15a243d836f301450d3558b442bf0b71021492222e838e319&smart=true&width=1280&height=1920",
+   "publicado": "2026-12-20T00:14:04+00:00",
+   "idioma_original": "es",
+   "nota": null
+  }
+ ]
+}
