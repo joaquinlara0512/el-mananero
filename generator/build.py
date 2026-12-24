@@ -73,6 +73,47 @@ def to_article(a: dict, piece: dict, section: dict, slot_id: str) -> dict:
     }
 
 
+NOTA_INGLES = "Texto original en inglés"
+NOTA_AUTO = "Traducción automática del original en inglés"
+
+
+def asegurar_espanol(articles: list[dict], use_ai: bool, max_ai: int = 10) -> bool:
+    """Garantiza que ninguna pieza quede en inglés y mejora las que quedaron sin redacción IA.
+
+    1) Reintenta con IA pieza por pieza (peticiones pequeñas: fallan mucho menos).
+    2) Si la IA no responde, traduce con un traductor automático gratuito.
+    Devuelve True si cambió algo.
+    """
+    changed, ai_calls = False, 0
+    for a in articles:
+        if a.get("capsula") or a.get("importa"):
+            continue
+        if use_ai and ai_calls < max_ai:
+            ai_calls += 1
+            src = {"_id": "x", "title": a.get("titulo_original") or a["titular"], "source": a["fuente"],
+                   "text": "\n\n".join(a["cuerpo"])}
+            out = llm.write_section(a["seccion_nombre"], [src], medical=(a["seccion"] == "medicina"))
+            p = next(iter((out or {}).values()), None) if out else None
+            if p and p.get("cuerpo") and p.get("titular"):
+                cuerpo = p["cuerpo"] if isinstance(p["cuerpo"], list) else [x for x in str(p["cuerpo"]).split("\n") if x.strip()]
+                a.update(titular=p["titular"].strip(), bajada=(p.get("bajada") or "").strip(),
+                         cuerpo=[c.strip() for c in cuerpo if c and c.strip()],
+                         importa=p.get("importa") or None, nota=None)
+                changed = True
+                log.info("Pieza redactada en segundo intento: %s", a["titular"][:70])
+                continue
+        if a.get("nota") == NOTA_INGLES:
+            t = llm.translate_free(a["titular"])
+            b = llm.translate_free(a.get("bajada") or "")
+            c = llm.translate_free("\n".join(a["cuerpo"]))
+            if t and c:
+                a.update(titular=t, bajada=b or "", cuerpo=[x for x in c.split("\n") if x.strip()],
+                         nota=NOTA_AUTO)
+                changed = True
+                log.info("Pieza traducida automáticamente: %s", t[:70])
+    return changed
+
+
 def generate(today, now_utc) -> dict:
     use_ai = llm.available()
     log.info("Modo: %s", "IA (redacción editorial)" if use_ai else "básico (sin claves de IA)")
@@ -150,7 +191,7 @@ def generate(today, now_utc) -> dict:
         for p, slot in sec_items:
             piece = (pieces or {}).get(p["_id"]) or basic_piece(p)
             if p.get("lang") != "es" and not (pieces or {}).get(p["_id"]):
-                piece["nota"] = "Texto original en inglés"
+                piece["nota"] = NOTA_INGLES
             articles.append(to_article(p, piece, sec, slot["id"]))
 
         if sec["id"] == "cultura":
@@ -163,6 +204,8 @@ def generate(today, now_utc) -> dict:
                 art["capsula"] = True
                 art["fuente"] = "Wikipedia en español"
                 articles.append(art)
+
+    asegurar_espanol(articles, use_ai)
 
     return {
         "fecha": today.isoformat(),
@@ -194,7 +237,13 @@ def main():
             sys.exit(1)
         path.write_text(json.dumps(edition, ensure_ascii=False, indent=1), encoding="utf-8")
     else:
-        log.info("La edición de %s ya existe; solo se renderiza.", today)
+        log.info("La edición de %s ya existe.", today)
+        if not args.render and path.exists():
+            # Las ejecuciones posteriores del día reparan piezas que quedaron sin traducir/redactar.
+            edition = json.loads(path.read_text(encoding="utf-8"))
+            if asegurar_espanol(edition["articulos"], llm.available()):
+                path.write_text(json.dumps(edition, ensure_ascii=False, indent=1), encoding="utf-8")
+                log.info("Edición reparada.")
 
     render.render_all(DOCS)
 
