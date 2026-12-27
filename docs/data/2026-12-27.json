@@ -1,0 +1,347 @@
+{
+ "fecha": "2026-12-27",
+ "generado": "2026-12-27T15:24:43.986914+00:00",
+ "modo": "ia",
+ "articulos": [
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "Desarrollan test de sangre de bajo costo para detectar cáncer de pulmón con alta precisión",
+   "bajada": "Investigadores de la Universidad de Tel Aviv crearon una prueba de 60 dólares que identifica firmas químicas de los tumores sin necesidad de secuenciación genética.",
+   "cuerpo": [
+    "Un equipo de la Universidad de Tel Aviv, liderado por el profesor Yuval Ebenstein, ha desarrollado una tecnología capaz de detectar el cáncer de pulmón mediante un análisis de sangre simplificado. El método se basa en la identificación de una \"huella química\" distintiva en fragmentos de ADN liberados por las células cancerosas, eliminando la dependencia de la costosa y compleja secuenciación genómica.",
+    "El estudio, publicado en la revista Nature Precision Oncology, evaluó a 103 participantes: 51 pacientes con cáncer de pulmón y 52 individuos sanos. En pacientes con estadios 2 a 4 de la enfermedad, la prueba alcanzó una sensibilidad del 93,1% y una especificidad del 90,3% al distinguir entre personas afectadas y sujetos sanos. Además, la técnica demostró capacidad para diferenciar entre el adenocarcinoma y el carcinoma de células escamosas, los dos subtipos principales de este cáncer.",
+    "A diferencia de las biopsias líquidas tradicionales, este procedimiento extrae ADN libre de células, le añade un marcador fluorescente y lo une a un chip de ADN diseñado específicamente. Un escáner óptico captura los patrones de luz, los cuales son analizados para reconocer la firma biológica del tumor. Este proceso toma entre dos y tres días y tiene un costo estimado de 60 dólares por muestra, lo que facilita su implementación en laboratorios clínicos estándar.",
+    "Más allá del diagnóstico inicial, los resultados preliminares sugieren que el test podría monitorear la respuesta al tratamiento. Los investigadores observaron que los cambios en los patrones químicos del ADN reflejaban fielmente los hallazgos de las imágenes médicas: cuando los pacientes respondían a la terapia, sus huellas de ADN se asemejaban progresivamente a las de personas sanas.",
+    "El objetivo final es que esta tecnología complemente a las tomografías computarizadas, que a menudo arrojan falsos positivos que derivan en biopsias invasivas innecesarias. No obstante, el equipo de investigación advierte que estos resultados son preliminares y que se requieren estudios clínicos de mayor envergadura para establecer la fiabilidad definitiva del test en el seguimiento de pacientes."
+   ],
+   "importa": "Representa un avance hacia diagnósticos oncológicos más accesibles y menos invasivos, optimizando la detección temprana y el seguimiento terapéutico.",
+   "fuente": "Health & Medicine News -- ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+   "titulo_original": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
+   "imagen": "https://www.sciencedaily.com/images/1920/dna-chip-blood-test.webp",
+   "publicado": "2026-12-26T12:06:22+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "Epidemia de ébola en la República Democrática del Congo supera las 7.000 muertes",
+   "bajada": "Las autoridades sanitarias locales reportan casi 14.000 casos confirmados en el brote actual, evidenciando la persistente crisis sanitaria en la región.",
+   "cuerpo": [
+    "La epidemia de ébola que afecta a la República Democrática del Congo ha alcanzado una cifra crítica de mortalidad. Según los últimos datos proporcionados por las autoridades de salud locales y revisados por la agencia AFP, el número de fallecidos ya supera las 7.000 personas.",
+    "Hasta la fecha, se han contabilizado cerca de 14.000 casos confirmados de la enfermedad en el país. La situación refleja la magnitud del desafío epidemiológico que enfrenta la nación africana para contener la propagación del virus en un contexto de alta vulnerabilidad sanitaria."
+   ],
+   "importa": "Subraya la gravedad de una crisis sanitaria global que requiere vigilancia epidemiológica constante por parte de la comunidad internacional.",
+   "fuente": "Medical Xpress - latest medical and health news stories",
+   "url": "https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html",
+   "titulo_original": "Ebola death toll in DR Congo tops 7,000",
+   "imagen": "https://scx1.b-cdn.net/csz/news/tmb/2026/congo.jpg",
+   "publicado": "2026-12-26T20:54:49+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "Nuevo test de deposiciones detecta el 90% de los casos de cáncer colorrectal",
+   "bajada": "Científicos de la Universidad de Ginebra desarrollaron una herramienta de aprendizaje automático que analiza bacterias intestinales para identificar tumores de forma no invasiva.",
+   "cuerpo": [
+    "Investigadores de la Universidad de Ginebra (UNIGE) han diseñado un método que podría transformar el tamizaje del cáncer colorrectal, la segunda causa de muerte por cáncer a nivel mundial. El estudio, publicado en Cell Host & Microbe, utiliza inteligencia artificial para analizar el microbioma intestinal a un nivel de detalle sin precedentes: las subespecies bacterianas.",
+    "A diferencia de otros métodos que analizan especies generales o cepas individuales, este enfoque se centra en un nivel intermedio que captura diferencias funcionales críticas asociadas a la enfermedad. El modelo de aprendizaje automático fue entrenado con un catálogo masivo de datos biológicos y clínicos para reconocer firmas microbianas específicas en muestras de deposiciones.",
+    "Los resultados son prometedores: la herramienta detectó el 90% de los casos de cáncer, una cifra cercana al 94% de efectividad que ofrece la colonoscopia tradicional. Este rendimiento supera significativamente a los métodos de detección no invasivos disponibles actualmente, ofreciendo una alternativa menos costosa y más cómoda para los pacientes.",
+    "El equipo, liderado por el profesor Mirko Trajkovski, sostiene que este test no busca reemplazar totalmente a la colonoscopia, sino actuar como un filtro inicial. Aquellos pacientes con resultados positivos serían derivados al procedimiento invasivo para confirmar el diagnóstico y tratar las lesiones detectadas de manera oportuna.",
+    "Actualmente, se organiza un ensayo clínico en colaboración con los Hospitales Universitarios de Ginebra (HUG) para determinar la capacidad del test en la identificación de distintos estadios del cáncer y tipos de lesiones. Este avance también abre puertas para comprender mejor cómo los billones de microorganismos del intestino influyen en la salud general y otras patologías sistémicas."
+   ],
+   "importa": "Ofrece una alternativa de tamizaje altamente precisa y no invasiva que podría aumentar significativamente las tasas de detección temprana.",
+   "fuente": "Health & Medicine News -- ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "titulo_original": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "imagen": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+   "publicado": "2026-12-26T13:54:53+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "Diputada Gloria Naveillán se encuentra hospitalizada en estado grave",
+   "bajada": "La familia y el Partido Nacional Libertario confirmaron que la parlamentaria padece una enfermedad severa y solicitaron apoyo para su recuperación.",
+   "cuerpo": [
+    "La diputada Gloria Naveillán, representante del Partido Nacional Libertario (PNL), permanece internada en un centro asistencial debido a una complicación grave de salud. La noticia fue difundida inicialmente por su círculo familiar a través de redes sociales, donde se describió su condición como \"gravemente enferma\".",
+    "El equipo de la parlamentaria y su colectividad política ratificaron la información, haciendo un llamado a la militancia y a la opinión pública para acompañar a la legisladora con mensajes de apoyo. \"En estos momentos difíciles, les pedimos que la tengan presente en sus oraciones\", señalaron en un comunicado oficial.",
+    "Hasta el momento, no se han entregado detalles específicos sobre el diagnóstico médico exacto o el recinto hospitalario donde se encuentra. La situación ha generado preocupación en el ámbito político nacional, dada la reserva y la gravedad reportada por sus allegados cercanos."
+   ],
+   "importa": "Es una noticia de relevancia pública nacional que afecta la actividad legislativa y la representación parlamentaria actual.",
+   "fuente": "Cooperativa.cl: Noticias de Chile y el mundo - País, Deportes y más",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/diputada-gloria-naveillan-permanece-hospitalizada-y-en-grave-estado-de/2026-12-27/092910.html",
+   "titulo_original": "Diputada Gloria Naveillán permanece hospitalizada y en \"grave estado de salud\"",
+   "imagen": "https://www.cooperativa.cl/noticias/site/artic/20261227/imag/foto_0000000220261227092910.jpg",
+   "publicado": "2026-12-27T12:29:10+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "Restricción de azúcar en la infancia temprana se asocia con menor riesgo de ansiedad y depresión",
+   "bajada": "Un estudio basado en datos históricos del Reino Unido sugiere que limitar el consumo de azúcar en los primeros mil días de vida protege la salud mental a largo plazo.",
+   "cuerpo": [
+    "Una investigación liderada por científicos del Shanghai Jiao Tong University Journal Center, publicada en la revista General Psychiatry, analizó cómo la exposición temprana al azúcar influye en el bienestar psicológico posterior. El estudio aprovechó un \"experimento natural\": el fin del racionamiento de azúcar en el Reino Unido en 1953, que provocó un aumento súbito en su consumo poblacional.",
+    "Los investigadores examinaron datos de 66.223 participantes del UK Biobank nacidos en torno a esa fecha. Al comparar a quienes vivieron bajo restricción alimentaria desde la concepción hasta los dos años con aquellos que no, hallaron que los primeros tenían un riesgo 17% menor de sufrir ansiedad y un 14% menor de padecer depresión en la adultez.",
+    "Los beneficios fueron más pronunciados en el grupo con restricción prolongada durante los primeros 1.000 días tras la concepción, donde el riesgo relativo de ansiedad bajó un 24% y el de depresión un 21%. Además, en estos individuos, los diagnósticos de salud mental tendieron a ocurrir entre dos y cuatro años más tarde que en el grupo de control expuesto a mayor consumo de azúcar.",
+    "Los autores sugieren que la nutrición en etapas críticas del desarrollo podría moldear la regulación del estrés, los procesos inflamatorios y el desarrollo cerebral. No obstante, aclaran que el estudio es observacional y muestra asociaciones estadísticas, no una causalidad directa, por lo que se requieren más investigaciones para confirmar los mecanismos biológicos subyacentes.",
+    "Estos hallazgos refuerzan la importancia de la programación nutricional temprana para la salud pública. Los especialistas recalcan que, ante dudas sobre alimentación infantil y salud mental, es fundamental la consulta con profesionales para abordar cada caso de manera personalizada y basada en evidencia."
+   ],
+   "importa": "Aporta evidencia científica sobre el impacto de la nutrición temprana en la prevención de trastornos de salud mental prevalentes en la vida adulta.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/tendencias/noticia/los-efectos-que-tiene-consumir-menos-azucar-en-la-salud-mental-segun-un-estudio/",
+   "titulo_original": "Los efectos que tiene consumir menos azúcar en la salud mental, según un estudio",
+   "imagen": "https://www.latercera.com/resizer/v2/C2N6ZFGVLBHU5HEFQZ2YABEKQ4.jpg?auth=18ac263ba44799f84be04cc00e3ae1a5c4a5380c4381ac0e2d91e24fcfcbc51d&smart=true&width=3000&height=2000",
+   "publicado": "2026-12-27T12:01:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Boric entrega a Kast propuesta con 10 exministros por emergencia en Los Bronces",
+   "bajada": "El expresidente entregó un documento elaborado junto a su equipo para hacer frente a los derrames de Anglo American. Plantea evaluar el Estado de Catástrofe y crear un Cogrid Nacional.",
+   "cuerpo": [
+    "El expresidente Gabriel Boric sostuvo una conversación telefónica con el Mandatario José Antonio Kast para entregarle un documento técnico con propuestas frente a la crisis ambiental derivada de los derrames en la minera Los Bronces, de Anglo American. La iniciativa fue redactada en colaboración con diez exsecretarios de Estado de su administración.",
+    "El texto sitúa como prioridad absoluta la protección de la salud, la seguridad de la población, el resguardo del agua potable y el apoyo a la actividad agrícola. Entre las medidas de control inmediato, sugiere la creación de un Cogrid Nacional, evaluar la declaración de Estado de Catástrofe, entregar compensaciones urgentes a los afectados y evitar recortes financieros a los organismos fiscalizadores.",
+    "Respecto a la responsabilidad de la empresa Anglo American, la propuesta exige la instalación de un centro de mando con acceso total a la operación minera, la constitución de un fondo de mitigación y la solicitud de fianzas que garanticen las reparaciones pendientes. Asimismo, contempla el diseño de un plan de recuperación a largo plazo con seguimiento ambiental.",
+    "En el plano regulatorio, el documento insta a revisar las normas que fijan los límites de contaminantes en el agua potable, el agua de diálisis y los alimentos. El grupo firmante enfatizó la necesidad de convocar a la comunidad científica y movilizar las capacidades del sector público y privado para contener el impacto de la emergencia.",
+    "Entre los diez exministros que suscriben la propuesta figuran las exautoridades de Interior Álvaro Elizalde y Carolina Tohá, de Hacienda Nicolás Grau y Mario Marcel, y de Medio Ambiente Maisa Rojas, además de los titulares de Minería, Salud, Agricultura y Obras Públicas. El exmandatario reiteró la disposición de su equipo para colaborar de forma transversal con el Gobierno."
+   ],
+   "importa": "La contaminación de fuentes hídricas por la actividad minera impacta de forma directa la salud pública, la seguridad alimentaria y el suministro de insumos esenciales como el agua para diálisis.",
+   "fuente": "Cooperativa.cl: Noticias de Chile y el mundo - País, Deportes y más",
+   "url": "https://www.cooperativa.cl/noticias/pais/gabriel-boric/los-bronces-boric-entrego-a-kast-una-serie-de-propuestas-para-enfrentar/2026-12-26/181346.html",
+   "titulo_original": "Los Bronces: Boric entregó a Kast una serie de propuestas para enfrentar la emergencia ambiental",
+   "imagen": "https://www.cooperativa.cl/noticias/site/artic/20261226/imag/foto_0000000520261226181346.png",
+   "publicado": "2026-12-26T21:13:46+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Diego Schalper asume en Trabajo con foco en la gestión y el diálogo transversal",
+   "bajada": "El exdiputado abordó los desafíos de su llegada al ministerio tras la salida de Tomás Rau. Destacó el sello de gestión que busca imprimir a la agenda laboral y la necesidad de tender puentes con la oposición.",
+   "cuerpo": [
+    "Tras dejar su escaño parlamentario en Renovación Nacional, Diego Schalper asumió la titularidad del Ministerio del Trabajo en el Gobierno del Presidente José Antonio Kast. Su llegada se produce luego de la renuncia de Tomás Rau, motivada por desacuerdos con el ministro de Hacienda, Jorge Quiroz, en un contexto exigente para el mercado laboral.",
+    "En sus primeras declaraciones al frente de la cartera, Schalper detalló los tres encargos prioritarios formulados por el Mandatario: estructurar un plan de acción para fomentar la creación de puestos de trabajo con buenas condiciones laborales, fortalecer los puentes de diálogo con la oposición y los actores productivos, y mantener un constante despliegue territorial e informativo.",
+    "El nuevo titular del Trabajo señaló su intención de articular un estilo de gestión inspirado en la exigencia técnica y el sentido de urgencia que caracterizaron a la administración del fallecido expresidente Sebastián Piñera, buscando conciliar dicho rigor con la política de unidad convocada por la actual jefatura de Estado.",
+    "En cuanto a la formación profesional, el secretario de Estado remarcó su interés por impulsar modelos como la educación dual y la capacitación continua, apuntando a integrar de manera más efectiva a los trabajadores con las necesidades de la estructura productiva del país.",
+    "Respecto a la relación con las bancadas oficialistas y de oposición, Schalper desestimó los roces políticos previos y enfatizó que la prioridad de su gestión será convocar a los distintos sectores para avanzar en iniciativas legislativas que promuevan la estabilidad y generación de empleo."
+   ],
+   "importa": "Las orientaciones de la cartera de Trabajo determinan el dinamismo del empleo formal, el desarrollo de competencias laborales y las regulaciones que rigen las contrataciones en el sector público y privado.",
+   "fuente": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/27/diego-schalper-quiero-traer-al-gobierno-las-experiencias-que-vivimos-quienes-trabajamos-con-el-presidente-pinera/",
+   "titulo_original": "Diego Schalper: “Quiero traer al Gobierno las experiencias que vivimos quienes trabajamos con el presidente Piñera”",
+   "imagen": "https://static.theclinic.cl/media/2026/12/26-193217_1x3r_schalper.jpg",
+   "publicado": "2026-12-27T11:00:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "mundo",
+   "titular": "Ucrania confirma el uso de misiles balísticos propios contra fábrica militar en Rusia",
+   "bajada": "El presidente Zelenski informó la destrucción de instalaciones dedicadas a componentes para misiles rusos mediante el proyectil FP-7. Se trata del primer ataque en territorio ruso realizado con balística de desarrollo ucraniano.",
+   "cuerpo": [
+    "El presidente de Ucrania, Volodímir Zelenski, confirmó la ejecución de un ataque contra la fábrica Elektrodetal, situada en la región rusa de Briansk. En la operación militar se empleó el misil balístico de fabricación local FP-7, en combinación con proyectiles FP-5, Neptune y Sapsán.",
+    "Las instalaciones afectadas en territorio ruso producen componentes críticos utilizados en la fabricación de misiles Iskander y Kinzhal, los cuales han sido empleados de manera recurrente por las fuerzas de Moscú para atacar centros urbanos e infraestructura ucraniana.",
+    "Zelenski destacó que este operativo representa la primera ocasión en que el ejército ucraniano logra destruir un objetivo estratégico dentro de la Federación de Rusia utilizando exclusivamente sus propias capacidades balísticas, cumpliendo un objetivo militar fijado para el año 2026.",
+    "Desarrollado por la empresa nacional Fire Point, el misil FP-7 posee un alcance estimado de entre 200 y 300 kilómetros y constituye una alternativa de menor costo frente a los sistemas occidentales como el ATACMS estadounidense. Su despliegue busca reducir la dependencia del suministro militar extranjero.",
+    "Este ataque supone el segundo uso reportado de este tipo de proyectil por parte de las fuerzas armadas ucranianas, las cuales han debido recurrir habitualmente a drones y misiles de crucero para suplir la desventaja en material balístico frente a Rusia."
+   ],
+   "importa": "El desarrollo de tecnología balística propia por parte de Ucrania altera la dinámica táctica del conflicto e incide en los equilibrios del suministro defensivo internacional.",
+   "fuente": "Deutsche Welle: DW.COM Spanish",
+   "url": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-xml-mrss",
+   "titulo_original": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
+   "imagen": "https://static.dw.com/image/80279921_6.jpg",
+   "publicado": "2026-12-27T14:37:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "Modelos de mundo: el reto de llevar la inteligencia artificial a la realidad física",
+   "bajada": "A diferencia de los modelos de lenguaje, la IA orientada a la robótica enfrenta la falta de datos y la lentitud de las pruebas en el entorno físico.",
+   "cuerpo": [
+    "Más allá de los modelos de lenguaje y los asistentes virtuales, la investigación en inteligencia artificial busca dominar el espacio físico mediante los denominados «modelos de mundo». Estas tecnologías están diseñadas para interpretar las leyes de la física, la percepción de objetos y la dinámica del movimiento, sirviendo como estructura cognitiva para que los robots logren generalizar sus tareas en entornos diversos.",
+    "Durante la reciente Web Summit en Lisboa, especialistas abordaron las dificultades para escalar este ámbito. Abhinav Gupta, cofundador de Skild AI —empresa valorada en 14.000 millones de dólares con respaldo de Softbank y Sequoia Capital—, explicó que la robótica no dispone de una base de datos masiva comparada con internet. Asimismo, el elevado costo y la lentitud del hardware complican la recolección de información tanto en la fase preliminar como en el ajuste fino posterior.",
+    "A este obstáculo se suma el tiempo de verificación. Cristian Bodnar, cofundador de la firma de IA física Prometheus junto a Jeff Bezos, señaló que el principal cuello de botella radica en que la comprobación física requiere construir y probar la máquina en la realidad. Según Bodnar, plataformas actuales como Sora o Nvidia Cosmos aún poseen una comprensión física intuitiva comparable a la de un niño pequeño.",
+    "Pese a los retos, el sector registra una intensa actividad. Firmas consolidadas y startups aceleran sus desarrollos: Nvidia impulsó la plataforma Cosmos, Google cuenta con Genie y Gemini Robotics, mientras referentes del sector como Yann LeCun (AMI Labs) y Fei-Fei Li (World Labs, adquirida por AMD) exploran distintas aproximaciones. En tanto, desarrolladores como Skild AI ya prueban modelos agnósticos de hardware en líneas de producción en alianza con firmas como ABB Robotics, Fanuc y Foxconn."
+   ],
+   "importa": "Permite comprender los desafíos técnicos reales de la automatización industrial y los límites actuales en el desarrollo de robótica avanzada.",
+   "fuente": "Xataka",
+   "url": "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
+   "titulo_original": "Cristian Bodnar, cofundador de Prometheus: \"El mundo físico será el cuello de botella de la IA, necesitas construir para saber si funciona\"",
+   "imagen": "https://i.blogs.es/3411a3/bodnar-ai-prometheus/840_560.jpeg",
+   "publicado": "2026-12-27T12:00:28+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "Kate Crawford alerta sobre el impacto de la IA en la construcción social",
+   "bajada": "La investigadora australiana manifiesta su preocupación ante el escenario en que la inteligencia artificial comienza a desarrollar nuevas inteligencias.",
+   "cuerpo": [
+    "La académica e investigadora australiana Kate Crawford, referente en el análisis del impacto social de las tecnologías emergentes, ha manifestado su inquietud ante la fase en que los sistemas de inteligencia artificial comienzan a desarrollar nuevas variantes de esta tecnología.",
+    "Crawford advierte que esta evolución plantea interrogantes sobre sus efectos en la construcción de la identidad individual y en la estructura del entorno social."
+   ],
+   "importa": "Invita a evaluar las implicancias éticas y sociales derivadas del avance de sistemas tecnológicos autónomos.",
+   "fuente": "Tecnología en EL PAÍS",
+   "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
+   "titulo_original": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/3GN3CQ2ELFB5LBOQ5BBXWHHHDM.tiff?auth=7fd3305947410701086c26634883fbfa723627d5c6070cf360e0933347667400",
+   "publicado": "2026-12-27T04:30:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "Logran ejecutar el núcleo de iOS en teléfonos Android con ayuda de IA",
+   "bajada": "El proyecto independiente HackiOS consigue arrancar el sistema operativo de Apple en hardware ajeno gracias al impulso de herramientas de programación asistida.",
+   "cuerpo": [
+    "A pesar de que las plataformas móviles de Apple y Google comparten la arquitectura de procesamiento ARM, la naturaleza cerrada del firmware y los controladores de iOS impidió históricamente su ejecución en hardware ajeno. Sin embargo, el avance de las herramientas de programación asistidas por inteligencia artificial permitió concretar un hito técnico: arrancar el núcleo de iOS sobre dispositivos fabricados para Android.",
+    "El proyecto, llamado HackiOS y desarrollado por el usuario «OOSexGang», modifica la secuencia de inicio a bajo nivel sin recurrir a emulación ni máquinas virtuales. A través de una implementación UEFI personalizada basada en OpenCore y OpenDuet, la herramienta carga en la memoria RAM una versión adaptada del kernel XNU de código abierto junto con reemplazos para componentes propietarios. Al ejecutarse directamente en la RAM, el teléfono vuelve a Android de forma limpia tras un reinicio.",
+    "La iniciativa ha alcanzado la pantalla de inicio de versiones como iOS 27.2 en terminales Xiaomi 11 Lite 5G y OnePlus Ace 6T, acumulando adaptaciones para decenas de procesadores y fabricantes. Pese a los avances, sus creadores aclaran que se trata de una plataforma de investigación: la ausencia de controladores específicos para chips Qualcomm o MediaTek limita funciones críticas como la cámara, el Wi-Fi o el acceso a la tienda de aplicaciones.",
+    "En paralelo a HackiOS, han surgido alternativas como iDroid y Silike, enfocadas en crear capas de compatibilidad para ejecutar aplicaciones de Apple sobre Android. Estos experimentos comunitarios demuestran que las barreras operativas entre ambos ecosistemas responden cada vez más a restricciones de software que a incompatibilidades del silicio."
+   ],
+   "importa": "Muestra cómo el desarrollo asistido por IA acelera la ingeniería inversa y tensiona los límites impuestos por el software propietario.",
+   "fuente": "Xataka",
+   "url": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+   "titulo_original": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
+   "imagen": "https://i.blogs.es/dcd6d5/ios-en-android-1-/840_560.jpeg",
+   "publicado": "2026-12-27T12:30:28+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_chile",
+   "titular": "Juan Andrés Fontaine asumirá la presidencia del Banco Central con un sello pragmático",
+   "bajada": "El economista reemplazará a Rosanna Costa a partir de febrero. Su gestión buscará fortalecer la conducción de expectativas del mercado y dejar atrás la pasividad ante la inflación y el ciclo recesivo.",
+   "cuerpo": [
+    "El próximo 3 de febrero, Juan Andrés Fontaine asumirá la presidencia del Banco Central de Chile, tras la sorpresiva renuncia de Rosanna Costa a principios de este mes. El exministro de Economía y Obras Públicas de los gobiernos de Sebastián Piñera toma las riendas del instituto emisor en un momento complejo, marcado por una inflación que bordea el 5% y una actividad económica que sigue estacionada en un ciclo recesivo.",
+    "Durante décadas, Fontaine fue un nombre recurrente para integrar el Consejo del organismo emisor, pero su nombramiento se vio postergado por sectores de la centroizquierda que lo asociaban a la escuela ortodoxa de los «Chicago boys». No obstante, en los últimos años ha prevalecido una lectura distinta sobre su figura, destacando la flexibilidad y el pragmatismo que ha demostrado a lo largo de su trayectoria en la vida pública.",
+    "En su discurso ante el Senado —donde su designación fue aprobada por 38 votos a favor, dos en contra y dos abstenciones—, Fontaine argumentó que mantener una inflación baja responde a una necesidad social de primer orden más que a un dogmatismo técnico. En la instancia, citó tanto a John Maynard Keynes como a Joseph Schumpeter, y recalcó que el Banco Central debe ejercer un rol activo en liderar las expectativas del mercado mediante una transmisión clara de los datos macroeconómicos.",
+    "Esta mirada sintoniza con las prioridades del Ministerio de Hacienda, donde existía incomodidad respecto de la pasividad del Banco Central en la formación de expectativas y el manejo del tipo de cambio. Con este relevo, el Ejecutivo confía en superar dicho déficit comunicacional, manteniendo el esquema de metas de inflación y la flexibilidad cambiaria implementados desde el año 2000.",
+    "Quienes valoran su trayectoria recuerdan su paso como director de Estudios de la institución entre 1984 y 1990. En esa época fue artífice clave de la autonomía del banco e impulsó el uso de la tasa de interés como principal herramienta contra la inflación —en lugar de los agregados monetarios vigentes entonces—, una medida controvertida que se distanció de la ortodoxia de Milton Friedman y favoreció la estabilidad de la economía."
+   ],
+   "importa": "La conducción de la política monetaria incide de forma directa en el costo del crédito, las tasas de interés y la contención de la inflación que afecta el costo de la vida.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/juan-andres-fontaine-los-episodios-que-marcan-el-estilo-del-futuro-presidente-del-banco-central/",
+   "titulo_original": "Juan Andrés Fontaine: Los episodios que marcan el estilo del futuro presidente del Banco Central",
+   "imagen": "https://www.latercera.com/resizer/v2/ROMWEGDX75GFHPFG5WM6KEO334.jpeg?auth=938ece819a540e308c6b919d3e1f851770ed04fd295a9c69962488b2d990b469&smart=true&width=2400&height=1600",
+   "publicado": "2026-12-27T10:00:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_mundo",
+   "titular": "Pekín advierte un caos en las cadenas globales si Trump firma la ley de control de chips",
+   "bajada": "El Ministerio de Comercio chino prometió represalias ante la iniciativa estadounidense que restringe exportaciones tecnológicas. Washington defiende el proyecto tras el escándalo de contrabando en Nvidia.",
+   "cuerpo": [
+    "El Ministerio de Comercio de China advirtió que la aprobación de la nueva legislación estadounidense que restringe las exportaciones de semiconductores avanzados provocará graves distorsiones en las cadenas internacionales de producción. La entidad asiática aseguró que adoptará contramedidas firmes para defender su soberanía e intereses de desarrollo si la normativa entra en vigor, atribuyendo a Washington toda la responsabilidad por los eventuales perjuicios al comercio global.",
+    "Las declaraciones del gobierno chino se produjeron un día después de que el presidente de Estados Unidos, Donald Trump, confirmara la recepción del proyecto de ley despachado por el Congreso. A pesar de haber manifestado reservas iniciales por el impacto en los mercados, el mandatario estadounidense ratificó su intención de promulgar la norma, asegurando mantener la confianza en que el vínculo bilateral no sufrirá daños irreparables.",
+    "En sus intervenciones públicas, Trump sostuvo que Washington mantendrá la prohibición sobre los chips de gama alta hacia China, aunque continuará vendiendo componentes de menor tecnología. Las discrepancias normativas surgen poco después de que ambas potencias acordaran prorrogar por seis meses la tregua arancelaria comercial, tras el encuentro sostenido por Trump y el presidente chino Xi Jinping en la cumbre del G20 realizada en Miami.",
+    "La iniciativa legislativa concitó el apoyo transversal de congresistas republicanos y demócratas tras destaparse un escándalo relacionado con la firma tecnológica Nvidia. Las investigaciones apuntan a un presunto esquema de contrabando de semiconductores de alta gama hacia el mercado chino, caso que incluye acusaciones vinculadas a una supuesta relación extramatrimonial del consejero delegado de la empresa, Jensen Huang, con una mujer investigada por presunto espionaje.",
+    "Con la firma de esta normativa, el escenario de competencia tecnológica global suma un nuevo factor de incertidumbre. La eventual aplicación de contramedidas por parte de Pekín amenaza con desatar un nuevo ciclo de fricción comercial y logística en la industria electrónica internacional."
+   ],
+   "importa": "Las tensiones en el comercio de tecnología de alta gama amenazan con encarecer los insumos electrónicos y alterar el abastecimiento técnico global.",
+   "fuente": "Deutsche Welle: DW.COM - Economía",
+   "url": "https://www.dw.com/es/china-prevé-caos-si-trump-firma-la-ley-de-restricción-de-chips/a-80296674?maca=spa-rss-sp-eco-1009-xml-mrss",
+   "titulo_original": "China prevé \"caos\" si Trump firma la ley de restricción de chips",
+   "imagen": "https://static.dw.com/image/79428023_6.jpg",
+   "publicado": "2026-12-26T04:03:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "cultura",
+   "titular": "Margarita García Robayo explora la memoria y el racismo heredado en «Querida Sharik»",
+   "bajada": "Con su novela «Querida Sharik», galardonada con el Premio Herralde, la autora colombiana indaga en la identidad, la vergüenza y los vacíos del pasado familiar a través del formato epistolar.",
+   "cuerpo": [
+    "La escritora colombiana Margarita García Robayo presenta su nueva obra, «Querida Sharik», publicada por la editorial Anagrama. Con este título, la autora obtuvo el prestigioso Premio Herralde de Novela, distinción que previamente ha recaído en figuras de las letras chilenas como Roberto Bolaño en 1998 y Cynthia Rimsky en 2024. La trama sigue a una mujer que, tras someterse a un examen de ADN, descubre que su linaje proviene de una mujer angoleña trasladada como esclava a América. Tras unas fallidas vacaciones familiares, la protagonista decide quedarse sola y comenzar una correspondencia epistolar con esta antepasada, a quien bautiza como Sharik, recurriendo incluso a herramientas de inteligencia artificial para fabular su historia.",
+    "A través de este relato epistolar, García Robayo examina cómo las dinámicas de racismo, negación y blanqueamiento se transmiten entre generaciones. La autora expone que la vergüenza ligada al origen social y étnico es un sentimiento profundo e internalizado que resulta complejo de desactivar. Según plantea, en diversos contextos latinoamericanos el arraigo de modelos hegemónicos suele sepultar el pasado violento, convirtiendo el rechazo a las propias raíces en una conducta cotidiana vivida sin cuestionamiento ético.",
+    "El formato epistolar le otorga a la narradora una libertad expresiva sin el temor al juicio directo, permitiéndole abordar los vicios de su estirpe con soltura. En las cartas conviven la memoria familiar, el deseo, la cotidianeidad y un uso medido del humor. Para García Robayo, la comedia funciona como un recurso esencial que permite señalar lo grotesco o lo grave de una realidad sin caer en la solemnidad ni descender a la banalidad, actuando como una alerta necesaria ante situaciones difíciles.",
+    "Radicada desde hace años en Buenos Aires, la escritora destaca que la distancia respecto a su Caribe natal le brinda la perspectiva requerida para contemplar sus temas de interés con mayor amplitud. El reconocimiento del Premio Herralde representa para ella un espaldarazo decisivo en un oficio exigente. Respecto a las herramientas tecnológicas en la literatura, mantiene que la creación responde a una necesidad personal intransferible de indagación e interpretación del presente."
+   ],
+   "importa": "La obra invita a reflexionar sobre cómo la genética, la memoria familiar y los sesgos culturales heredados condicionan la identidad en la América Latina contemporánea.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/margarita-garcia-robayo-la-verguenza-se-hereda-y-cuesta-mucho-romper-esa-inercia/",
+   "titulo_original": "Margarita García Robayo: “La vergüenza se hereda y cuesta mucho romper esa inercia”",
+   "imagen": "https://www.latercera.com/resizer/v2/EN75VESPXFEDBC3QCUEA6UR4KM.jpg?auth=f8e26831c765e5979bea45b52d3ac08b2eaf1d99397b5bb773c4142c0193428e&smart=true&width=1200&height=800",
+   "publicado": "2026-12-26T23:02:51+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "capsula",
+   "titular": "Gustave Eiffel: la ingeniería de precisión que marcó un siglo y cruzó el océano",
+   "bajada": "A un nuevo aniversario del deceso del célebre ingeniero francés, recordamos su dominio del hierro, sus aportes a la ciencia y la huella tangible de sus obras en el territorio chileno.",
+   "cuerpo": [
+    "El 27 de diciembre de 1923 falleció en París, a los 91 años, Alexandre Gustave Eiffel. Graduado de la École centrale Paris en 1855, el profesional francés pasaría a la historia universal por dominar el uso estructural del hierro en una era de acelerada industrialización. Sin embargo, su apellido —asociado para siempre al monumento más icónico de Francia— no fue cambiado oficialmente sino hasta 1880, a sus 48 años. Registrado al nacer como «Bonickhausen dit Eiffel», su familia había adoptado el apelativo en referencia a la región alemana de Eifel para facilitar su pronunciación en francés.",
+    "Aunque la memoria colectiva lo vincula de inmediato a la torre erigida para la Exposición Universal de París de 1889 —cuyo diseño inicial correspondió a Émile Nouguier y Maurice Koechlin—, la producción de su consultora Eiffel et Cie. fue vasta y multidisciplinaria. Eiffel diseñó la estructura interna de la Estatua de la Libertad en Nueva York, el viaducto María Pía en Portugal mediante novedosas técnicas de cálculo estructural, y emblemáticas obras efímeras como La Ruche.",
+    "La huella de su firma se extendió con fuerza por Sudamérica. Si bien la autoría de la Estación Central de Santiago le es atribuida de forma errónea —pues fue diseñada por su competidor Schneider—, la presencia de Eiffel es real en el norte de Chile. La Catedral de San Marcos de Arica y el antiguo edificio de la Aduana fueron construidos por su empresa. Tras el escándalo financiero del canal de Panamá, del cual fue absuelto, Eiffel se retiró de la construcción para dedicar sus últimas décadas a investigaciones fundamentales en meteorología y aerodinámica."
+   ],
+   "importa": "Dato para recordar: Aunque popularmente se le adjudica la Estación Central de Santiago, esa obra perteneció a la firma Schneider. Las verdaderas obras de Eiffel en Chile son la Catedral de San Marcos de Arica y la antigua Aduana de la misma ciudad.",
+   "fuente": "Wikipedia en español",
+   "url": "https://es.wikipedia.org/wiki/Gustave_Eiffel",
+   "titulo_original": "Gustave Eiffel",
+   "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gustave_Eiffel_1888_Nadar2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "capsula": true
+  },
+  {
+   "seccion": "futbol",
+   "seccion_nombre": "Fútbol chileno",
+   "cupo": "futbol",
+   "titular": "Germán Lanaro asume la dirección técnica de Ñublense para la temporada 2027",
+   "bajada": "El exdefensor multicampeón con Universidad Católica tendrá su primera experiencia en la Primera División chilena, liderando el proyecto de los Diablos Rojos en el plano local e internacional.",
+   "cuerpo": [
+    "Ñublense de Chillán oficializó la contratación de Germán Lanaro como su nuevo director técnico para la temporada 2027. El exdefensor argentino nacionalizado chileno llega a la Región de Ñuble con la misión de encabezar un proceso que incluye no solo el torneo nacional, sino también la participación del club en la Copa Sudamericana, donde enfrentarán a Deportes Limache en la fase preliminar para buscar un cupo en la fase de grupos.",
+    "Lanaro es un nombre ampliamente reconocido en el medio local debido a su exitosa trayectoria como futbolista. Tras su llegada a Palestino en 2014, dio el salto a Universidad Católica en 2015, club donde permaneció ocho años y se convirtió en una pieza fundamental de la época más laureada de la institución. En su palmarés destacan diez títulos con la escuadra cruzada, incluyendo el histórico tetracampeonato obtenido entre los años 2018 y 2021.",
+    "Su transición a la dirección técnica comenzó como asistente de Pablo Guede, quien fuera su mentor en Palestino y Nueva Chicago. Bajo el mando de Guede, Lanaro integró los cuerpos técnicos de Argentinos Juniors y el Puebla de México. Posteriormente, en 2026, se desempeñó como ayudante de Felipe Gutiérrez en Deportes La Serena, sumando experiencia en el fútbol nacional antes de dar el paso definitivo a la conducción principal de un equipo.",
+    "El nuevo estratega de los Diablos Rojos ya tuvo una breve incursión como jefe técnico en solitario durante 2026, cuando dirigió a Nueva Chicago en la Primera Nacional de Argentina. Aunque su paso por el club de Mataderos fue corto —apenas nueve partidos entre mayo y agosto—, esta experiencia previa le permitió asentar las bases de su metodología de trabajo antes de retornar al fútbol chileno en este nuevo rol de liderazgo.",
+    "Para este desafío en Chillán, Lanaro contará con Sebastián Núñez como asistente técnico. Núñez aporta un recorrido significativo en el fútbol de ascenso y una trayectoria internacional reciente en Bolivia, lo que complementará el perfil del cuerpo técnico. El objetivo inmediato de la institución será consolidar un estilo de juego competitivo que les permita afrontar con éxito el retorno a las competencias continentales el próximo año."
+   ],
+   "importa": "La llegada de un referente del fútbol nacional al banco de Chillán marca el inicio de un proyecto ambicioso que busca consolidar a Ñublense en la competencia internacional.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/su-primer-desafio-dirigiendo-en-primera-division-german-lanaro-asume-la-banca-de-nublense/",
+   "titulo_original": "Su primer desafío dirigiendo en Primera División: Germán Lanaro asume la banca de Ñublense",
+   "imagen": "https://www.latercera.com/resizer/v2/ZRLNEFUET5GKNICMUIG6MRPR4E.jpg?auth=008a004866ead28c3dd3902f6d1de9f4929023ba6f19380cb765a4215fa2e7cb&smart=true&width=1280&height=854",
+   "publicado": "2026-12-26T20:28:59+00:00",
+   "idioma_original": "es",
+   "nota": null
+  }
+ ]
+}
