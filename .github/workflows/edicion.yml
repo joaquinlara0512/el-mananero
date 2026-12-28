@@ -11,6 +11,10 @@ on:
     - cron: "19 10 * * *"
     - cron: "7 11 * * *"
     - cron: "43 12 * * *"
+    # GitHub está atrasando estas tareas entre 6 y 11 horas. Estos intentos nocturnos (cada 2 h,
+    # desde las 15:17 a las 03:17 de Chile en verano) terminan ejecutándose en la madrugada.
+    # Si corren antes de medianoche en Chile solo revisan la edición del día anterior.
+    - cron: "17 18,20,22,0,2,4,6 * * *"
   workflow_dispatch:
     inputs:
       force:
