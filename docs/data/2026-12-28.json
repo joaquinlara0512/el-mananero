@@ -1,0 +1,351 @@
+{
+ "fecha": "2026-12-28",
+ "generado": "2026-12-28T19:10:16.058876+00:00",
+ "modo": "ia",
+ "articulos": [
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "Hallan mecanismo natural que reduce la toxicidad en inmunoterapias contra el cáncer",
+   "bajada": "Investigadores de la Universidad de California en Los Ángeles descubrieron que las células CAR-NKT eliminan macrófagos hiperactivos responsables de inflamaciones graves.",
+   "cuerpo": [
+    "Un equipo de científicos de la Universidad de California en Los Ángeles (UCLA) identificó un mecanismo biológico que explica por qué un tipo prometedor de inmunoterapia contra el cáncer resulta más seguro que la terapia convencional con células CAR-T, sin comprometer su capacidad de combatir tumores.",
+    "El estudio, publicado en la revista Nature Progress Oncology, se centró en las células T asesinas naturales modificadas genéticamente, conocidas como células CAR-NKT.",
+    "Los investigadores hallaron que las células CAR-NKT poseen la capacidad natural de reconocer y eliminar los macrófagos hiperactivos. Estas células inmunitarias son las encargadas de desencadenar el síndrome de liberación de citocinas, una respuesta inflamatoria potencialmente mortal asociada a la inmunoterapia celular.",
+    "Aunque la fuente no especifica el tamaño de la muestra ni la fase experimental, la caracterización de esta vía protectora aporta antecedentes clave para el diseño de tratamientos celulares más seguros."
+   ],
+   "importa": "Aporta claves para desarrollar tratamientos oncológicos efectivos con menor riesgo de complicaciones inflamatorias graves.",
+   "fuente": "Medical Xpress - latest medical and health news stories",
+   "url": "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html",
+   "titulo_original": "Scientists uncover natural safety mechanism in cancer-fighting immune cells",
+   "imagen": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-colorful-immune.jpg",
+   "publicado": "2026-12-28T17:40:04+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "El selenio activa un interruptor biológico clave para frenar la inflamación intestinal",
+   "bajada": "Científicos de Penn State descubrieron que este mineral favorece la reparación de tejidos y la resolución de la inflamación en modelos preclínicos de colitis.",
+   "cuerpo": [
+    "Investigadores de la Universidad Estatal de Pensilvania (Penn State) descubrieron que el selenio, un mineral esencial presente en castañas de Brasil, mariscos y huevos, cumple un rol fundamental en la resolución de la inflamación intestinal. El hallazgo, publicado en Science Advances, abre nuevas vías para el abordaje de la enfermedad inflamatoria intestinal, condición que afecta a tres millones de personas en Estados Unidos.",
+    "En experimentos preclínicos con modelos murinos de colitis y células inmunitarias humanas, el equipo liderado por K. Sandeep Prabhu observó que el selenio de la dieta induce a los macrófagos a producir selenoproteína W. Esta molécula actúa como un interruptor biológico al regular la proteína de señalización Rac1, permitiendo a los macrófagos estructurar proyecciones en forma de «copa» en su membrana.",
+    "Dichas estructuras permiten la eferocitosis, proceso mediante el cual los macrófagos devoran y eliminan los restos celulares generados durante la inflamación. A su vez, esta dinámica estimula la expresión de la enzima ciclooxigenasa-1 (COX-1), indispensable para sintetizar las moléculas que devuelven la homeostasis a los tejidos.",
+    "En ratones cuyos macrófagos no expresaban selenoproteína W, la inflamación del colon no logró resolverse. Asimismo, el análisis de datos públicos de muestras de tejido de pacientes con colitis ulcerosa reveló que las personas con la enfermedad activa presentan niveles más bajos de selenoproteína W y COX-1 en comparación con quienes están en remisión.",
+    "Como cautela, los autores destacan que se requiere más investigación para determinar si la modulación de esta ruta metabólica puede transformarse en tratamientos eficaces y seguros para los seres humanos."
+   ],
+   "importa": "Permite comprender cómo la nutrición y ciertas vías enzimáticas ayudan a recuperar el equilibrio celular en patologías inflamatorias crónicas.",
+   "fuente": "Health & Medicine News -- ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+   "titulo_original": "A common mineral may hold the key to shutting down gut inflammation",
+   "imagen": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
+   "publicado": "2026-12-28T15:23:23+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "California prohíbe a aseguradoras de vida y discapacidad el uso de datos genéticos",
+   "bajada": "La nueva ley estatal cierra los vacíos de la legislación federal sobre privacidad de ADN en seguros no médicos a contar del 1 de enero.",
+   "cuerpo": [
+    "A contar del 1 de enero, comenzará a regir en California la Ley de Protección de Información Genética, la cual prohíbe a las compañías de seguros de vida, de cuidados a largo plazo y de invalidez no médica emplear datos genéticos en sus evaluaciones de riesgo y tarifación de pólizas.",
+    "La normativa convierte a California en el segundo estado de Estados Unidos, después de Florida en 2020, en cerrar las brechas de la ley federal GINA de 2008. Dicha ley protegió el acceso al empleo y a los seguros de salud frente a la discriminación genética, pero dejó fuera a otros rubros aseguradores para facilitar su aprobación parlamentaria.",
+    "El avance legal ocurre en un momento en que los test genéticos se han vuelto de uso frecuente en la práctica médica y en servicios de venta directa al consumidor. No obstante, especialistas en derecho en salud como Anya Prince advierten que la mayoría de los estados todavía permite a las aseguradoras exigir acceso a datos del historial médico, pudiendo rechazar solicitudes si el usuario no otorga su consentimiento.",
+    "Por su parte, el Consejo Americano de Aseguradores de Vida (ACLI) expresó su rechazo a la norma californiana, argumentando que limitar el acceso a información médica relevante podría encarecer las primas y reducir el acceso a cobertura para familias de ingresos medios."
+   ],
+   "importa": "Muestra la evolución del debate sobre la privacidad genómica y el límite del uso de datos de salud en el mercado financiero y de seguros.",
+   "fuente": "STAT",
+   "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+   "titulo_original": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+   "imagen": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_188538682-1024x576.jpeg",
+   "publicado": "2026-12-28T09:30:00+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "Ariztía impugna proyecto de residuos en Arica por alto riesgo sanitario de influenza aviar",
+   "bajada": "La empresa solicitó revocar el permiso ambiental de un relleno sanitario a 500 metros de sus planteles, alertando sobre un posible impacto bioseguro e industrial.",
+   "cuerpo": [
+    "Agrícola Tarapacá, filial de la avícola Ariztía, presentó una reclamación ante la Dirección Ejecutiva del Servicio de Evaluación Ambiental (SEA) para revocar la resolución de calificación ambiental del proyecto CGIRA, perteneciente a la empresa canadiense Ebi Chile en Arica. La iniciativa contempla una inversión de US$4 millones para instalar un relleno sanitario y plantas de reciclaje y compostaje.",
+    "La firma avícola argumentó que la ubicación del relleno, a menos de 500 metros de sus instalaciones, genera un riesgo sanitario grave e irreversible. Sostienen que la presencia de basura atraerá aves silvestres como gaviotas y jotes, potenciales transmisoras de influenza aviar, lo que amenazaría una producción que genera 23.400 toneladas de carne de pollo y 144 millones de huevos al año.",
+    "En el recurso, la empresa expuso fallas en la evaluación de olores, imprecisiones en los datos meteorológicos y deficiencias en el levantamiento de avifauna nocturna. La operación integrada de Ariztía representa el segundo empleador privado no minero de la Región de Arica y Parinacota, generando 661 empleos directos y más de 2.700 puestos indirectos.",
+    "Por su parte, el titular del proyecto solicitó mantener firme la aprobación ambiental, argumentando que Ariztía no acreditó una afectación directa sino un riesgo hipotético. Ebi Chile señaló que la prevención de la influenza aviar recae por ley en el titular del plantel avícola mediante fiscalización del SAG, recordando que el virus circula en la zona desde 2022."
+   ],
+   "importa": "Da cuenta de los conflictos de bioseguridad entre la gestión de residuos urbanos e industrias agroalimentarias sensibles en regiones del país.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/ariztia-arremete-contra-proyecto-de-residuos-de-empresa-canadiense-en-arica-y-acusa-riesgo-sanitario-grave-e-irreversible/",
+   "titulo_original": "Ariztía arremete contra proyecto de residuos de empresa canadiense en Arica y acusa “riesgo sanitario grave e irreversible”",
+   "imagen": "https://www.latercera.com/resizer/v2/A5GLKULYXRDBHDWZ67WS2LJJUM.jpg?auth=950ba498b02f27d74b336913d7e53d531d4e58a986269e3d7442dcac5c4e159c&smart=true&width=940&height=530",
+   "publicado": "2026-12-28T14:50:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "El comercio minorista de Santiago anota leve repunte en noviembre tras tres meses de caídas",
+   "bajada": "Las ventas presenciales en la Región Metropolitana crecieron un 1,5 %, impulsadas por promociones y compras adelantadas de Navidad.",
+   "cuerpo": [
+    "Las ventas presenciales del comercio minorista en la Región Metropolitana registraron un aumento de 1,5 % interanual en noviembre, cortando tres meses seguidos de números rojos, según datos de la Cámara Nacional de Comercio (CNC). A pesar de esta cifra, el sector acumula una contracción de 0,3 % en los primeros once meses del año.",
+    "El incremento del mes estuvo liderado por el rubro de Artefactos Eléctricos con un 9,6 %, con alzas destacadas en Electrónica (19,7 %) y Electrodomésticos (9,5 %), además de crecimientos en Vestuario (4,7 %) y Calzado (2,1 %). Desde el gremio asociaron estos números al impacto de las campañas de descuentos y al adelanto de las compras navideñas por parte de los consumidores.",
+    "En contraste, la Línea Tradicional de Supermercados cayó un 2,7 %, mientras que Muebles y Línea Hogar retrocedieron un 6,2 % y 1,5 % respectivamente. Bernardita Silva, gerenta de estudios de la CNC, precisó que estos resultados muestran una recuperación acotada a ciertos rubros y no una mejora generalizada de la actividad comercial.",
+    "Las proyecciones para el cierre de año se mantienen cautas debido a presiones inflacionarias cercanas al 5 %, el encarecimiento del dólar y un mercado laboral debilitado, factores que continuarán restringiendo la capacidad de gasto de los hogares."
+   ],
+   "importa": "Ofrece un panorama sobre la capacidad de consumo de las familias y las presiones inflacionarias que afectan la economía local.",
+   "fuente": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/28/el-comercio-de-santiago-vuelve-a-crecer-tras-tres-meses-de-caidas-pero-persisten-las-dudas-sobre-su-recuperacion/",
+   "titulo_original": "El comercio de Santiago vuelve a crecer tras tres meses de caídas, pero persisten las dudas sobre su recuperación",
+   "imagen": "https://static.theclinic.cl/media/og-watermarked/20261228-1839018-btg-allendes-2.jpg",
+   "publicado": "2026-12-28T18:30:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Piden decretar estado de catástrofe por contaminación en el río Mapocho",
+   "bajada": "El gobernador Claudio Orrego y la oposición instaron al Gobierno a aplicar la medida tras los derrames de la minera Anglo American en Los Bronces, exigiendo mayor transparencia y ayudas estatales.",
+   "cuerpo": [
+    "El gobernador de la Región Metropolitana, Claudio Orrego, junto a los presidentes de los partidos de la oposición, solicitaron al Gobierno decretar estado de catástrofe ante los derrames ocurridos en la faena Los Bronces, perteneciente a la empresa Anglo American, los cuales afectaron la cuenca del río Mapocho. Tras una reunión sostenida esta mañana, las autoridades concluyeron que la medida otorgaría mejores herramientas para gestionar la crisis frente a la falta de claridad en el actuar de la minera.",
+    "Orrego argumentó que el estado de catástrofe es la herramienta concreta que permitiría al Ministerio instruir directamente a la compañía las acciones a seguir en resguardo del bien común. Aunque descartó que se busque una expropiación, el gobernador enfatizó la urgencia de contar con atribuciones ejecutivas mientras la emergencia permanezca activa. En paralelo, se anunció un plan de saneamiento que involucrará a 50 científicos para establecer una línea base ambiental y determinar las tareas de recuperación del ecosistema.",
+    "En el plano político, los dirigentes opositores descartaron impulsar una acusación constitucional contra la ministra del Medio Ambiente, Francisca Toledo, señalando que no corresponde buscar un provecho coyuntural. No obstante, cuestionaron la respuesta de Toledo y del titular de Agricultura, Jaime Campos, a quienes consideraron débiles en el manejo del evento, en contraste con la gestión del ministro de Minería, Daniel Mas.",
+    "La contingencia también ha generado preocupación por su impacto en el sector agrícola. En ese sentido, las autoridades solicitaron cuantificar los daños económicos para desplegar ayuda estatal inmediata, remarcando que los costos financieros deben ser asumidos por Anglo American. En tanto, desde el Frente Amplio y el PPD criticaron la falta de transparencia del Ejecutivo y demandaron liberar públicamente los datos técnicos de la emergencia.",
+    "La cita política no contó con la presencia del Partido Comunista, cuya directiva se restó del encuentro a raíz del ataque de Estados Unidos a Cuba. En forma paralela, alcaldes y representantes de las comunas de Lo Barnechea, Las Condes y Vitacura realizaron sus propias evaluaciones sobre la emergencia que afecta a la cuenca capitalina."
+   ],
+   "importa": "La emergencia en el río Mapocho compromete la seguridad ambiental de la Región Metropolitana y plantea exigencias de fiscalización estricta sobre la actividad industrial pesada.",
+   "fuente": "Cooperativa.cl: Noticias de Chile y el mundo - País, Deportes y más",
+   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-gore-metropolitano-y-oposicion-piden-decretar/2026-12-28/141228.html",
+   "titulo_original": "Contaminación del Mapocho: Gore metropolitano y oposición piden decretar estado de catástrofe",
+   "imagen": "https://www.cooperativa.cl/noticias/site/artic/20261228/imag/foto_0000000220261228141228.jpg",
+   "publicado": "2026-12-28T17:12:28+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Siete décadas de presiones y sanciones de Estados Unidos sobre el régimen cubano",
+   "bajada": "Desde la fallida invasión de bahía de Cochinos en 1961 hasta el reciente bloqueo petrolero de 2026, Washington ha mantenido diversas estrategias de intervención sin lograr desestabilizar el poder en La Habana.",
+   "cuerpo": [
+    "La relación entre Washington y La Habana ha estado marcada por casi 70 años de constantes esfuerzos estadounidenses por derrocar al régimen comunista instaurado en 1959 tras la caída de Fulgencio Batista. La primera gran ofensiva fue de carácter militar: en abril de 1961, durante la presidencia de John F. Kennedy, unos 1.400 exiliados entrenados por la CIA desembarcaron en bahía de Cochinos, sufriendo una rápida derrota a manos de las fuerzas cubanas.",
+    "Tras el fiasco inicial, la administración estadounidense implementó la operación Mongoose, una campaña orientada al sabotaje y a la desestabilización política. Revelaciones posteriores del Senado de EE. UU. confirmaron que la CIA diseñó múltiples planes para atentar contra Fidel Castro, los cuales incluyeron el uso de puros explosivos, sustancias tóxicas y bolígrafos envenenados, además del reclutamiento de miembros de la mafia, sin lograr éxito alguno.",
+    "Frente a la ineficacia de las operaciones clandestinas, Washington formalizó en 1962 un embargo económico que se mantiene vigente. La aplicación de este cerco comercial ha fluctuado según la administración de turno: mientras la presidencia de Barack Obama propició un acercamiento diplomático e histórico en 2016, los periodos de Donald Trump reendurecieron las restricciones, culminando en la imposición de un bloqueo petrolero en enero de 2026 tras la captura del presidente venezolano Nicolás Maduro.",
+    "A pesar del colapso del bloque soviético, las severas dificultades económicas y el impacto de las sanciones comerciales, la estructura de poder en Cuba ha permanecido inalterada. En el escenario actual, figuras del ámbito político estadounidense como el secretario de Estado Marco Rubio han instado a la prudencia, advirtiendo sobre los riesgos de eventuales intervenciones militares que carezcan de objetivos delimitados o de un plan de salida concreto."
+   ],
+   "importa": "El análisis histórico de la política exterior estadounidense hacia Cuba resulta clave para comprender la geopolítica hemisférica y la evolución de las tensiones bilaterales en la región.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/cuba-casi-70-anos-de-intentos-estadounidenses-por-derrocar-al-regimen/",
+   "titulo_original": "Cuba: casi 70 años de intentos estadounidenses por derrocar al régimen",
+   "imagen": "https://www.latercera.com/resizer/v2/XE3JASS34JGOTJR2MDLCN4DJRM.jpg?auth=ce96794da4703736a5934d92b6948333344ade47893d5311462dc6743b96abe1&smart=true&width=2048&height=1480",
+   "publicado": "2026-12-28T19:01:20+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "mundo",
+   "titular": "El académico Radomir Saicic arrasa en las elecciones presidenciales de Serbia",
+   "bajada": "El profesor de Química respaldado por el movimiento estudiantil obtuvo el 84,75 % de los votos, consolidando el giro político tras catorce años de dominio del partido del expresidente Aleksandar Vucic.",
+   "cuerpo": [
+    "El candidato independiente Radomir Saicic, un profesor de Química de 65 años sin trayectoria política previa, logró una victoria categórica en las elecciones presidenciales de Serbia al adjudicarse el 84,75 % de los sufragios en primera vuelta. El resultado, ratificado por la comisión electoral con el escrutinio de casi el 98 % de los centros de votación, consolida el cambio político iniciado a fines de 2026, cuando la oposición derrotó al Partido Progresista Serbio del expresidente Aleksandar Vucic.",
+    "Tras confirmarse los datos oficiales, Saicic abogó por fortalecer un sistema institucional donde la ciudadanía pueda elegir y destituir libremente a sus gobernantes. No obstante, el proceso electoral estuvo determinado por una baja concurrencia a las urnas, alcanzando apenas un 33 % de participación según los registros informados por el movimiento estudiantil que promovió su postulación.",
+    "El ascenso político del académico es consecuencia de las multitudinarias protestas iniciadas en noviembre de 2024, desencadenadas por el colapso de una marquesina en la estación de trenes de Novi Sad que dejó 16 muertos. Las movilizaciones sociales derivaron en un cuestionamiento generalizado a la corrupción estatal, adquiriendo mayor tensión tras la reciente explosión del 12 de diciembre en una fábrica de explosivos que causó 20 fallecidos y cerca de 1.800 heridos.",
+    "Aunque el cargo presidencial en Serbia cumple principalmente funciones representativas, el nuevo mandatario asumirá la jefatura suprema de las Fuerzas Armadas y tendrá la atribución de proponer al jefe del Gobierno. En el plano internacional, Saicic enfrentará la compleja tarea de administrar las relaciones con Rusia —país vinculado al reciente incidente industrial según informes de inteligencia de EE. UU.— mientras encauza el proceso de adhesión a la Unión Europea."
+   ],
+   "importa": "El triunfo de una candidatura independiente en Serbia redefine el mapa político balcánico y evidencia la influencia de las demandas ciudadanas en la estabilidad de Europa Oriental.",
+   "fuente": "Deutsche Welle: DW.COM Spanish",
+   "url": "https://www.dw.com/es/serbia-da-un-vuelco-el-candidato-estudiantil-arrasa-en-las-urnas/a-80303225?maca=spa-rss-sp-all-1122-xml-mrss",
+   "titulo_original": "Serbia da un vuelco: el candidato estudiantil arrasa en las urnas",
+   "imagen": "https://static.dw.com/image/80302294_6.jpg",
+   "publicado": "2026-12-28T13:46:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "Hallan un módulo oculto de recolección de datos en la aplicación de escritorio de Claude",
+   "bajada": "Un desarrollador descubrió el código Umber Finch en la aplicación de Anthropic para Windows. La empresa admitió su uso para combatir la reventa de cuentas y desactivó el mecanismo.",
+   "cuerpo": [
+    "El laboratorio de inteligencia artificial Anthropic enfrenta una nueva controversia tras descubrirse la inclusión de un módulo no documentado de monitoreo en su aplicación Claude Desktop para Windows. La investigación fue realizada por el desarrollador chino conocido como WJZ-P, quien buscaba aclarar las razones del bloqueo reiterado de sus cuentas de pago en la plataforma.",
+    "El análisis del código fuente, cuyos hallazgos fueron publicados en GitHub, reveló la presencia de un componente cifrado denominado Umber Finch. Este módulo recopilaba información detallada del sistema operativo, incluyendo el identificador único de Windows, especificaciones del hardware, configuración regional, estado de seguridad del equipo y la eventual ejecución de máquinas virtuales o herramientas de depuración.",
+    "Además de los parámetros del sistema, Umber Finch registraba métricas de actividad del usuario, tales como el tiempo de encendido, el bloqueo de pantalla, el nivel de batería en computadores portátiles y la frecuencia de eventos de ratón o pulsaciones de teclado durante intervalos de cinco segundos. El informe resultante se enviaba cifrado a los servidores de Anthropic, impidiendo al usuario conocer el alcance exacto de la información transmitida.",
+    "Tras la difusión del informe, Anthropic confirmó la existencia del software. Addy Osmani, integrante del equipo técnico de Claude Code, sostuvo que se trató de un ensayo acotado a ciertos perfiles para detectar granjas de cuentas y reventa no autorizada de accesos. La firma aseguró que la función ya ha sido desactivada y que no leía las conversaciones de los usuarios.",
+    "Aunque el combate al mercado negro de credenciales es una prioridad legítima para las empresas del sector, el episodio abre un debate sobre la transparencia en el desarrollo de software. Al tratarse de una herramienta a la que se conceden permisos para interactuar con el sistema operativo, la inclusión de mecanismos de supervisión sin aviso previo mina la confianza de los usuarios."
+   ],
+   "importa": "Evidencia los riesgos de privacidad asociados al software de inteligencia artificial cuando ejecuta código ejecutable con permisos avanzados en los dispositivos personales.",
+   "fuente": "Xataka",
+   "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+   "titulo_original": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+   "imagen": "https://i.blogs.es/c6fafa/agente-investigando-ordenador-portada/840_560.jpeg",
+   "publicado": "2026-12-28T09:30:33+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "El panorama espacial en 2027: misiones a la Luna y Marte junto a laboratorios comerciales",
+   "bajada": "A 70 años del Sputnik 1, el sector aeroespacial prevé el ensayo clave de la misión Artemis III, la llegada de sondas a Marte y el despliegue de estaciones privadas.",
+   "cuerpo": [
+    "El año 2027 marcará siete décadas desde el inicio de la era espacial, inaugurada por la Unión Soviética en 1957 con el lanzamiento del Sputnik 1. La conmemoración coincidirá con un periodo de pruebas fundamentales para la exploración del espacio profundo y la consolidación de la infraestructura en la órbita terrestre baja.",
+    "Entre los hitos más relevantes destaca la misión Artemis III de la NASA. Prevista como un ensayo general para el retorno humano a la superficie lunar, la nave llevará a cuatro astronautas a la órbita terrestre para practicar manobras de acoplamiento con los módulos de aterrizaje desarrollados por SpaceX y Blue Origin. Analistas del sector señalan que el éxito de este paso dependerá del avance técnico que muestren dichos módulos durante los próximos meses.",
+    "En el ámbito comercial, la empresa Vast planea colocar en órbita Haven-1, que busca convertirse en la primera estación espacial privada con laboratorio de microgravedad para astronautas particulares y gubernamentales. En paralelo, SpaceX continuará las pruebas del sistema Starship tras lograr avances en la reutilización de sus etapas, al tiempo que aumentan las iniciativas para establecer centros de datos orbitales.",
+    "La actividad científica internacional sumará también proyectos de envergadura. China proyecta el lanzamiento de la sonda Chang’e-7 hacia el polo sur lunar en busca de hielo de agua, insumo clave para futuras bases habitadas. Por su parte, los satélites ESCAPADE de la NASA alcanzarán Marte para estudiar la interacción entre la atmósfera marciana y el clima espacial, mientras que la Agencia Espacial Europea lanzará la nave Plato para la detección de exoplanetas rocosos.",
+    "El desarrollo de esta agenda estará condicionado por el escenario político y presupuestario en Estados Unidos, donde los cambios en la composición del Congreso y las propuestas de recortes en el presupuesto de la NASA podrían influir en el financiamiento de las misiones de largo alcance."
+   ],
+   "importa": "Anticipa la transición hacia una economía orbital privada y la validación técnica de las misiones que buscan establecer presencia humana permanente fuera de la Tierra.",
+   "fuente": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+   "titulo_original": "What’s next in space for 2027",
+   "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600",
+   "publicado": "2026-12-28T10:00:00+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "Trump rehúsa firmar la ley de restricción de chips de IA pero permitirá su promulgación",
+   "bajada": "La norma prohíbe la venta de procesadores Nvidia Blackwell a China. El mandatario estadounidense criticó el proyecto pero dejará que entre en vigor de forma automática.",
+   "cuerpo": [
+    "El presidente de Estados Unidos, Donald Trump, confirmó que no pondrá su firma en la Ley de Modernización de Controles de Exportación de 2026, la cual impone severas restricciones a la venta de semiconductores avanzados de inteligencia artificial a China. Sin embargo, el mandatario aclaró que no ejercerá el veto, lo que permitirá que la iniciativa se convierta en ley de manera automática tras diez días de su aprobación parlamentaria.",
+    "A través de una declaración pública, Trump calificado el texto legislativo como equivocado, argumentando que perjudicará las relaciones bilaterales con Pekín y acelerará el desarrollo de la industria local de chips en China. Esta posición contrasta con declaraciones anteriores en las que había insinuado que promulgaría la iniciativa a pesar de los inconvenientes diplomáticos que pudiera generar.",
+    "La normativa fue aprobada por unanimidad en el Congreso de Estados Unidos impulsada por la preocupación ante el contrabando de componentes tecnológicos y por recientes incidentes de seguridad que involucraron a ejecutivos del sector. El articulado prohíbe explícitamente la exportación de los procesadores de arquitectura Blackwell de Nvidia al mercado chino y exige al Ejecutivo notificar al Congreso cualquier autorización excepcional.",
+    "Asimismo, el ordenamiento obliga a las empresas tecnológicas a implementar mecanismos de geolocalización que verifiquen la ubicación de los procesadores antes de su exportación. Como consecuencia, firmas como Nvidia exigirán a sus clientes internacionales el uso de estas herramientas de rastreo para evitar el desvío de insumos, al tiempo que la ley impone sanciones más elevadas a las infracciones e insta a los países aliados a adoptar restricciones homogéneas."
+   ],
+   "importa": "Refleja el equilibrio geopolítico entre el control de tecnologías estratégicas de inteligencia artificial y el impacto comercial en la cadena de suministros global.",
+   "fuente": "AI | The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "titulo_original": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "publicado": "2026-12-28T15:13:10+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_chile",
+   "titular": "Chile ante el mapa de riesgos 2027: el rol estratégico del cobre en un mundo fragmentado",
+   "bajada": "Un informe de la consultora EY advierte sobre la volatilidad geopolítica y el descontento social global, situando a los recursos minerales chilenos en el centro de la seguridad económica mundial.",
+   "cuerpo": [
+    "El informe EY-Parthenon 2027 Geostrategic Outlook proyecta un escenario complejo para los próximos años, marcado por el populismo, la fragmentación global y una creciente preocupación por la seguridad económica. Para Chile, esta realidad tiene una lectura directa debido a su naturaleza de economía abierta y su dependencia del comercio exterior, factores que lo exponen a la volatilidad de las tensiones internacionales.",
+    "El documento destaca que Chile concentra el 24% del cobre minado a nivel mundial, un recurso que, junto al litio, se ha vuelto crítico para la transición energética y el desarrollo de la inteligencia artificial. Esta posición otorga al país un valor estratégico frente a potencias que buscan proveedores confiables, aunque exige que las empresas locales integren la geoestrategia en su gestión diaria para proteger el valor de sus operaciones.",
+    "En el ámbito social, el reporte alerta sobre un malestar generalizado derivado del alza en el costo de la vida, la falta de oportunidades para los jóvenes y la percepción de corrupción. A esto se suman los riesgos climáticos, como el fenómeno de El Niño, que podrían interrumpir el suministro de servicios básicos y elevar el precio de los alimentos, exacerbando las tensiones sociales y las movilizaciones masivas.",
+    "La situación fiscal global también representa una amenaza, con una deuda mundial que el FMI proyecta superará el 94% del PIB en 2027. El envejecimiento de la población y el aumento del gasto en defensa presionan las arcas públicas, obligando a los gobiernos a elegir entre aumentar ingresos o recortar gastos, decisiones que conllevan el riesgo de generar mayor inestabilidad política y social.",
+    "Finalmente, el informe subraya la importancia de la eficiencia operativa mediante el uso de tecnología e inteligencia artificial para enfrentar los mayores costos de endeudamiento. En un entorno polarizado, las empresas deben evitar el favoritismo político y prepararse para contingencias en las cadenas de suministro, que podrían verse afectadas tanto por conflictos bélicos como por decisiones soberanas en cruces comerciales clave."
+   ],
+   "importa": "La estabilidad económica de Chile depende de su capacidad para navegar un entorno global donde sus recursos naturales son tan valiosos como vulnerables a la inestabilidad política externa.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/el-mapa-de-riesgos-2027-de-ey-el-cobre-chileno-el-malestar-social-global-la-fragmentacion-mundial-y-el-control-de-recursos/",
+   "titulo_original": "El mapa de riesgos 2027 de EY: el cobre chileno, el malestar social global, la fragmentación mundial y el control de recursos",
+   "imagen": "https://www.latercera.com/resizer/v2/F5LIBXWZ3ZA4ZPFWJWHAP3N65E.jpg?auth=5bb8dc6da40641a98627b828507b3e95e393d6b62b7c43b18bb4f9c0f00fa362&smart=true&width=1025&height=686",
+   "publicado": "2026-12-28T10:00:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_mundo",
+   "titular": "Donald Trump califica a la Reserva Federal como el mayor enemigo de Estados Unidos",
+   "bajada": "El mandatario intensificó sus críticas contra la autonomía del banco central estadounidense, exigiendo una reducción drástica de las tasas de interés para impulsar el crecimiento económico.",
+   "cuerpo": [
+    "En una declaración que profundiza la tensión institucional en Washington, el presidente Donald Trump afirmó que la Reserva Federal (Fed) representa una amenaza mayor para el país que potencias extranjeras como Rusia o China. A través de sus redes sociales, el mandatario acusó al banco central de destruir la riqueza nacional al no permitir que el motor económico funcione a su máxima capacidad.",
+    "La arremetida ocurre en un contexto de endurecimiento de la política monetaria. Durante el año 2026, la Fed incrementó las tasas de referencia en dos ocasiones, situándolas en un 4,25% a principios de diciembre. Esta medida fue adoptada por la institución para combatir una inflación persistente que ha afectado el poder adquisitivo de los ciudadanos estadounidenses.",
+    "Trump ha cuestionado abiertamente la independencia de la Fed, un pilar fundamental de la estabilidad financiera global. Desde el inicio de su segundo mandato, ha intentado destituir a miembros de la junta de gobernadores y ha impulsado investigaciones contra figuras clave de la entidad, como el exdirector Jerome Powell, buscando ejercer un mayor control sobre las decisiones monetarias.",
+    "El mandatario sostiene que Estados Unidos debería tener las tasas de interés más bajas del mundo para competir en igualdad de condiciones. En sus declaraciones, citó el ejemplo de países como Suiza, que mantienen tipos cercanos a cero, argumentando que la estructura de costos actual de la economía estadounidense debe ser revisada profundamente para evitar consecuencias negativas rápidas.",
+    "Aunque Trump nominó a Kevin Warsh para liderar la institución, su retórica sugiere una presión constante sobre la nueva administración de la Fed. La comunidad financiera internacional observa con cautela estos ataques, ya que la politización de la política monetaria en la principal economía del mundo podría generar volatilidad en los mercados y afectar la confianza en el dólar."
+   ],
+   "importa": "La pérdida de independencia del banco central estadounidense podría desestabilizar los mercados financieros globales, afectando directamente las tasas de interés y el valor del peso chileno.",
+   "fuente": "Deutsche Welle: DW.COM - Economía",
+   "url": "https://www.dw.com/es/trump-dice-que-la-fed-es-el-mayor-enemigo-de-estados-unidos/a-80302560?maca=spa-rss-sp-eco-1009-xml-mrss",
+   "titulo_original": "Trump dice que la Fed es el \"mayor\" enemigo de Estados Unidos",
+   "imagen": "https://static.dw.com/image/79299498_6.jpg",
+   "publicado": "2026-12-28T02:48:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "cultura",
+   "titular": "La nueva serie de Harry Potter en HBO divide a la crítica entre la fidelidad y el vacío creativo",
+   "bajada": "La adaptación televisiva de la saga debuta con elogios por su profundidad narrativa y críticas que cuestionan su necesidad comercial frente a las películas originales.",
+   "cuerpo": [
+    "La plataforma HBO ha estrenado la esperada adaptación de «Harry Potter y la piedra filosofal», marcando el inicio de un ambicioso proyecto que planea dedicar una temporada completa a cada uno de los siete libros de J.K. Rowling. Bajo la dirección creativa de Francesca Gardiner y Mark Mylod, la serie busca aprovechar la extensión del formato televisivo para rescatar pasajes y matices que fueron omitidos en las versiones cinematográficas, ofreciendo una experiencia más cercana al material original.",
+    "Uno de los puntos de mayor debate ha sido la elección del actor británico Paapa Essiedu para interpretar al profesor Severus Snape. Ante las comparaciones inevitables con el fallecido Alan Rickman, la propia Rowling ha defendido la elección, señalando que no buscaban un imitador, sino una interpretación con peso propio. La autora destacó que la capacidad de Essiedu para transmitir la complejidad de un «alma atormentada» es lo que realmente define al personaje, restando importancia a las críticas sobre su apariencia física.",
+    "Medios internacionales como The Guardian y The New York Times han recibido la propuesta con entusiasmo. Mientras el primero la describe como un «regreso a casa» que supera las expectativas del fandom más exigente, el rotativo neoyorquino valora la humanidad y la profundidad que el tiempo extra en pantalla otorga a los acontecimientos. Según estas reseñas, el conocimiento previo de la historia por parte del equipo y la audiencia no resta emoción, sino que añade capas de significado a escenas emblemáticas.",
+    "Sin embargo, la recepción no ha sido unánime. Críticos de The Telegraph y The Wrap han calificado la producción como un ejercicio «agotadoramente vacío» y meramente comercial. Algunos señalan que la serie recurre a recreaciones plano a plano de las películas, lo que genera una sensación de redundancia. Para estos detractores, la obra carece de una razón de ser artística genuina, funcionando más como una extensión publicitaria de una franquicia multimillonaria que ya incluye parques temáticos y videojuegos.",
+    "A pesar de las posturas encontradas, la serie logra establecerse como una pieza técnica suntuosa y detallada. Variety destaca que, a pesar de las controversias personales que rodean a la autora, el «Mundo Mágico» mantiene su encanto y ahora se presenta con una mayor diversidad de perspectivas. Con siete temporadas proyectadas, el éxito de esta apuesta de HBO dependerá de su capacidad para sostener el interés en una historia ya conocida por millones, pero que ahora busca una nueva dimensión de realismo."
+   ],
+   "importa": "Representa un caso de estudio sobre la saturación de franquicias culturales y la tensión entre la fidelidad artística y la rentabilidad en la era del streaming.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/lo-bueno-y-lo-malo-de-la-serie-de-harry-potter-de-hbo-entre-la-fidelidad-al-libro-y-un-programa-agotadoramente-vacio/",
+   "titulo_original": "Lo bueno y lo malo de la serie de Harry Potter de HBO: entre la fidelidad al libro y un programa “agotadoramente vacío”",
+   "imagen": "https://www.latercera.com/resizer/v2/ZYMM7FZ7IRBZTIIZJSBAFX3F3Q.jpg?auth=8e41eb142c96cdc2a395b8e609fe9974d1c104f09901a69915c607f0c81e709b&smart=true&width=1400&height=933",
+   "publicado": "2026-12-28T16:11:32+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "capsula",
+   "titular": "El nacimiento de la mirada mecánica: Los hermanos Lumière y el origen del cine",
+   "bajada": "Un 22 de marzo de 1895, en París, la ciencia y la industria se unieron para proyectar la primera película de la historia, transformando para siempre nuestra percepción de la realidad.",
+   "cuerpo": [
+    "Un día como hoy en 1895, el salón de la Sociedad para el Desarrollo de la Industria Nacional en París fue testigo de un hito que redefiniría la cultura global. Auguste y Louis Lumière, dos hermanos de Lyon dedicados a la fabricación masiva de placas fotográficas, presentaron por primera vez su «cinematógrafo». No se trataba solo de una cámara, sino de un ingenio capaz de proyectar imágenes en movimiento sobre una pantalla, aprovechando el fenómeno fisiológico de la persistencia retiniana para crear la ilusión de vida ante un público asombrado.",
+    "La genialidad de los Lumière no radicó únicamente en la óptica, sino en una solución de mecánica de precisión. Durante una noche de insomnio provocada por la fiebre, Louis imaginó un sistema inspirado en el funcionamiento de las máquinas de coser. Adaptó el movimiento intermitente del prensatelas para diseñar un bastidor con garras que arrastraba la película fotograma a fotograma, deteniéndola el tiempo justo para ser iluminada. Este avance permitió superar las limitaciones de inventos previos, como el kinetoscopio de Edison, que solo permitía una visión individual y privada.",
+    "Resulta paradójico que, a pesar de su éxito comercial inmediato —su empresa familiar ya fabricaba 50.000 placas fotográficas diarias—, los Lumière consideraran inicialmente que el cine era «un invento sin ningún futuro». Para ellos, su creación era fundamentalmente una herramienta científica y documental, una extensión de la fotografía para registrar la realidad de forma fidedigna. Su primera cinta, que mostraba la salida de los obreros de su propia fábrica en Lyon, marcó el inicio del cine como un testimonio de la vida cotidiana antes de convertirse en la fábrica de ficciones que conocemos.",
+    "Hoy, en una era saturada de pantallas y registros digitales instantáneos, la herencia de los Lumière persiste en la esencia de nuestra comunicación. Aquella primera exhibición en París no solo inauguró la industria del entretenimiento, sino que estableció las bases de la cultura visual contemporánea. Cada vez que capturamos un video con un dispositivo móvil, estamos utilizando una evolución sofisticada de aquel mecanismo que, hace más de un siglo, permitió que la humanidad se viera a sí misma en movimiento por primera vez."
+   ],
+   "importa": "Dato para recordar: El mecanismo técnico que permite el avance de la película en el cinematógrafo fue diseñado por Louis Lumière basándose en el sistema de arrastre de una máquina de coser.",
+   "fuente": "Wikipedia en español",
+   "url": "https://es.wikipedia.org/wiki/Hermanos_Lumi%C3%A8re",
+   "titulo_original": "Hermanos Lumière",
+   "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/93/Fratelli_Lumiere.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "capsula": true
+  },
+  {
+   "seccion": "futbol",
+   "seccion_nombre": "Fútbol chileno",
+   "cupo": "futbol",
+   "titular": "Alexis Sánchez acelera gestiones para destrabar su salida de Montreal y llegar a la U",
+   "bajada": "El delantero busca rescindir anticipadamente su vínculo en la MLS para incorporarse a Universidad de Chile. De no concretarse ahora, el retorno se pospondría para junio.",
+   "cuerpo": [
+    "Alexis Sánchez ha manifestado formalmente a su entorno la intención de poner fin de manera anticipada a su etapa en el Montreal de la MLS para vestir la camiseta de Universidad de Chile. El histórico goleador de la selección nacional, tras un semestre lejos de las expectativas en Norteamérica durante la segunda mitad de 2026, busca destrabar su vínculo contractual antes del inicio de los trabajos de pretemporada del cuadro canadiense, programados para el 5 de enero.",
+    "Las gestiones para lograr su desvinculación inmediata han resultado complejas. Si bien el contrato del tocopillano contempla una cláusula que le permite evaluar su salida antes del inicio de la próxima campaña, las conversaciones entre sus representantes y la dirigencia norteamericana han encontrado trabas. De no concretarse un acuerdo en el corto plazo, el plan de trabajo del atacante apunta a una segunda opción en junio de 2027, fecha en que expira formalmente su contrato.",
+    "Esta disposición a retornar al fútbol local supone un cambio de postura en el círculo cercano del jugador, que durante años prefirió la continuidad en el exterior para evitar el desgaste público sufrido por otros referentes de la Generación Dorada. Sin embargo, la determinación responde al deseo personal del atacante de cumplir el sueño de su familia y a la preferencia de su entorno por residir en Chile, sumado al magro presente deportivo de una franquicia que finalizó en el último puesto de su conferencia y fue puesta en venta por sus dueños.",
+    "El principal nudo de la negociación radica en el plano económico. En la MLS, Sánchez ostenta el estatus de Jugador Franquicia con una remuneración anual de 2,64 millones de dólares, emolumentos fuera del alcance de las arcas nacionales. Desde la cúpula de Azul Azul, los directivos Jorge Burgos y Eduardo Álamos confirmaron contactos preliminares con el entorno del deportista, pero enfatizaron que una eventual incorporación requiere ajustar el contrato a los límites financieros que rigen en la actividad local."
+   ],
+   "importa": "Refleja el eventual retorno de una de las máximas figuras del fútbol nacional, condicionado por complejas negociaciones contractuales y reajustes económicos.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/el-nino-maravilla-le-pone-fecha-a-su-regreso-a-chile-alexis-sanchez-acelera-gestiones-para-jugar-en-la-u-en-2027/",
+   "titulo_original": "El Niño Maravilla le pone fecha a su regreso a Chile: Alexis Sánchez acelera gestiones para jugar en la U en 2027",
+   "imagen": "https://www.latercera.com/resizer/v2/BWO7TOOLANEZFHA4USLK6PWDPE.jfif?auth=337691132b7e8c5103b77ebe5c1ac269a5f96cbfea63670e3f03a6937869ca7f&smart=true&width=1030&height=1058",
+   "publicado": "2026-12-28T16:39:25+00:00",
+   "idioma_original": "es",
+   "nota": null
+  }
+ ]
+}
