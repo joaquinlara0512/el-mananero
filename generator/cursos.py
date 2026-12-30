@@ -11,7 +11,9 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import time
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 from . import cultura_cursos, fisica, filosofia, llm, sources
 
@@ -44,15 +46,22 @@ def siguiente_leccion(curso: dict, data_dir: Path, hoy: str) -> int:
     return 1
 
 
+def texto(url: str) -> str:
+    """Texto de una fuente; los artículos de Wikipedia se leen por su API oficial."""
+    if sources.domain(url).endswith("wikipedia.org"):
+        return sources._wiki_extract(unquote(urlparse(url).path.split("/wiki/", 1)[-1]).replace("_", " "))
+    it = sources.extract_article({"title": "", "link": url, "summary": "", "source": "", "published": None,
+                                  "lang": "en", "peso": 1, "google_news": False, "image": None})
+    return it.get("text", "")
+
+
 def _texto_fuentes(curso: dict, urls: list[str]) -> list[dict]:
     out = []
     for url in urls:
         nombre = nombre_fuente(curso, url)
-        it = sources.extract_article({"title": "", "link": url, "summary": "", "source": nombre,
-                                      "published": None, "lang": "en", "peso": 1, "google_news": False,
-                                      "image": None})
-        if len(it.get("text", "")) >= 400:
-            out.append({"nombre": nombre, "url": url, "texto": it["text"][:6000]})
+        t = texto(url)
+        if len(t) >= 400:
+            out.append({"nombre": nombre, "url": url, "texto": t[:6000]})
         else:
             log.warning("Fuente sin texto útil (%s): %s", curso["id"], url)
     return out
@@ -105,9 +114,8 @@ def _verificar(curso: dict):
     ok = fail = 0
     for i, (_, _, urls) in enumerate(curso["temario"], 1):
         for url in urls:
-            it = sources.extract_article({"title": "", "link": url, "summary": "", "source": "", "published": None,
-                                          "lang": "en", "peso": 1, "google_news": False, "image": None})
-            n = len(it.get("text", ""))
+            n = len(texto(url))
+            time.sleep(0.3)
             ok += n >= 400
             fail += n < 400
             print(f"{'OK ' if n >= 400 else 'MAL'} L{i:02d} {n:6d} {url}")
