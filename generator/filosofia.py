@@ -40,7 +40,7 @@ TEMARIO = [
     (2, "Racionalistas y empiristas: ¿razón o experiencia?", [SEP.format("rationalism-empiricism")]),
     (2, "Hume y el problema de la inducción", [SEP.format("induction-problem"), SEP.format("hume")]),
     (2, "Kant: el mundo tal como lo ordenamos", [SEP.format("kant")]),
-    (2, "El escepticismo: ¿y si todo fuera un sueño?", [SEP.format("skepticism"), SEP.format("brain-vat")]),
+    (2, "El escepticismo: ¿y si todo fuera un sueño?", [SEP.format("skepticism")]),
     (2, "La navaja de Ockham: preferir lo simple", [SEP.format("simplicity")]),
     (2, "Popper: la ciencia avanza refutando", [SEP.format("popper")]),
     (2, "Kuhn: las revoluciones científicas", [SEP.format("thomas-kuhn")]),
@@ -69,7 +69,7 @@ TEMARIO = [
     (5, "Heidegger: vivir sabiendo que moriremos", [SEP.format("heidegger")]),
     (5, "¿Tiene sentido la vida?", [SEP.format("life-meaning")]),
     # --- Lógica y lenguaje
-    (6, "Razonar bien: deducción e inducción", [IEP.format("ded-ind"), SEP.format("logic-classical")]),
+    (6, "Razonar bien: deducción e inducción", [SEP.format("logic-classical"), SEP.format("logic-inductive")]),
     (6, "Las falacias más comunes", [SEP.format("fallacies"), IEP.format("fallacy")]),
     (6, "Paradojas: Zenón y el mentiroso", [SEP.format("paradox-zeno"), SEP.format("liar-paradox")]),
     (6, "Wittgenstein: los límites del lenguaje", [SEP.format("wittgenstein")]),
@@ -100,8 +100,9 @@ CURSO = {
     "instrucciones": (
         "Lector: profesional culto, sin formación en filosofía. La pieza debe ser BREVE, CLARA E "
         "INTUITIVA: frases cortas, palabras sencillas, cero jerga (si un término es imprescindible, "
-        "explícalo en la misma frase). Rigurosa con las ideas del autor o la corriente. Tono "
-        "cercano y elegante.\n\n"
+        "explícalo en la misma frase). Escribe como se lo explicarías a un amigo inteligente en un "
+        "café: natural y directo, sin frases rebuscadas ni adjetivos de relleno. Rigurosa con las "
+        "ideas del autor o la corriente.\n\n"
         "Devuelve JSON con:\n"
         '- "titular": una pregunta sugerente (máx. 70 caracteres).\n'
         '- "frase": la idea central en una sola frase (máx. 140 caracteres).\n'
