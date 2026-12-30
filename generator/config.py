@@ -124,10 +124,10 @@ SECTIONS = [
         "slots": [
             {
                 "id": "ciencia",
-                "n": 2,
+                "n": 1,
                 "criterio": (
                     "Ciencia y tecnología, preferentemente inteligencia artificial y/o su aplicación en "
-                    "medicina. Idealmente al menos una pieza sobre IA. Evita reseñas de productos y "
+                    "medicina. Idealmente sobre IA. Evita reseñas de productos y "
                     "rumores de lanzamientos."
                 ),
                 "keywords": ["inteligencia artificial", " ia ", "ai ", "artificial intelligence",
