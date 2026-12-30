@@ -222,10 +222,14 @@ def extract_many(items: list[dict]) -> list[dict]:
 # ---------------------------------------------------------------- cápsula
 def _wiki_extract(title: str, chars: int = 7000) -> str:
     try:
-        r = requests.get("https://es.wikipedia.org/w/api.php", headers=WIKI_HEADERS, timeout=20, params={
-            "action": "query", "prop": "extracts", "explaintext": 1, "titles": title,
-            "format": "json", "redirects": 1,
-        })
+        for intento in range(4):  # Wikipedia limita la velocidad: reintentar con espera creciente
+            r = requests.get("https://es.wikipedia.org/w/api.php", headers=WIKI_HEADERS, timeout=20, params={
+                "action": "query", "prop": "extracts", "explaintext": 1, "titles": title,
+                "format": "json", "redirects": 1,
+            })
+            if r.status_code == 200 and r.text.lstrip().startswith("{"):
+                break
+            time.sleep(10 * (intento + 1))
         pages = r.json()["query"]["pages"]
         text = next(iter(pages.values())).get("extract", "")
         text = re.split(r"\n==\s*(Referencias|Véase también|Notas|Bibliografía|Enlaces externos)\s*==", text)[0]

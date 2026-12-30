@@ -115,7 +115,7 @@ def _verificar(curso: dict):
     for i, (_, _, urls) in enumerate(curso["temario"], 1):
         for url in urls:
             n = len(texto(url))
-            time.sleep(0.3)
+            time.sleep(1.5)
             ok += n >= 400
             fail += n < 400
             print(f"{'OK ' if n >= 400 else 'MAL'} L{i:02d} {n:6d} {url}")
