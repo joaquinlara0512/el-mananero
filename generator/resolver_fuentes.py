@@ -6,6 +6,7 @@ Se ejecuta en GitHub Actions:  python -m generator.resolver_fuentes
 """
 from __future__ import annotations
 
+import base64
 import json
 import re
 import sys
@@ -34,9 +35,24 @@ def _ddg(q: str) -> list[str]:
     return out
 
 
+def _desenvolver(url: str) -> str:
+    """Bing envuelve los resultados en bing.com/ck/a?...&u=a1<base64>: recupera la URL real."""
+    url = url.replace("&amp;", "&")
+    if "bing.com/ck/a" in url:
+        u = parse_qs(urlparse(url).query).get("u", [""])[0]
+        if u.startswith("a1"):
+            try:
+                return base64.urlsafe_b64decode(u[2:] + "=" * (-len(u[2:]) % 4)).decode()
+            except Exception:
+                return url
+    return url
+
+
 def _bing(q: str) -> list[str]:
     r = requests.get("https://www.bing.com/search", params={"q": q, "setlang": "es"}, headers=UA, timeout=12)
-    return re.findall(r'<h2[^>]*><a[^>]+href="(https?://[^"]+)"', r.text)
+    hrefs = re.findall(r'<h2[^>]*><a[^>]+href="(https?://[^"]+)"', r.text) or \
+        re.findall(r'<a[^>]+class="[^"]*tilk[^"]*"[^>]+href="(https?://[^"]+)"', r.text)
+    return [_desenvolver(h) for h in hrefs]
 
 
 MOTORES = [_ddg, _bing]
@@ -58,10 +74,12 @@ def probar_motores():
     vivos = []
     for m in MOTORES:
         try:
-            n = len(m("site:britannica.com Iliad"))
+            n = len([u for u in m("site:britannica.com Iliad") if "britannica.com" in u])
         except Exception as e:
             n = -1
         print(f"Buscador {m.__name__}: {n} resultados", flush=True)
+        if n > 0:
+            print("   ej.:", m("site:britannica.com Iliad")[:3], flush=True)
         if n > 0:
             vivos.append(m)
     MOTORES[:] = vivos
