@@ -203,6 +203,12 @@ SECTIONS = [
         ],
     },
     {
+        # Cápsula diaria de filosofía (ver generator/filosofia.py): sin cupos de noticias.
+        "id": "filosofia",
+        "nombre": "Filosofía",
+        "slots": [],
+    },
+    {
         "id": "futbol",
         "nombre": "Fútbol chileno",
         "slots": [
@@ -225,4 +231,4 @@ SECTIONS = [
     },
 ]
 
-TOTAL = sum(s["n"] for sec in SECTIONS for s in sec["slots"]) + 2  # + cápsula cultural + física
+TOTAL = sum(s["n"] for sec in SECTIONS for s in sec["slots"]) + 3  # + cápsula cultural + física + filosofía

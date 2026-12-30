@@ -4,19 +4,9 @@ Cada lección se redacta a partir de fuentes institucionales o académicas (Fund
 CERN, NASA, LIGO, Event Horizon Telescope, NIST, NOAA, Stanford Encyclopedia of Philosophy)
 Es una cápsula para aprender, no una sección de noticias.
 
-Uso de verificación:  python -m generator.fisica --verificar
-Lección de muestra:   python -m generator.fisica --demo 1
+Verificar fuentes:   python -m generator.cursos --verificar fisica
+Lección de muestra:  python -m generator.cursos --demo fisica 1
 """
-from __future__ import annotations
-
-import argparse
-import json
-import logging
-from pathlib import Path
-
-from . import llm, sources
-
-log = logging.getLogger("mananero")
 
 NOBEL = "https://www.nobelprize.org/prizes/physics/{}/popular-information/"
 SEP = "https://plato.stanford.edu/entries/{}/"
@@ -202,110 +192,26 @@ NOMBRES = {
 }
 
 
-def nombre_fuente(url: str) -> str:
-    d = sources.domain(url)
-    return NOMBRES.get(d) or next((v for k, v in NOMBRES.items() if d.endswith(k)), d)
-
-
-def siguiente_leccion(data_dir: Path, hoy: str) -> int:
-    """Número de lección (1..TOTAL): la siguiente a la última publicada antes de hoy."""
-    for f in sorted(data_dir.glob("*.json"), reverse=True):
-        if f.stem >= hoy:
-            continue
-        try:
-            for a in json.loads(f.read_text(encoding="utf-8"))["articulos"]:
-                if a.get("fisica"):
-                    return a["fisica"]["leccion"] % TOTAL + 1
-        except Exception:
-            continue
-    return 1
-
-
-def _texto_fuentes(urls: list[str]) -> list[dict]:
-    out = []
-    for url in urls:
-        it = sources.extract_article({"title": "", "link": url, "summary": "", "source": nombre_fuente(url),
-                                      "published": None, "lang": "en", "peso": 1, "google_news": False,
-                                      "image": None})
-        if len(it.get("text", "")) >= 400:
-            out.append({"nombre": nombre_fuente(url), "url": url, "texto": it["text"][:6000]})
-        else:
-            log.warning("Fuente de física sin texto útil: %s", url)
-    return out
-
-
-def leccion(numero: int) -> dict | None:
-    """Arma la lección `numero` (1..TOTAL) como artículo de la edición, o None si no fue posible."""
-    ambito, concepto, urls = TEMARIO[numero - 1]
-    manana = TEMARIO[numero % TOTAL][1]
-    fuentes = _texto_fuentes(urls)
-    if not fuentes:
-        log.error("Lección %d sin fuentes disponibles.", numero)
-        return None
-    out = None
-    if llm.available():
-        prompt = (
-            f"Escribe la lección {numero} de {TOTAL} de la sección «Física teórica» de EL MAÑANERO, "
-            f"del ámbito «{AMBITOS[ambito]}». Concepto del día: «{concepto}».\n"
-            "Lector: profesional culto, sin formación en física. Explica de forma sencilla, clara y "
-            "científicamente rigurosa, sin fórmulas ni tecnicismos innecesarios (si usas un término "
-            "técnico, explícalo en la misma frase). Frases cortas. Tono cercano y elegante.\n"
-            "Basa TODO el contenido científico solo en las fuentes entregadas; no inventes cifras, "
-            "fechas ni nombres. Es una cápsula para aprender, no una noticia: no hables de "
-            "actualidad periodística. Avanza de lo concreto a lo profundo y, si sirve, conecta con "
-            "lo visto en lecciones anteriores del mismo ámbito.\n\n"
-            "Devuelve JSON con:\n"
-            '- "titular": una pregunta intrigante sobre el concepto (máx. 80 caracteres).\n'
-            '- "frase": la idea central en una sola frase (máx. 160 caracteres).\n'
-            '- "cuerpo": exactamente 4 párrafos muy breves, de 2 o 3 frases cortas cada uno '
-            "(160–230 palabras en total), que expliquen el concepto paso a paso: 1) la experiencia "
-            "cotidiana o la pregunta, 2) qué ocurre realmente, 3) por qué ocurre, 4) qué significa o "
-            "hacia dónde lleva. Cada afirmación debe ser precisa; evita simplificaciones incorrectas.\n"
-            '- "imaginalo": una analogía cotidiana en 1–2 frases.\n'
-            '- "recordar": la idea a retener, en una frase.\n\n'
-            + json.dumps({"fuentes": [{"nombre": f["nombre"], "texto": f["texto"]} for f in fuentes]},
-                         ensure_ascii=False)
-        )
-        out = llm.ask_json(llm.SYSTEM, prompt)
-    if not isinstance(out, dict) or not out.get("cuerpo"):
-        return None
-    cuerpo = out["cuerpo"] if isinstance(out["cuerpo"], list) else [p for p in str(out["cuerpo"]).split("\n") if p.strip()]
-    return {
-        "seccion": "fisica", "seccion_nombre": "Física teórica", "cupo": "fisica",
-        "titular": out.get("titular") or concepto, "bajada": out.get("frase") or "",
-        "cuerpo": [c.strip() for c in cuerpo if c and c.strip()],
-        "importa": out.get("recordar"), "fuente": fuentes[0]["nombre"], "url": fuentes[0]["url"],
-        "titulo_original": concepto, "imagen": None, "publicado": None, "idioma_original": "es", "nota": None,
-        "fisica": {
-            "leccion": numero, "total": TOTAL, "ambito": AMBITOS[ambito], "concepto": concepto,
-            "imaginalo": out.get("imaginalo"),
-            "manana": manana,
-            "fuentes": [{"nombre": f["nombre"], "url": f["url"]} for f in fuentes],
-        },
-    }
-
-
-def _verificar():
-    ok = fail = 0
-    for i, (amb, concepto, urls) in enumerate(TEMARIO, 1):
-        for url in urls:
-            it = sources.extract_article({"title": "", "link": url, "summary": "", "source": "", "published": None,
-                                          "lang": "en", "peso": 1, "google_news": False, "image": None})
-            n = len(it.get("text", ""))
-            estado = "OK " if n >= 400 else "MAL"
-            ok += n >= 400
-            fail += n < 400
-            print(f"{estado} L{i:02d} {n:6d} {url}")
-    print(f"\nFuentes OK: {ok}  Fallidas: {fail}")
-
-
-if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--verificar", action="store_true")
-    ap.add_argument("--demo", type=int)
-    a = ap.parse_args()
-    if a.verificar:
-        _verificar()
-    if a.demo:
-        print(json.dumps(leccion(a.demo), ensure_ascii=False, indent=1))
+CURSO = {
+    "id": "fisica",
+    "nombre": "Física teórica",
+    "ambitos": AMBITOS,
+    "temario": TEMARIO,
+    "nombres": NOMBRES,
+    "caja": "Imagínalo así",
+    "final": "Para recordar",
+    "instrucciones": (
+        "Lector: profesional culto, sin formación en física. Explica de forma sencilla, clara y "
+        "científicamente rigurosa, sin fórmulas ni tecnicismos innecesarios (si usas un término "
+        "técnico, explícalo en la misma frase). Frases cortas. Tono cercano y elegante.\n\n"
+        "Devuelve JSON con:\n"
+        '- "titular": una pregunta intrigante sobre el concepto (máx. 80 caracteres).\n'
+        '- "frase": la idea central en una sola frase (máx. 160 caracteres).\n'
+        '- "cuerpo": exactamente 4 párrafos muy breves, de 2 o 3 frases cortas cada uno '
+        "(160–230 palabras en total), que expliquen el concepto paso a paso: 1) la experiencia "
+        "cotidiana o la pregunta, 2) qué ocurre realmente, 3) por qué ocurre, 4) qué significa o "
+        "hacia dónde lleva. Cada afirmación debe ser precisa; evita simplificaciones incorrectas.\n"
+        '- "caja": una analogía cotidiana en 1–2 frases.\n'
+        '- "final": la idea a retener, en una frase.'
+    ),
+}

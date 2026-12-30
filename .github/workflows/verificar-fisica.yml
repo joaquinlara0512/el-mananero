@@ -1,8 +1,11 @@
-name: Verificar física teórica
+name: Verificar lecciones
 
 on:
   workflow_dispatch:
     inputs:
+      curso:
+        description: "Curso: fisica o filosofia"
+        default: "filosofia"
       leccion:
         description: "Lección de muestra a redactar (0 = ninguna)"
         default: "1"
@@ -19,10 +22,10 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Verificar fuentes del temario
-        run: python -m generator.fisica --verificar
+        run: python -m generator.cursos --verificar ${{ inputs.curso }}
       - name: Lección de muestra
         if: inputs.leccion != '0'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python -m generator.fisica --demo ${{ inputs.leccion }}
+        run: python -m generator.cursos --demo ${{ inputs.curso }} ${{ inputs.leccion }}

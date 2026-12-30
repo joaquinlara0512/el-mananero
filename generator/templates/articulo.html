@@ -9,10 +9,10 @@
   <span class="mini-count">{{ a.n }}/{{ total }}</span>
 </header>
 
-{% if a.fisica %}
+{% if a.curso %}
 <article class="pieza pieza-fisica">
-  <p class="kicker">Física teórica · {{ a.fisica.ambito }}</p>
-  <p class="leccion-n">Lección {{ a.fisica.leccion }} de {{ a.fisica.total }}</p>
+  <p class="kicker">{{ a.seccion_nombre }} · {{ a.curso.ambito }}</p>
+  <p class="leccion-n">Lección {{ a.curso.leccion }} de {{ a.curso.total }}</p>
   <h1 class="pieza-titular">{{ a.titular }}</h1>
   {% if a.bajada %}
   <div class="en-frase"><h2>En una frase</h2><p>{{ a.bajada }}</p></div>
@@ -20,16 +20,16 @@
   <div class="pieza-cuerpo">
     {% for p in a.cuerpo %}<p>{{ p }}</p>{% endfor %}
   </div>
-  {% if a.fisica.imaginalo %}
-  <aside class="imaginalo"><h2>Imagínalo así</h2><p>{{ a.fisica.imaginalo }}</p></aside>
+  {% if a.curso.caja %}
+  <aside class="imaginalo"><h2>{{ a.curso.caja_titulo }}</h2><p>{{ a.curso.caja }}</p></aside>
   {% endif %}
   {% if a.importa %}
-  <aside class="importa"><h2>Para recordar</h2><p>{{ a.importa }}</p></aside>
+  <aside class="importa"><h2>{{ a.curso.final_titulo }}</h2><p>{{ a.importa }}</p></aside>
   {% endif %}
-  <p class="manana"><span>Mañana</span>{{ a.fisica.manana }}</p>
+  <p class="manana"><span>Mañana</span>{{ a.curso.manana }}</p>
   <div class="fuentes">
     <h2>Fuentes para profundizar</h2>
-    <ul>{% for f in a.fisica.fuentes %}<li><a href="{{ f.url }}" target="_blank" rel="noopener noreferrer">{{ f.nombre }} ↗</a></li>{% endfor %}</ul>
+    <ul>{% for f in a.curso.fuentes %}<li><a href="{{ f.url }}" target="_blank" rel="noopener noreferrer">{{ f.nombre }} ↗</a></li>{% endfor %}</ul>
   </div>
 </article>
 {% else %}

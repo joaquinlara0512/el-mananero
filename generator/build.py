@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import config, fisica, llm, render, sources
+from . import config, cursos, llm, render, sources
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -194,14 +194,15 @@ def generate(today, now_utc) -> dict:
                 piece["nota"] = NOTA_INGLES
             articles.append(to_article(p, piece, sec, slot["id"]))
 
-        if sec["id"] == "fisica":
-            n = fisica.siguiente_leccion(DATA, today.isoformat())
-            art = fisica.leccion(n)
+        if sec["id"] in cursos.CURSOS:  # lecciones diarias (Física teórica, Filosofía)
+            curso = cursos.CURSOS[sec["id"]]
+            n = cursos.siguiente_leccion(curso, DATA, today.isoformat())
+            art = cursos.leccion(curso, n)
             if art:
                 articles.append(art)
-                log.info("Física teórica: lección %d de %d", n, fisica.TOTAL)
+                log.info("%s: lección %d de %d", curso["nombre"], n, len(curso["temario"]))
             else:
-                log.warning("Física teórica: no se pudo redactar la lección %d hoy.", n)
+                log.warning("%s: no se pudo redactar la lección %d hoy.", curso["nombre"], n)
 
         if sec["id"] == "cultura":
             cap = sources.capsula_wikipedia(today)
