@@ -148,6 +148,12 @@ SECTIONS = [
         ],
     },
     {
+        # Lección diaria de física teórica (ver generator/fisica.py): sin cupos de noticias.
+        "id": "fisica",
+        "nombre": "Física teórica",
+        "slots": [],
+    },
+    {
         "id": "economia",
         "nombre": "Economía y sociedad",
         "slots": [
@@ -219,4 +225,4 @@ SECTIONS = [
     },
 ]
 
-TOTAL = sum(s["n"] for sec in SECTIONS for s in sec["slots"]) + 1  # +1 cápsula
+TOTAL = sum(s["n"] for sec in SECTIONS for s in sec["slots"]) + 2  # + cápsula cultural + física

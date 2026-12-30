@@ -181,3 +181,23 @@ img { display: block; width: 100%; height: auto; }
 .arch-fecha { font-family: var(--head); font-size: 18px; }
 .arch-fecha::first-letter { text-transform: uppercase; }
 .arch-lead { grid-column: 2; font-size: 14px; color: var(--muted); }
+
+/* ---------- Física teórica ---------- */
+.leccion-n { margin: -2px 0 8px; font-family: var(--sans); font-size: 11.5px; color: var(--muted); letter-spacing: .04em; }
+.en-frase { margin: 0 0 22px; padding: 14px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
+.en-frase h2, .imaginalo h2, .fuentes h2 {
+  margin: 0 0 6px; font-family: var(--sans); font-size: 11px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+}
+.en-frase p { margin: 0; font-family: var(--head); font-size: 21px; line-height: 1.35; }
+.pieza-fisica .pieza-cuerpo p:first-child::first-letter { float: none; font-size: inherit; padding: 0; color: inherit; font-family: inherit; line-height: inherit; }
+.pieza-fisica .pieza-cuerpo p { margin-bottom: .9em; }
+.imaginalo { margin: 24px 0 0; padding: 16px 18px; background: var(--paper-2); border-radius: 2px; }
+.imaginalo p { margin: 0; font-size: 17.5px; line-height: 1.5; }
+.manana { margin: 26px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--head); font-style: italic; font-size: 16px; color: var(--ink-2); }
+.manana span { display: block; font-family: var(--sans); font-style: normal; font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+.fuentes { margin: 22px 0 30px; }
+.fuentes ul { list-style: none; margin: 0; padding: 0; }
+.fuentes li { border-top: 1px solid var(--rule); }
+.fuentes li:last-child { border-bottom: 1px solid var(--rule); }
+.fuentes a { display: block; padding: 11px 0; font-family: var(--sans); font-size: 14px; }
