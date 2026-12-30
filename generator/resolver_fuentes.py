@@ -8,7 +8,9 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import parse_qs, unquote, urlparse
 
 import requests
@@ -23,7 +25,7 @@ NO = re.compile(r"/(search|tag|tags|category|categoria|quiz|list|lists|video|vid
 
 
 def _ddg(q: str) -> list[str]:
-    r = requests.post("https://html.duckduckgo.com/html/", data={"q": q}, headers=UA, timeout=25)
+    r = requests.post("https://html.duckduckgo.com/html/", data={"q": q}, headers=UA, timeout=12)
     out = []
     for href in re.findall(r'class="result__a"[^>]*href="([^"]+)"', r.text):
         if "uddg=" in href:
@@ -33,20 +35,38 @@ def _ddg(q: str) -> list[str]:
 
 
 def _bing(q: str) -> list[str]:
-    r = requests.get("https://www.bing.com/search", params={"q": q, "setlang": "es"}, headers=UA, timeout=25)
+    r = requests.get("https://www.bing.com/search", params={"q": q, "setlang": "es"}, headers=UA, timeout=12)
     return re.findall(r'<h2[^>]*><a[^>]+href="(https?://[^"]+)"', r.text)
 
 
+MOTORES = [_ddg, _bing]
+
+
 def buscar(consulta: str, sitio: str) -> str | None:
-    for motor in (_ddg, _bing):
+    for motor in MOTORES:
         try:
             for url in motor(f"site:{sitio} {consulta}"):
                 if sources.domain(url).endswith(sitio) and not NO.search(url.split(sitio, 1)[-1]):
                     return url
         except Exception as e:
-            print(f"  ({motor.__name__} falló: {e})")
-        time.sleep(1.5)
+            print(f"  ({motor.__name__} falló: {type(e).__name__})", flush=True)
     return None
+
+
+def probar_motores():
+    """Deja solo los buscadores que responden con resultados desde aquí."""
+    vivos = []
+    for m in MOTORES:
+        try:
+            n = len(m("site:britannica.com Iliad"))
+        except Exception as e:
+            n = -1
+        print(f"Buscador {m.__name__}: {n} resultados", flush=True)
+        if n > 0:
+            vivos.append(m)
+    MOTORES[:] = vivos
+    if not vivos:
+        sys.exit("Ningún buscador responde desde GitHub.")
 
 
 def con_texto(url: str) -> bool:
@@ -55,23 +75,29 @@ def con_texto(url: str) -> bool:
     return len(it.get("text", "")) >= 600
 
 
+def _resolver(curso_id: str, q: str) -> tuple[str, list[str]]:
+    urls = []
+    for sitio in cultura_cursos.SITIOS[curso_id]:
+        url = buscar(q, sitio)
+        ok = bool(url) and con_texto(url)
+        print(f"{'OK ' if ok else 'MAL'} {curso_id:15s} {q[:40]:40s} {url}", flush=True)
+        if ok:
+            urls.append(url)
+    return q, urls
+
+
 def main():
+    probar_motores()
     mapa = dict(cultura_cursos.FUENTES)
-    for curso in cultura_cursos.CURSOS:
-        for tema, consultas in curso["consultas"].items():
-            for q in consultas:
-                if len(mapa.get(q, [])) >= 2:
-                    continue
-                urls = []
-                for sitio in cultura_cursos.SITIOS[curso["id"]]:
-                    url = buscar(q, sitio)
-                    ok = bool(url) and con_texto(url)
-                    print(f"{'OK ' if ok else 'MAL'} {curso['id']:15s} {q[:40]:40s} {url}")
-                    if ok:
-                        urls.append(url)
-                    time.sleep(1)
-                if urls:
-                    mapa[q] = urls
+    tareas = [(c["id"], q) for c in cultura_cursos.CURSOS for v in c["consultas"].values() for q in v
+              if not mapa.get(q)]
+    t0 = time.time()
+    with ThreadPoolExecutor(6) as ex:
+        for q, urls in ex.map(lambda t: _resolver(*t), tareas):
+            if urls:
+                mapa[q] = urls
+            if time.time() - t0 > 50 * 60:
+                break
     cultura_cursos._MAPA.write_text(json.dumps(mapa, ensure_ascii=False, indent=1), encoding="utf-8")
     for curso in cultura_cursos.CURSOS:
         qs = [q for v in curso["consultas"].values() for q in v]

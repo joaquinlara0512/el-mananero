@@ -1,7 +1,8 @@
 """Las tres cápsulas diarias de la sección Cultura: Literatura, Cultura general y Cultura de Chile.
 
 Cada una avanza por su propio temario, un tema por día, en formato breve.
-Fuentes (no se usa Wikipedia):
+Fuentes: Wikipedia en español SIEMPRE contrastada con al menos una fuente confiable; un tema sin
+fuente de contraste no se publica. Fuentes de contraste:
 - Cultura de Chile: Memoria Chilena (Biblioteca Nacional de Chile) y Encyclopaedia Britannica.
 - Literatura: Encyclopaedia Britannica y Biblioteca Virtual Miguel de Cervantes.
 - Cultura general: Encyclopaedia Britannica e Historia National Geographic.
@@ -13,6 +14,7 @@ Lección de muestra:  python -m generator.cursos --demo cultura_chile 1
 """
 import json
 from pathlib import Path
+from urllib.parse import quote
 
 _MAPA = Path(__file__).with_name("fuentes_cultura.json")
 FUENTES = json.loads(_MAPA.read_text(encoding="utf-8")) if _MAPA.exists() else {}
@@ -23,7 +25,11 @@ def W(consulta: str) -> str:
     return "buscar:" + consulta
 
 
-NOMBRES = {"britannica.com": "Encyclopaedia Britannica", "memoriachilena.gob.cl": "Memoria Chilena",
+def wiki(titulo: str) -> str:
+    return "https://es.wikipedia.org/wiki/" + quote(titulo.replace(" ", "_"))
+
+
+NOMBRES = {"es.wikipedia.org": "Wikipedia en español", "britannica.com": "Encyclopaedia Britannica", "memoriachilena.gob.cl": "Memoria Chilena",
            "cervantesvirtual.com": "Biblioteca Virtual Miguel de Cervantes",
            "historia.nationalgeographic.com.es": "Historia National Geographic"}
 
@@ -37,9 +43,10 @@ SITIOS = {
 FORMATO = (
     "Lector: profesional culto y curioso. La pieza debe ser BREVE, CLARA E INTUITIVA: frases "
     "cortas, palabras sencillas, sin jerga. Escribe como se lo contarías a un amigo inteligente: "
-    "natural y directo, sin frases rebuscadas ni adjetivos de relleno. Si hay dos fuentes, usa "
-    "solo datos que ambas respalden o que una documente con claridad; ante una discrepancia, omite "
-    "el dato.\n\n"
+    "natural y directo, sin frases rebuscadas ni adjetivos de relleno.\n"
+    "VERIFICACIÓN: Wikipedia (si viene) sirve solo de apoyo. Cada dato que escribas (fechas, "
+    "nombres, cifras, obras, hechos) debe estar respaldado por una fuente que NO sea Wikipedia. "
+    "Si un dato aparece solo en Wikipedia o las fuentes discrepan, omítelo.\n\n"
     "Devuelve JSON con:\n"
     '- "titular": atractivo y concreto, puede ser una pregunta (máx. 75 caracteres).\n'
     '- "frase": la idea central en una sola frase (máx. 140 caracteres).\n'
@@ -258,9 +265,11 @@ CURSOS = [LITERATURA, CULTURA_GENERAL, CULTURA_CHILE]
 
 # Reemplaza las marcas de búsqueda por las páginas ya localizadas (o deja la lista vacía).
 for _c in CURSOS:
-    # Solo entran los temas con al menos una fuente localizada y verificada.
-    _c["temario"] = [x for x in ((a, t, [u for q in urls for u in FUENTES.get(q.removeprefix("buscar:"), [])])
-                                 for a, t, urls in _c["temario"]) if x[2]]
+    # Cada tema: sus fuentes confiables primero y Wikipedia como apoyo. Solo entran los temas con
+    # al menos una fuente de contraste localizada y verificada.
+    _c["temario"] = [(a, t, [u for q in qs for u in FUENTES[q]] + [wiki(q) for q in qs])
+                     for a, t, qs in ((a, t, [q.removeprefix("buscar:") for q in urls]) for a, t, urls in _c["temario"])
+                     if all(FUENTES.get(q) for q in qs)]
     _c["consultas"] = {t: [q.removeprefix("buscar:") for q in urls] for _, t, urls in
                        {"literatura": LIT, "cultura_general": CG, "cultura_chile": CL}[_c["id"]]}
 
