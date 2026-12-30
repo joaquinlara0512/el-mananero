@@ -34,7 +34,7 @@ SECTIONS = [
         "slots": [
             {
                 "id": "medicina",
-                "n": 3,
+                "n": 1,
                 "criterio": (
                     "Investigaciones médicas, ensayos y estudios clínicos, nuevos tratamientos, "
                     "farmacología, aprobaciones regulatorias, guías clínicas y salud pública. "
@@ -124,10 +124,10 @@ SECTIONS = [
         "slots": [
             {
                 "id": "ciencia",
-                "n": 3,
+                "n": 2,
                 "criterio": (
                     "Ciencia y tecnología, preferentemente inteligencia artificial y/o su aplicación en "
-                    "medicina. Idealmente al menos dos piezas sobre IA. Evita reseñas de productos y "
+                    "medicina. Idealmente al menos una pieza sobre IA. Evita reseñas de productos y "
                     "rumores de lanzamientos."
                 ),
                 "keywords": ["inteligencia artificial", " ia ", "ai ", "artificial intelligence",

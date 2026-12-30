@@ -2,7 +2,7 @@
 
 Periódico digital personal que se arma solo cada madrugada y queda listo para leer en el iPhone como app instalable.
 
-**16 piezas diarias:** Medicina y salud (5) · Chile y actualidad (3) · Ciencia y tecnología (3) · Economía y sociedad (2: Chile + internacional) · Cultura (2: actualidad + cápsula de cultura general) · Fútbol chileno (1).
+**13 piezas diarias:** Medicina y salud (3: 1 internacional + 2 de Chile) · Chile y actualidad (3) · Ciencia y tecnología (2) · Economía y sociedad (2: Chile + internacional) · Cultura (2: actualidad + cápsula de cultura general) · Fútbol chileno (1).
 
 ## Cómo funciona (costo $0)
 
