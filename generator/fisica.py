@@ -41,8 +41,7 @@ TEMARIO = [
     (0, "Las mareas: la gravedad que estira",
      ["https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html", "https://science.nasa.gov/moon/tides/"]),
     (0, "Masa, peso e ingravidez: por qué flotan los astronautas",
-     ["https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-9-12/",
-      "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"]),
+     ["https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"]),
     (0, "Velocidad de escape: cuánto hay que correr para dejar un planeta",
      ["https://science.nasa.gov/learn/basics-of-space-flight/chapter3-1/",
       "https://solarsystem.nasa.gov/basics/chapter3-1/"]),
@@ -68,8 +67,7 @@ TEMARIO = [
     (1, "De la relatividad especial a la general: el salto de Einstein",
      [SEP.format("genrel-early"), "https://einstein.stanford.edu/SPACETIME/spacetime2.html"]),
     (1, "Relatividad general: la materia curva el espacio-tiempo",
-     ["https://einstein.stanford.edu/SPACETIME/spacetime2.html", SEP.format("genrel-early"),
-      "https://einstein.stanford.edu/"]),
+     ["https://einstein.stanford.edu/SPACETIME/spacetime2.html", SEP.format("genrel-early")]),
     (1, "El GPS: la relatividad en tu bolsillo",
      ["https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html"]),
     (1, "Ondas gravitacionales: el espacio-tiempo vibra",
@@ -97,8 +95,7 @@ TEMARIO = [
     (3, "El Big Bang: qué dice la teoría y qué no",
      [WMAP.format("bb_theory"), NOBEL.format(2019), SEP.format("cosmology")]),
     (3, "La radiación de fondo de microondas: la luz más antigua",
-     [WMAP.format("bb_tests_cmb"), NOBEL.format(2006),
-      "https://www.esa.int/Science_Exploration/Space_Science/Planck"]),
+     [WMAP.format("bb_tests_cmb"), NOBEL.format(2006)]),
     (3, "Nucleosíntesis primordial: los primeros minutos del cosmos",
      [WMAP.format("bb_tests_ele"), WMAP.format("bb_theory")]),
     (3, "La inflación cósmica",
@@ -106,8 +103,7 @@ TEMARIO = [
     (3, "Materia oscura: la masa que no vemos",
      [CERN.format("dark-matter"), "https://science.nasa.gov/dark-matter/"]),
     (3, "Energía oscura y la expansión acelerada",
-     [NOBEL.format(2011), "https://science.nasa.gov/dark-energy/",
-      "https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/"]),
+     [NOBEL.format(2011), "https://science.nasa.gov/dark-energy/"]),
     (3, "La forma y el destino del universo",
      [WMAP.format("uni_shape"), WMAP.format("uni_fate")]),
     # --- Agujeros negros
@@ -118,10 +114,10 @@ TEMARIO = [
     (4, "Cómo nace un agujero negro",
      ["https://science.nasa.gov/universe/black-holes/types/", "https://science.nasa.gov/universe/black-holes/"]),
     (4, "Agujeros negros supermasivos y Sagitario A*",
-     [NOBEL.format(2020), "https://eventhorizontelescope.org/blog/astronomers-reveal-first-image-black-hole-heart-our-galaxy"]),
+     [NOBEL.format(2020), "https://science.nasa.gov/universe/black-holes/"]),
     (4, "La primera imagen de un agujero negro",
-     ["https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole",
-      "https://eventhorizontelescope.org/blog/astronomers-reveal-first-image-black-hole-heart-our-galaxy"]),
+     ["https://science.nasa.gov/universe/black-holes/", "https://science.nasa.gov/universe/black-holes/anatomy/",
+      NOBEL.format(2020)]),
     (4, "Choques de agujeros negros escuchados por LIGO",
      ["https://www.ligo.caltech.edu/page/gw-sources", NOBEL.format(2017)]),
     (4, "Singularidades: donde la física se rompe",
@@ -164,14 +160,14 @@ TEMARIO = [
     (6, "Máquinas térmicas y el límite de Carnot",
      [GRC.format("carnot"), GRC.format("thermo2")]),
     (6, "El cero absoluto y la tercera ley",
-     ["https://www.nist.gov/si-redefinition/kelvin", NOBEL.format(1997), NOBEL.format(2001)]),
+     ["https://www.nist.gov/si-redefinition/kelvin", NOBEL.format(2001)]),
     (6, "Información y entropía: el demonio de Maxwell",
      [SEP.format("information-entropy")]),
     (6, "La entropía de los agujeros negros",
      [SEP.format("spacetime-singularities")]),
     # --- Grandes preguntas sin resolver
     (7, "¿Por qué hay más materia que antimateria?",
-     [CERN.format("matter-antimatter-asymmetry-problem"), CERN.format("antimatter")]),
+     [CERN.format("antimatter")]),
     (7, "¿De qué está hecha la materia oscura?",
      [CERN.format("dark-matter"), "https://science.nasa.gov/dark-matter/"]),
     (7, "Gravedad cuántica: unir a Einstein con la cuántica",
@@ -261,8 +257,10 @@ def leccion(numero: int) -> dict | None:
             "Devuelve JSON con:\n"
             '- "titular": una pregunta intrigante sobre el concepto (máx. 80 caracteres).\n'
             '- "frase": la idea central en una sola frase (máx. 160 caracteres).\n'
-            '- "cuerpo": 3 o 4 párrafos breves (2–3 frases cada uno; 180–260 palabras en total) que '
-            "expliquen el concepto paso a paso, del ejemplo cotidiano a la idea profunda.\n"
+            '- "cuerpo": exactamente 4 párrafos muy breves, de 2 o 3 frases cortas cada uno '
+            "(160–230 palabras en total), que expliquen el concepto paso a paso: 1) la experiencia "
+            "cotidiana o la pregunta, 2) qué ocurre realmente, 3) por qué ocurre, 4) qué significa o "
+            "hacia dónde lleva. Cada afirmación debe ser precisa; evita simplificaciones incorrectas.\n"
             '- "imaginalo": una analogía cotidiana en 1–2 frases.\n'
             '- "recordar": la idea a retener, en una frase.\n\n'
             + json.dumps({"fuentes": [{"nombre": f["nombre"], "texto": f["texto"]} for f in fuentes]},
