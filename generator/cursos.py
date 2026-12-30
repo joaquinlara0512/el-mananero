@@ -13,11 +13,11 @@ import json
 import logging
 from pathlib import Path
 
-from . import fisica, filosofia, llm, sources
+from . import cultura_cursos, fisica, filosofia, llm, sources
 
 log = logging.getLogger("mananero")
 
-CURSOS = {c["id"]: c for c in (fisica.CURSO, filosofia.CURSO)}
+CURSOS = {c["id"]: c for c in (fisica.CURSO, filosofia.CURSO, *cultura_cursos.CURSOS)}
 
 
 def nombre_fuente(curso: dict, url: str) -> str:
@@ -29,13 +29,15 @@ def nombre_fuente(curso: dict, url: str) -> str:
 def siguiente_leccion(curso: dict, data_dir: Path, hoy: str) -> int:
     """Número de lección (1..total): la siguiente a la última publicada antes de hoy."""
     total = len(curso["temario"])
+    if not total:
+        return 0
     for f in sorted(data_dir.glob("*.json"), reverse=True):
         if f.stem >= hoy:
             continue
         try:
             for a in json.loads(f.read_text(encoding="utf-8"))["articulos"]:
                 c = a.get("curso")
-                if c and a.get("seccion") == curso["id"]:
+                if c and (c.get("id") or a.get("seccion")) == curso["id"]:
                     return c["leccion"] % total + 1
         except Exception:
             continue
@@ -60,6 +62,9 @@ def leccion(curso: dict, numero: int) -> dict | None:
     """Arma la lección `numero` del curso como artículo de la edición, o None si no fue posible."""
     temario = curso["temario"]
     total = len(temario)
+    if not total or not numero:
+        log.error("%s: temario sin fuentes localizadas.", curso["id"])
+        return None
     ambito, concepto, urls = temario[numero - 1]
     manana = temario[numero % total][1]
     fuentes = _texto_fuentes(curso, urls)
@@ -67,7 +72,7 @@ def leccion(curso: dict, numero: int) -> dict | None:
         log.error("%s: lección %d sin fuentes o sin IA.", curso["nombre"], numero)
         return None
     prompt = (
-        f"Escribe la lección {numero} de {total} de la sección «{curso['nombre']}» de EL MAÑANERO, "
+        f"Escribe la lección {numero} de {total} de la sección «{curso.get('etiqueta') or curso['nombre']}» de EL MAÑANERO, "
         f"del ámbito «{curso['ambitos'][ambito]}». Tema del día: «{concepto}».\n"
         "Es una cápsula para aprender, no una noticia. Basa TODO el contenido solo en las fuentes "
         "entregadas; no inventes citas, fechas, obras ni nombres. Si citas a un autor, que sea una "
@@ -82,12 +87,13 @@ def leccion(curso: dict, numero: int) -> dict | None:
         return None
     cuerpo = out["cuerpo"] if isinstance(out["cuerpo"], list) else [p for p in str(out["cuerpo"]).split("\n") if p.strip()]
     return {
-        "seccion": curso["id"], "seccion_nombre": curso["nombre"], "cupo": curso["id"],
+        "seccion": curso.get("seccion", curso["id"]), "seccion_nombre": curso["nombre"], "cupo": curso["id"],
         "titular": out.get("titular") or concepto, "bajada": out.get("frase") or "",
         "cuerpo": [c.strip() for c in cuerpo if c and c.strip()],
         "importa": out.get("final"), "fuente": fuentes[0]["nombre"], "url": fuentes[0]["url"],
         "titulo_original": concepto, "imagen": None, "publicado": None, "idioma_original": "es", "nota": None,
         "curso": {
+            "id": curso["id"], "etiqueta": curso.get("etiqueta") or curso["nombre"],
             "leccion": numero, "total": total, "ambito": curso["ambitos"][ambito], "concepto": concepto,
             "caja": out.get("caja"), "caja_titulo": curso["caja"], "final_titulo": curso["final"],
             "manana": manana, "fuentes": [{"nombre": f["nombre"], "url": f["url"]} for f in fuentes],

@@ -194,26 +194,17 @@ def generate(today, now_utc) -> dict:
                 piece["nota"] = NOTA_INGLES
             articles.append(to_article(p, piece, sec, slot["id"]))
 
-        if sec["id"] in cursos.CURSOS:  # lecciones diarias (Física teórica, Filosofía)
-            curso = cursos.CURSOS[sec["id"]]
+        # Lecciones diarias: Física teórica y Filosofía; en Cultura, sus tres cápsulas.
+        for curso in cursos.CURSOS.values():
+            if curso.get("seccion", curso["id"]) != sec["id"]:
+                continue
             n = cursos.siguiente_leccion(curso, DATA, today.isoformat())
             art = cursos.leccion(curso, n)
             if art:
                 articles.append(art)
-                log.info("%s: lección %d de %d", curso["nombre"], n, len(curso["temario"]))
+                log.info("%s: lección %d de %d", curso.get("etiqueta", curso["nombre"]), n, len(curso["temario"]))
             else:
-                log.warning("%s: no se pudo redactar la lección %d hoy.", curso["nombre"], n)
-
-        if sec["id"] == "cultura":
-            cap = sources.capsula_wikipedia(today)
-            if cap:
-                piece = (llm.write_capsula(cap) if use_ai else None) or {
-                    "titular": cap["title"], "bajada": cap["motivo"],
-                    "cuerpo": paragraphs_from_text(cap["text"], 420), "importa": None}
-                art = to_article(cap, piece, sec, "capsula")
-                art["capsula"] = True
-                art["fuente"] = "Wikipedia en español"
-                articles.append(art)
+                log.warning("%s: no se pudo redactar la lección %d hoy.", curso["id"], n)
 
     asegurar_espanol(articles, use_ai)
 

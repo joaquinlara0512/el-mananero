@@ -231,4 +231,4 @@ SECTIONS = [
     },
 ]
 
-TOTAL = sum(s["n"] for sec in SECTIONS for s in sec["slots"]) + 3  # + cápsula cultural + física + filosofía
+TOTAL = sum(s["n"] for sec in SECTIONS for s in sec["slots"]) + 5  # + 3 cápsulas de cultura + física + filosofía

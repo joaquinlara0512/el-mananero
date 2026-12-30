@@ -11,7 +11,7 @@
 
 {% if a.curso %}
 <article class="pieza pieza-fisica">
-  <p class="kicker">{{ a.seccion_nombre }} · {{ a.curso.ambito }}</p>
+  <p class="kicker">{{ a.curso.etiqueta or a.seccion_nombre }} · {{ a.curso.ambito }}</p>
   <p class="leccion-n">Lección {{ a.curso.leccion }} de {{ a.curso.total }}</p>
   <h1 class="pieza-titular">{{ a.titular }}</h1>
   {% if a.bajada %}

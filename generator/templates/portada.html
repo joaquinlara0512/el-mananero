@@ -28,7 +28,7 @@
       {% set lead = loop.first and s.id in ('medicina', 'actualidad', 'ciencia') %}
       <article class="nota{% if lead %} nota-lead{% endif %}{% if a.capsula or a.curso %} nota-capsula{% endif %}">
         <a class="nota-link" href="{{ here }}{{ a.slug }}" data-prefetch>
-          {% if a.curso %}<p class="kicker">{{ a.curso.ambito }} · Lección {{ a.curso.leccion }} de {{ a.curso.total }}</p>
+          {% if a.curso %}<p class="kicker">{% if a.seccion == "cultura" %}{{ a.curso.etiqueta }} · {% endif %}{{ a.curso.ambito }} · Lección {{ a.curso.leccion }} de {{ a.curso.total }}</p>
           {% elif a.capsula %}<p class="kicker">Cápsula de cultura general</p>
           {% elif a.cupo == 'mundo' %}<p class="kicker">Internacional</p>
           {% elif a.cupo in ('economia_chile', 'medicina_chile') %}<p class="kicker">Chile</p>
