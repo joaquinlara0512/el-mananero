@@ -1,52 +1,24 @@
 """Las tres cápsulas diarias de la sección Cultura: Literatura, Cultura general y Cultura de Chile.
 
 Cada una avanza por su propio temario, un tema por día, en formato breve.
-Fuentes: Wikipedia en español SIEMPRE contrastada con al menos una fuente confiable; un tema sin
-fuente de contraste no se publica. Fuentes de contraste:
-- Cultura de Chile: Memoria Chilena (Biblioteca Nacional de Chile) y Encyclopaedia Britannica.
-- Literatura: Encyclopaedia Britannica y Biblioteca Virtual Miguel de Cervantes.
-- Cultura general: Encyclopaedia Britannica e Historia National Geographic.
-Las direcciones exactas se localizan una vez con `python -m generator.resolver_fuentes` y quedan
-guardadas en generator/fuentes_cultura.json.
-
-Verificar fuentes:   python -m generator.cursos --verificar literatura
-Lección de muestra:  python -m generator.cursos --demo cultura_chile 1
+Fuente: el artículo de Wikipedia en español de cada tema. La redacción usa solo lo que dice
+la fuente, sin agregar datos.
 """
-import json
-from pathlib import Path
 from urllib.parse import quote
 
-_MAPA = Path(__file__).with_name("fuentes_cultura.json")
-FUENTES = json.loads(_MAPA.read_text(encoding="utf-8")) if _MAPA.exists() else {}
 
-
-def W(consulta: str) -> str:
-    """Marca de búsqueda: se reemplaza por las páginas localizadas para ese tema."""
-    return "buscar:" + consulta
-
-
-def wiki(titulo: str) -> str:
+def W(titulo: str) -> str:
     return "https://es.wikipedia.org/wiki/" + quote(titulo.replace(" ", "_"))
 
 
-NOMBRES = {"es.wikipedia.org": "Wikipedia en español", "britannica.com": "Encyclopaedia Britannica", "memoriachilena.gob.cl": "Memoria Chilena",
-           "cervantesvirtual.com": "Biblioteca Virtual Miguel de Cervantes",
-           "historia.nationalgeographic.com.es": "Historia National Geographic"}
-
-# Dónde buscar cada curso, en orden de preferencia.
-SITIOS = {
-    "literatura": ["britannica.com", "cervantesvirtual.com"],
-    "cultura_general": ["britannica.com", "historia.nationalgeographic.com.es"],
-    "cultura_chile": ["memoriachilena.gob.cl", "britannica.com"],
-}
+NOMBRES = {"es.wikipedia.org": "Wikipedia en español"}
 
 FORMATO = (
     "Lector: profesional culto y curioso. La pieza debe ser BREVE, CLARA E INTUITIVA: frases "
     "cortas, palabras sencillas, sin jerga. Escribe como se lo contarías a un amigo inteligente: "
     "natural y directo, sin frases rebuscadas ni adjetivos de relleno.\n"
-    "VERIFICACIÓN: Wikipedia (si viene) sirve solo de apoyo. Cada dato que escribas (fechas, "
-    "nombres, cifras, obras, hechos) debe estar respaldado por una fuente que NO sea Wikipedia. "
-    "Si un dato aparece solo en Wikipedia o las fuentes discrepan, omítelo.\n\n"
+    "Usa solo datos que estén en la fuente (fechas, nombres, obras, hechos); si dudas de uno, "
+    "omítelo.\n\n"
     "Devuelve JSON con:\n"
     '- "titular": atractivo y concreto, puede ser una pregunta (máx. 75 caracteres).\n'
     '- "frase": la idea central en una sola frase (máx. 140 caracteres).\n'
@@ -262,14 +234,4 @@ CULTURA_CHILE = dict(_BASE, id="cultura_chile", nombre="Cultura", etiqueta="Cult
                          '- "caja": un dato curioso y verificable en las fuentes, en 1–2 frases.\n'
                          '- "final": la idea a retener, en una frase.'))
 CURSOS = [LITERATURA, CULTURA_GENERAL, CULTURA_CHILE]
-
-# Reemplaza las marcas de búsqueda por las páginas ya localizadas (o deja la lista vacía).
-for _c in CURSOS:
-    # Cada tema: sus fuentes confiables primero y Wikipedia como apoyo. Solo entran los temas con
-    # al menos una fuente de contraste localizada y verificada.
-    _c["temario"] = [(a, t, [u for q in qs for u in FUENTES[q]] + [wiki(q) for q in qs])
-                     for a, t, qs in ((a, t, [q.removeprefix("buscar:") for q in urls]) for a, t, urls in _c["temario"])
-                     if all(FUENTES.get(q) for q in qs)]
-    _c["consultas"] = {t: [q.removeprefix("buscar:") for q in urls] for _, t, urls in
-                       {"literatura": LIT, "cultura_general": CG, "cultura_chile": CL}[_c["id"]]}
 

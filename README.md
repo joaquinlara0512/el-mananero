@@ -2,7 +2,7 @@
 
 Periódico digital personal que se arma solo cada madrugada y queda listo para leer en el iPhone como app instalable.
 
-**14 piezas diarias:** Medicina y salud (3: 1 internacional + 2 de Chile) · Chile y actualidad (3) · Ciencia y tecnología (1) · Física teórica (1 lección) · Economía y sociedad (2: Chile + internacional) · Cultura (2: actualidad + cápsula de cultura general) · Filosofía (1 lección) · Fútbol chileno (1).
+**16 piezas diarias:** Medicina y salud (3: 1 internacional + 2 de Chile) · Chile y actualidad (3) · Ciencia y tecnología (1) · Física teórica (1 lección) · Economía y sociedad (2: Chile + internacional) · Cultura (4: actualidad + cápsulas de Literatura, Cultura general y Cultura de Chile) · Filosofía (1 lección) · Fútbol chileno (1).
 
 ## Cómo funciona (costo $0)
 
@@ -13,7 +13,7 @@ GitHub Actions (≈04:17 Chile, todos los días)
   ├─ filtra lo reciente, elimina duplicados y ordena por relevancia
   ├─ descarga el texto de cada artículo original
   ├─ (opcional) IA gratuita (Gemini o Groq) elige y redacta en español
-  ├─ cápsula cultural desde Wikipedia en español
+  ├─ cápsulas de cultura (Wikipedia en español), física y filosofía (fuentes académicas)
   └─ genera HTML estático → GitHub Pages (app instalable / PWA)
 ```
 

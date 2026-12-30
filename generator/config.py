@@ -199,7 +199,7 @@ SECTIONS = [
                     {"url": gn("cultura Chile libro OR exposición OR cine OR teatro"), "lang": "es"},
                 ],
             },
-            # El cupo "capsula" se arma desde Wikipedia (ver sources.capsula_wikipedia).
+            # Además, tres cápsulas progresivas: Literatura, Cultura general y Cultura de Chile (ver cultura_cursos.py).
         ],
     },
     {
