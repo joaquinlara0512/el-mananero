@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Por qué la Epopeya de Gilgamesh es la primera gran historia? · El Mañanero</title>
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mañanero">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+</head>
+<body class="lectura">
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">El Mañanero</a>
+  <span class="mini-count">12/16</span>
+</header>
+<article class="pieza pieza-fisica">
+  <p class="kicker">Literatura · Antigüedad</p>
+  <p class="leccion-n">Lección 1 de 59</p>
+  <h1 class="pieza-titular">¿Por qué la Epopeya de Gilgamesh es la primera gran historia?</h1>
+  <div class="en-frase"><h2>En una frase</h2><p>Escrita en tablillas de arcilla, esta narración sumeria y acadia inauguró la literatura al explorar la amistad y el duelo.</p></div>
+  <div class="pieza-cuerpo">
+<p>La Epopeya de Gilgamesh es la obra épica más antigua conocida, redactada en escritura cuneiforme hacia los años 2500-2000 a. C. El poema narra las peripecias del despótico rey de Uruk junto a su amado compañero Enkidu.</p><p>Juntos derrotan al gigante Humbaba y al Toro del Cielo, provocando la ira de los dioses. La muerte posterior de Enkidu quiebra al monarca, quien emprende un viaje desesperado por los confines del mundo para buscar la inmortalidad.</p><p>Aunque halla al sabio Utnapishtim y obtiene la planta que devuelve la juventud, una serpiente se la roba en el camino de regreso. La obra se convierte así en la primera narración que enfatiza la mortalidad humana frente a los dioses.</p>  </div>
+  <aside class="imaginalo"><h2>Por dónde empezar</h2><p>Para acercarse al poema, busque la versión acadia babilónica estándar transcrita en doce tablillas. En la undécima tablilla destaca el célebre relato del diluvio universal narrado por Utnapishtim.</p></aside>
+  <aside class="importa"><h2>Para recordar</h2><p>El relato más antiguo de la humanidad enseña que la inmortalidad es un patrimonio exclusivo de los dioses.</p></aside>
+  <p class="manana"><span>Mañana</span>La Ilíada: la ira de Aquiles</p>
+  <div class="fuentes">
+    <h2>Fuentes para profundizar</h2>
+    <ul><li><a href="https://es.wikipedia.org/wiki/Poema_de_Gilgamesh" target="_blank" rel="noopener noreferrer">Wikipedia en español ↗</a></li></ul>
+  </div>
+</article>
+<nav class="siguiente" aria-label="Navegación entre piezas">
+<a class="nav-prev" href="11.html"><span>‹ Anterior</span>«La Negra Ester» regresa al Teatro Nescafé a 25 años de la partida de Andrés Pérez</a><a class="nav-next" href="13.html"><span>Siguiente ›</span>De la contabilidad a la palabra: el origen de la escritura</a>
+</nav>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('../../sw.js').then(function (reg) {
+    var links = Array.prototype.map.call(document.querySelectorAll('a[data-prefetch]'), function (a) { return a.href; });
+    if (links.length && reg.active) reg.active.postMessage({ type: 'precache', urls: links });
+  });
+}
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>

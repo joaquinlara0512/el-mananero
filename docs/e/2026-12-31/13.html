@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>De la contabilidad a la palabra: el origen de la escritura · El Mañanero</title>
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mañanero">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+</head>
+<body class="lectura">
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">El Mañanero</a>
+  <span class="mini-count">13/16</span>
+</header>
+<article class="pieza pieza-fisica">
+  <p class="kicker">Cultura general · Civilizaciones</p>
+  <p class="leccion-n">Lección 1 de 50</p>
+  <h1 class="pieza-titular">De la contabilidad a la palabra: el origen de la escritura</h1>
+  <div class="en-frase"><h2>En una frase</h2><p>La escritura cuneiforme nació en Mesopotamia por una necesidad práctica: registrar bienes y organizar la economía de las primeras ciudades.</p></div>
+  <div class="pieza-cuerpo">
+<p>La escritura cuneiforme surgió en Mesopotamia a finales del cuarto milenio antes de Cristo. Los sumerios la crearon para llevar la cuenta exacta de sus bienes y transacciones comerciales.</p><p>El sistema comenzó con fichas de barro encerradas en esferas para registrar ganado o cosechas. Con el tiempo, los contables prefirieron marcar la arcilla fresca con un cálamo biselado que dejaba huellas en forma de cuña.</p><p>Los pictogramas iniciales evolucionaron hacia signos abstractos y sonidos silábicos. Este método perduró más de tres milenios y sirvió para redactar varias lenguas de la región, como el acadio y el hitita.</p>  </div>
+  <aside class="imaginalo"><h2>Un dato curioso</h2><p>El diplomático español García de Silva Figueroa fue el primer europeo en registrar y describir la escritura cuneiforme tras visitar las ruinas de Persépolis en 1618.</p></aside>
+  <aside class="importa"><h2>Para recordar</h2><p>Lo que comenzó como un simple registro contable en barro terminó sentando las bases de la memoria escrita de la humanidad.</p></aside>
+  <p class="manana"><span>Mañana</span>Las pirámides de Guiza</p>
+  <div class="fuentes">
+    <h2>Fuentes para profundizar</h2>
+    <ul><li><a href="https://es.wikipedia.org/wiki/Escritura_cuneiforme" target="_blank" rel="noopener noreferrer">Wikipedia en español ↗</a></li></ul>
+  </div>
+</article>
+<nav class="siguiente" aria-label="Navegación entre piezas">
+<a class="nav-prev" href="12.html"><span>‹ Anterior</span>¿Por qué la Epopeya de Gilgamesh es la primera gran historia?</a><a class="nav-next" href="14.html"><span>Siguiente ›</span>¿Por qué las momias más antiguas del mundo están en el norte de Chile?</a>
+</nav>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('../../sw.js').then(function (reg) {
+    var links = Array.prototype.map.call(document.querySelectorAll('a[data-prefetch]'), function (a) { return a.href; });
+    if (links.length && reg.active) reg.active.postMessage({ type: 'precache', urls: links });
+  });
+}
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>
