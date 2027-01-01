@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿De qué está hecho realmente el universo? · El Mañanero</title>
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mañanero">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+</head>
+<body class="lectura">
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">El Mañanero</a>
+  <span class="mini-count">15/16</span>
+</header>
+<article class="pieza pieza-fisica">
+  <p class="kicker">Filosofía · Los orígenes</p>
+  <p class="leccion-n">Lección 2 de 60</p>
+  <h1 class="pieza-titular">¿De qué está hecho realmente el universo?</h1>
+  <div class="en-frase"><h2>En una frase</h2><p>Los pensadores presocráticos reemplazaron los mitos por explicaciones naturales para entender el origen del cosmos.</p></div>
+  <div class="pieza-cuerpo">
+<p>Al observar el mundo que nos rodea, surge una pregunta directa: ¿de qué está hecho todo lo que existe? Durante siglos, la respuesta más habitual fue atribuir cada fenómeno natural a las decisiones de los dioses.</p><p>En los siglos VI y V a. C., los pensadores presocráticos propusieron buscar respuestas estrictamente naturales. Filósofos milesios plantearon que la base del cosmos era un elemento material, como el agua, el aire o lo ilimitado.</p><p>Su enfoque fue revolucionario porque priorizó la argumentación lógica y el pensamiento racional por sobre el relato mítico. Al reemplazar los mitos por causas físicas, estos pensadores abrieron el camino a la ciencia de Occidente.</p>  </div>
+  <aside class="imaginalo"><h2>Un ejemplo</h2><p>Es como preferir un diagnóstico médico basado en evidencias en lugar de atribuir un síntoma a un castigo divino. En ambos casos, buscas una causa natural para explicar la realidad.</p></aside>
+  <aside class="importa"><h2>Para pensar hoy</h2><p>¿Qué ideas recibidas en tu rutina diaria convendría examinar hoy con pensamiento racional?</p></aside>
+  <p class="manana"><span>Mañana</span>Heráclito y Parménides: ¿todo cambia o nada cambia?</p>
+  <div class="fuentes">
+    <h2>Fuentes para profundizar</h2>
+    <ul><li><a href="https://plato.stanford.edu/entries/presocratics/" target="_blank" rel="noopener noreferrer">Stanford Encyclopedia of Philosophy ↗</a></li><li><a href="https://iep.utm.edu/presocra/" target="_blank" rel="noopener noreferrer">Internet Encyclopedia of Philosophy ↗</a></li></ul>
+  </div>
+</article>
+<nav class="siguiente" aria-label="Navegación entre piezas">
+<a class="nav-prev" href="14.html"><span>‹ Anterior</span>Mapuche: la historia de la gente de la tierra</a><a class="nav-next" href="16.html"><span>Siguiente ›</span>Alexis Sánchez rescinde con el Montreal y acelera su retorno a Universidad de Chile</a>
+</nav>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('../../sw.js').then(function (reg) {
+    var links = Array.prototype.map.call(document.querySelectorAll('a[data-prefetch]'), function (a) { return a.href; });
+    if (links.length && reg.active) reg.active.postMessage({ type: 'precache', urls: links });
+  });
+}
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>

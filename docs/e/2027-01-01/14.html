@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mapuche: la historia de la gente de la tierra · El Mañanero</title>
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mañanero">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+</head>
+<body class="lectura">
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">El Mañanero</a>
+  <span class="mini-count">14/16</span>
+</header>
+<article class="pieza pieza-fisica">
+  <p class="kicker">Cultura de Chile · Pueblos originarios</p>
+  <p class="leccion-n">Lección 2 de 46</p>
+  <h1 class="pieza-titular">Mapuche: la historia de la gente de la tierra</h1>
+  <div class="en-frase"><h2>En una frase</h2><p>El pueblo mapuche es la etnia originaria más numerosa de Chile, marcada por su resistencia territorial y su arraigo a la tierra.</p></div>
+  <div class="pieza-cuerpo">
+<p>El pueblo mapuche es la comunidad originaria más numerosa de Chile y Argentina. En su lengua mapudungún, este término significa literalmente «gente de la tierra».</p><p>En el siglo XVI, su territorio se extendía entre el valle de Aconcagua y la isla de Chiloé. El grupo al sur del río Biobío resistió la conquista española apoyado en un notable dominio del caballo.</p><p>A fines del siglo XIX, las campañas militares de ambos países forzaron su traslado a pequeñas reservaciones o reducciones. Hoy es un pueblo mayoritariamente urbano emplazado en ciudades como Santiago y Temuco, que continúa reivindicando su cultura ancestral.</p>  </div>
+  <aside class="imaginalo"><h2>Un dato curioso</h2><p>Hasta el siglo XVIII, la autodenominación común entre los mapuches era «reche», un término que se traduce como «gente verdadera».</p></aside>
+  <aside class="importa"><h2>Para recordar</h2><p>La trayectoria mapuche refleja la persistencia de una identidad ancestral frente a los profundos cambios territoriales y urbanos de su historia.</p></aside>
+  <p class="manana"><span>Mañana</span>Rapa Nui y los moáis</p>
+  <div class="fuentes">
+    <h2>Fuentes para profundizar</h2>
+    <ul><li><a href="https://es.wikipedia.org/wiki/Mapuches" target="_blank" rel="noopener noreferrer">Wikipedia en español ↗</a></li></ul>
+  </div>
+</article>
+<nav class="siguiente" aria-label="Navegación entre piezas">
+<a class="nav-prev" href="13.html"><span>‹ Anterior</span>Las pirámides de Guiza: la morada eterna de los faraones</a><a class="nav-next" href="15.html"><span>Siguiente ›</span>¿De qué está hecho realmente el universo?</a>
+</nav>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('../../sw.js').then(function (reg) {
+    var links = Array.prototype.map.call(document.querySelectorAll('a[data-prefetch]'), function (a) { return a.href; });
+    if (links.length && reg.active) reg.active.postMessage({ type: 'precache', urls: links });
+  });
+}
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy99: a más de dos décadas del primer gusano informático moderno · El Mañanero</title>
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mañanero">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+</head>
+<body class="lectura">
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">El Mañanero</a>
+  <span class="mini-count">3/16</span>
+</header>
+<article class="pieza">
+  <p class="kicker">Medicina y salud</p>
+  <h1 class="pieza-titular">Happy99: a más de dos décadas del primer gusano informático moderno</h1>
+<p class="pieza-bajada">Transmitido por correo en enero de 1999 con un saludo festivo simulado, el programa alteraba la conexión de Windows para reenviarse y marcó un hito en la ciberseguridad global.</p>  <p class="pieza-meta">
+    <span>Fuente: <strong>La Tercera</strong></span>
+<span>1 ene.</span>    <span>1 min de lectura</span>
+  </p>
+  <figure class="pieza-img"><img src="https://www.latercera.com/resizer/v2/U6OW7WJ42ZA6LKTUJ5ADGENYMQ.png?auth=695ddab2097583e9b2824cf06bc8661148f3a91502bd8455c3a4a73c63a834cd&amp;smart=true&amp;width=1444&amp;height=811" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>
+  <div class="pieza-cuerpo">
+<p>En enero de 1999, la difusión masiva del archivo adjunto Happy99.exe sentó las bases de los incidentes contemporáneos de ciberseguridad. Al ejecutarse, el programa mostraba una ventana con una animación de fuegos artificiales y un saludo de Año Nuevo, mientras operaba silenciosamente en el sistema.</p><p>Catalogado por el Computer Security Handbook como el primer gusano moderno, Happy99 pesaba solo 10.000 bytes. Su mecanismo se basaba en intervenir el archivo WSOCK32.DLL en Windows 95 y 98, monitoreando las conexiones a Internet para reenviar una copia automática a cada destinatario al que la víctima escribía, además de registrar los envíos en un archivo interno.</p><p>A diferencia de otro software malicioso, el código —creado por un estudiante francés bajo el seudónimo Spanska— privilegiaba la propagación masiva antes que la destrucción de datos o el robo de claves, aprovechando la confianza del usuario al recibir correos provenientes de remitentes reales.</p><p>El alcance del programa superó ampliamente las estimaciones iniciales de su autor, registrando incidentes corporativos y académicos que motivaron el desarrollo de herramientas de desinfección con más de un millón de descargas, en un antecedente directo de la posterior histeria informática por el año 2000.</p>  </div>
+  <aside class="importa"><h2>Por qué importa</h2><p>Ilustra el origen de los vectores de infección basados en confianza que aún hoy representan una de las mayores amenazas para la seguridad de redes y datos digitales.</p></aside>
+  <a class="original" href="https://www.latercera.com/tecnologia/noticia/happy99-el-virus-que-infectaba-el-pc-con-un-saludo-de-ano-nuevo/" target="_blank" rel="noopener noreferrer">
+    <span>Leer la publicación original</span>
+    <strong>La Tercera ↗</strong>
+  </a>
+</article>
+<nav class="siguiente" aria-label="Navegación entre piezas">
+<a class="nav-prev" href="02.html"><span>‹ Anterior</span>Hospital Salvador proyecta su postergada apertura para el primer semestre de 2027</a><a class="nav-next" href="04.html"><span>Siguiente ›</span>Kast rinde balance de gestión y fija reactivación económica y empleo como metas para 2027</a>
+</nav>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('../../sw.js').then(function (reg) {
+    var links = Array.prototype.map.call(document.querySelectorAll('a[data-prefetch]'), function (a) { return a.href; });
+    if (links.length && reg.active) reg.active.postMessage({ type: 'precache', urls: links });
+  });
+}
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>
