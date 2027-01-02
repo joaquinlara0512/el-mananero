@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Por qué la Luna no cae sobre la Tierra si la gravedad la atrae? · El Mañanero</title>
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mañanero">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+</head>
+<body class="lectura">
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">El Mañanero</a>
+  <span class="mini-count">8/16</span>
+</header>
+<article class="pieza pieza-fisica">
+  <p class="kicker">Física teórica · Gravedad</p>
+  <p class="leccion-n">Lección 3 de 71</p>
+  <h1 class="pieza-titular">¿Por qué la Luna no cae sobre la Tierra si la gravedad la atrae?</h1>
+  <div class="en-frase"><h2>En una frase</h2><p>Una órbita es el equilibrio exacto entre la caída libre y el impulso lateral, permitiendo que un cuerpo caiga perpetuamente sin llegar nunca al suelo.</p></div>
+  <div class="pieza-cuerpo">
+<p>Desde la infancia aceptamos que todo objeto lanzado al aire debe regresar al suelo. Si la gravedad terrestre atrae a la Luna con la misma naturaleza que a una manzana, es natural cuestionar por qué nuestro satélite no termina colisionando contra nosotros. La física nos explica que esta caída no se detiene, pero el resultado es distinto a nuestra experiencia cotidiana.</p><p>Lo cierto es que la Luna se encuentra en un estado de caída libre constante hacia el centro de la Tierra. No obstante, posee una velocidad lateral tan alta que, mientras desciende, la superficie del planeta se curva bajo ella. Esto la mantiene siempre en una trayectoria cerrada, ya sea circular o elíptica, evitando que el impacto se produzca realmente.</p><p>Isaac Newton reveló en su obra Principia que la fuerza que retiene a los astros en sus órbitas es la misma que actúa en el ámbito terrestre. Una órbita ocurre cuando el movimiento hacia adelante compensa la atracción gravitatoria. Esta unificación de leyes terminó con la antigua idea de que el cielo y la Tierra se regían por principios científicos diferentes.</p><p>Este fenómeno permite hoy la existencia de satélites geoestacionarios que, como anticipó Arthur C. Clarke, parecen colgar inmóviles sobre un punto fijo del ecuador. Entender las órbitas es comprender que el equilibrio del cosmos depende de una caída que nunca se consuma. El movimiento orbital es, en esencia, el arte de fallar el suelo de manera permanente.</p>  </div>
+  <aside class="imaginalo"><h2>Imagínalo así</h2><p>Es como lanzar una pelota con tanta potencia que, al descender, la Tierra se curva justo antes del impacto, obligando al objeto a dar la vuelta al mundo sin tocarlo.</p></aside>
+  <aside class="importa"><h2>Para recordar</h2><p>Orbitar no es evitar la gravedad, sino moverse tan rápido que el suelo desaparece antes de que podamos alcanzarlo.</p></aside>
+  <p class="manana"><span>Mañana</span>Las mareas: la gravedad que estira</p>
+  <div class="fuentes">
+    <h2>Fuentes para profundizar</h2>
+    <ul><li><a href="https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/" target="_blank" rel="noopener noreferrer">NASA ↗</a></li><li><a href="https://solarsystem.nasa.gov/basics/chapter5-1/" target="_blank" rel="noopener noreferrer">NASA ↗</a></li><li><a href="https://plato.stanford.edu/entries/newton-principia/" target="_blank" rel="noopener noreferrer">Stanford Encyclopedia of Philosophy ↗</a></li></ul>
+  </div>
+</article>
+<nav class="siguiente" aria-label="Navegación entre piezas">
+<a class="nav-prev" href="07.html"><span>‹ Anterior</span>China presenta el borrador de su primera ley integral para regular la inteligencia artificial</a><a class="nav-next" href="09.html"><span>Siguiente ›</span>Gobierno adelanta el Fondo de Inversión Laboral con US$150 millones para obras públicas</a>
+</nav>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('../../sw.js').then(function (reg) {
+    var links = Array.prototype.map.call(document.querySelectorAll('a[data-prefetch]'), function (a) { return a.href; });
+    if (links.length && reg.active) reg.active.postMessage({ type: 'precache', urls: links });
+  });
+}
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>

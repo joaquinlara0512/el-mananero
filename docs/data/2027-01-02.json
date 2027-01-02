@@ -1,0 +1,443 @@
+{
+ "fecha": "2027-01-02",
+ "generado": "2027-01-02T06:24:03.221343+00:00",
+ "modo": "ia",
+ "articulos": [
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina",
+   "titular": "Identifican dos tipos de células cerebrales alteradas en pacientes con depresión",
+   "bajada": "Un estudio post mórtem logró cartografiar la actividad génica a nivel celular, hallando anomalías en neuronas excitadoras y microglía en personas que padecieron el trastorno.",
+   "cuerpo": [
+    "Un equipo liderado por investigadores de la Universidad McGill y el Instituto Douglas ha identificado, por primera vez, dos tipos específicos de células cerebrales que presentan alteraciones significativas en su actividad génica en personas diagnosticadas con depresión mayor. El hallazgo aporta nuevas luces sobre los mecanismos biológicos subyacentes a esta patología, la cual afecta a más de 264 millones de personas a nivel global.",
+    "El estudio, publicado en la revista Nature Genetics, analizó tejido cerebral post mórtem proveniente del Banco de Cerebros Douglas-Bell Canadá. La muestra incluyó a 100 individuos: 59 personas que padecieron depresión y 41 controles sin el trastorno. Mediante técnicas genómicas avanzadas de perfilado de accesibilidad a la cromatina en núcleos individuales, los autores evaluaron el ADN y ARN de miles de células para aislar las variaciones específicas de cada población celular.",
+    "Los resultados mostraron cambios marcados en dos grupos celulares particulares. El primero corresponde a un tipo específico de neuronas excitadoras encargadas de regular el estado de ánimo y la respuesta ante el estrés. El segundo es un subtipo de microglía, las células inmunitarias residentes en el cerebro que procesan los desechos celulares y regulan los procesos inflamatorios.",
+    "La alteración conjunta observada en ambos tipos celulares sugiere que la depresión no responde únicamente a un desequilibrio en las redes de señalización neuronal, sino también a disfunciones en el sistema inmunitario cerebral. Según el doctor Gustavo Turecki, autor principal del estudio, estos datos confirman que la depresión involucra cambios biológicos medibles y no únicamente factores emocionales.",
+    "Pese a la relevancia de los hallazgos, el estudio presenta limitaciones asociadas a su carácter observacional y al empleo de tejido post mórtem. Los investigadores señalaron que la siguiente fase se centrará en evaluar cómo estas alteraciones genéticas inciden directamente en la función cerebral y si es posible desarrollar tratamientos dirigidos a estas células específicas."
+   ],
+   "importa": "Aporta evidencia sólida sobre las bases biológicas de la depresión, lo que abre el camino hacia tratamientos más precisos y menos estigmatizantes para este trastorno.",
+   "fuente": "Health & Medicine News -- ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+   "titulo_original": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+   "imagen": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
+   "publicado": "2027-01-01T12:53:41+00:00",
+   "idioma_original": "en",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "Seremi de Salud confirma cuarto sumario sanitario a minera Los Bronces",
+   "bajada": "La autoridad sanitaria abrió un nuevo procedimiento focalizado en salud ocupacional, en medio de la contingencia que afecta a la cuenca del río Mapocho.",
+   "cuerpo": [
+    "La Secretaría Regional Ministerial (Seremi) de Salud de la Región Metropolitana confirmó la apertura de un cuarto sumario sanitario contra la minera Los Bronces, perteneciente a la compañía Anglo American, producto de los incumplimientos detectados tras la emergencia ambiental en la cuenca del río Mapocho.",
+    "La seremi Pía Venegas detalló que este último procedimiento administrativo se inició el 29 de diciembre y está centrado en materias de salud ocupacional. Los sumarios previos fueron cursados el 26 de noviembre, el 1 y el 19 de diciembre, convirtiendo a la autoridad sanitaria en la primera institución pública en actuar contra la faena.",
+    "El organismo mantendrá fiscalizaciones en las instalaciones mineras y áreas colindantes para resguardar la salud de los trabajadores y la población expuesta. Asimismo, continuarán las tomas de muestras en predios agrícolas del sector para constatar la inocuidad alimentaria y garantizar la seguridad de los productos de consumo masivo."
+   ],
+   "importa": "La fiscalización sanitaria sobre la actividad minera en la cuenca es clave para prevenir riesgos biológicos y químicos en los alimentos y el entorno de la Región Metropolitana.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/seremi-de-salud-confirma-cuarto-sumario-sanitario-contra-los-bronces/",
+   "titulo_original": "Seremi de Salud confirma cuarto sumario sanitario contra Los Bronces",
+   "imagen": "https://www.latercera.com/resizer/v2/VURDR67C2NBCJDUTYYWRECKUDM.jpg?auth=b9749aa7a5626f04190dfb16e192c4c6e7ae2a8ac686cca10073a0f74a55c4ca&smart=true&width=1200&height=900",
+   "publicado": "2027-01-01T22:20:23+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "medicina",
+   "seccion_nombre": "Medicina y salud",
+   "cupo": "medicina_chile",
+   "titular": "Minería descarta bajar la guardia y prevé menor riesgo de racionamiento de agua",
+   "bajada": "El ministro Daniel Mas aseguró que los parámetros del río Mapocho suman seis días bajo la norma para la captación de agua potable, aunque las exigencias a Anglo American persisten.",
+   "cuerpo": [
+    "El ministro de Minería, Daniel Mas, encabezó un nuevo balance respecto a la contaminación del río Mapocho ocasionada por los derrames de la minera Los Bronces, de Anglo American, iniciados a fines de noviembre. La autoridad enfatizó que, aunque los niveles de riesgo han disminuido, las exigencias regulatorias sobre la compañía se mantendrán hasta el pleno cumplimiento de sus obligaciones.",
+    "En cuanto al suministro hídrico de la capital, el titular de la cartera informó que los monitoreos en el curso de agua registran seis días consecutivos por debajo del límite normativo. Esta condición permite a la empresa Aguas Andinas mantener la captación para agua potable en niveles seguros, reduciendo de forma sostenida la posibilidad de aplicar cortes o racionamientos en la ciudad.",
+    "El ministro remarcó que las urgencias actuales se centran en contener el impacto ambiental y asegurar la calidad del agua, tras lo cual se iniciarán los planes de remediación del lecho del río. Mas fue enfático en señalar que se aplicará todo el rigor de la ley sobre la empresa responsable de la contingencia."
+   ],
+   "importa": "El seguimiento técnico del río asegura la estabilidad del suministro de agua potable y la exigencia de remediación ambiental en la Región Metropolitana.",
+   "fuente": "The Clinic",
+   "url": "https://www.theclinic.cl/2027/01/01/el-sueno-es-que-vamos-a-recuperar-el-mapocho-ministro-mas-asegura-que-no-bajaran-la-guardia-ante-contaminacion-del-rio/",
+   "titulo_original": "“El sueño es que vamos a recuperar el Mapocho”: Ministro Mas asegura que no ‘bajarán la guardia’ ante contaminación del río",
+   "imagen": "https://static.theclinic.cl/media/og-watermarked/20270101-1841075-rio-mapocho-4.jpg",
+   "publicado": "2027-01-01T17:42:33+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Jeannette Jara cuestiona la política económica del Gobierno ante las cifras de desempleo",
+   "bajada": "La excandidata presidencial atribuyó la agudización del desempleo al alza de los combustibles y criticó la falta de valor agregado en el modelo productivo del país.",
+   "cuerpo": [
+    "La excandidata presidencial del Partido Comunista y exministra del Trabajo, Jeannette Jara, abordó públicamente los últimos indicadores de empleo entregados por el Instituto Nacional de Estadísticas (INE), los cuales situaron la tasa de desocupación en un 9,7% para el trimestre móvil septiembre-noviembre. Durante la tradicional actividad del Caldillo de Congrio de su colectividad, la exautoridad apuntó a las decisiones económicas del Ejecutivo como un factor determinante en la evolución del mercado laboral.",
+    "En sus declaraciones, Jara responsabilizó de manera directa al denominado «bencinazo» implementado bajo la administración del Presidente José Antonio Kast por acelerar la desocupación en el país. Según la dirigente, este incremento en los costos de los combustibles generó una agudización severa de las dificultades económicas que enfrentan los trabajadores, situación que requiere, a su juicio, un esfuerzo y una estrategia de carácter nacional para la creación de nuevos puestos de trabajo.",
+    "Asimismo, la exsecretaria de Estado sostuvo que el debate público sobre el desempleo ha omitido una discusión de fondo respecto al modelo de desarrollo productivo chileno. En este sentido, señaló que la economía nacional continúa supeditada a la exportación de materias primas sin procesamiento ni agregación de valor local, al tiempo que cuestionó los intentos de relativizar avances normativos como la ley de 40 horas laborales o las rebajas tributarias dirigidas a los sectores de mayores ingresos.",
+    "Finalmente, Jara tuvo palabras para el desempeño del actual ministro del Trabajo, Diego Schalper. Junto con manifestar sus deseos de éxito en la gestión por el impacto directo que esta tiene en el bienestar de la ciudadanía, la excandidata planteó que el nuevo titular de la cartera enfrenta el desafío de pasar del rol fiscalizador y de debate parlamentario a la ejecución de políticas públicas concretas, en un escenario donde persisten tensiones por el financiamiento estatal."
+   ],
+   "importa": "Permite analizar la tensión entre las políticas de costo de vida y las dinámicas del mercado laboral desde la perspectiva de la oposición.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/jeannette-jara-apunta-al-bencinazo-de-kast-por-alza-del-desempleo-genero-una-agudizacion-tremenda/",
+   "titulo_original": "Jeannette Jara apunta al “bencinazo” de Kast por alza del desempleo: “Generó una agudización tremenda”",
+   "imagen": "https://www.latercera.com/resizer/v2/WCV4VQDKHVCX5KGTWAFQR3RQMA.jpg?auth=fb885e32296265758f6483c450cb0ad8b92de43af0c2cc453f488ee1fb827f5c&smart=true&width=5400&height=3601",
+   "publicado": "2027-01-01T21:25:32+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "chile",
+   "titular": "Cristóbal Saavedra renuncia a la Delegación Provincial de Chacabuco tras graves acusaciones",
+   "bajada": "El Ejecutivo aceptó la dimisión de la autoridad tras hacerse públicas denuncias de coimas y extorsión vinculadas a patentes de alcoholes.",
+   "cuerpo": [
+    "El Gobierno confirmó la salida del delegado presidencial provincial de Chacabuco, Cristóbal Saavedra, cuya renuncia fue formalizada y aceptada por el Presidente José Antonio Kast este último día del año. La repartición del Interior oficializó la decisión mediante un breve comunicado público donde se agradeció el desempeño de la saliente autoridad en la Región Metropolitana.",
+    "La dimisión de Saavedra ocurre solo 24 horas después de que se divulgaran antecedentes que lo vinculan a presuntos delitos de cohecho y extorsión relacionados con la emisión de patentes de alcohol en la comuna de Ñuñoa. Ante su vacancia, la delegación provincial será asumida de manera subrogante por Gastón Lebuy, quien se desempeñaba como delegado de Melipilla.",
+    "Con este alejamiento, el ajuste de equipos en la administración central y territorial alcanza un total de al menos 66 autoridades salientes entre ministros, secretarios regionales ministeriales y delegados durante el primer año de mandato presidencial."
+   ],
+   "importa": "El caso evidencia los controles de probidad pública y la alta rotación de autoridades en el primer año del Ejecutivo.",
+   "fuente": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/31/nueva-renuncia-en-el-gobierno-delegado-provincial-de-chacabuco-cristobal-saavedra-deja-el-cargo/",
+   "titulo_original": "Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo",
+   "imagen": "https://static.theclinic.cl/media/og-watermarked/20261231-1841015-whatsapp-image-2026-12-31-at-18-53-27.jpg",
+   "publicado": "2026-12-31T21:35:27+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "actualidad",
+   "seccion_nombre": "Chile y actualidad",
+   "cupo": "mundo",
+   "titular": "Estados Unidos e Israel ejecutan una masiva ofensiva conjunta contra objetivos en Irán",
+   "bajada": "La operación combinada con misiles y drones ha impactado Teherán e Isfahán, en medio de represalias iranias y el estado de alerta general en Medio Oriente.",
+   "cuerpo": [
+    "Estados Unidos e Israel iniciaron una amplia serie de ataques coordinados contra territorio iraní mediante el despliegue de misiles, medios aéreos y aeronaves no tripuladas. La ofensiva, confirmada por el presidente estadounidense Donald Trump, alcanzó múltiples puntos estratégicos, entre ellos Teherán, Mashhad e Isfahán, esta última conocida por albergar instalaciones clave del programa nuclear de la República Islámica.",
+    "Desde el gobierno israelí, el primer ministro Gadi Eisenkot advirtió que las acciones militares responden al agotamiento de la vía diplomática ante el avance de las capacidades nucleares iranias. Eisenkot señaló que la campaña podría transformarse en un esfuerzo prolongado con días complejos para la región, mientras las Fuerzas de Defensa de Israel activaron los sistemas de alerta en todo su territorio ante el inicio de respuestas con misiles desde Irán.",
+    "Los impactos de la escalada se han extendido rápidamente por el espacio aéreo del Golfo Pérsico y sus inmediaciones. Autoridades de Arabia Saudita, Jordania, Kuwait y Emiratos Árabes Unidos reportaron la interceptación de proyectiles y la activación de maniobras defensivas, en tanto que en territorio israelí se registraron al menos 17 personas heridas por la caída de restos de misiles interceptados.",
+    "Fuentes de inteligencia señalan que las incursiones habrían tenido entre sus objetivos a altas figuras del régimen en Teherán, en un escenario atravesado por el reciente deceso del ayatolá Alí Jamenei en febrero pasado. Los medios estatales iraníes reportaron además la muerte de Saeed Jalili, exjefe negociador nuclear y asesor cercano a la cúpula directiva, mientras la población civil de las principales urbes de la región permanece en situación de extrema tensión."
+   ],
+   "importa": "La intensificación del conflicto armado en Medio Oriente incrementa la volatilidad geopolítica y genera riesgos inmediatos sobre los mercados energéticos globales.",
+   "fuente": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+   "titulo_original": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd76/live/6a80dfc0-0639-11f2-ada5-3501e4b0fefc.jpg",
+   "publicado": "2027-01-01T23:31:14+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "ciencia",
+   "seccion_nombre": "Ciencia y tecnología",
+   "cupo": "ciencia",
+   "titular": "China presenta el borrador de su primera ley integral para regular la inteligencia artificial",
+   "bajada": "El proyecto de 81 artículos busca fomentar la innovación tecnológica al tiempo que establece controles por niveles de riesgo, posicionando a Pekín en la carrera global por la gobernanza de esta herramienta estratégica.",
+   "cuerpo": [
+    "El gigante asiático ha dado un paso determinante en su estrategia de desarrollo tecnológico tras someter a la primera revisión del Comité Permanente de la Asamblea Popular Nacional el proyecto de su primera norma integral sobre inteligencia artificial. El texto preliminar, compuesto por seis capítulos y 81 artículos, propone articular el respaldo estatal a la investigación, las aplicaciones y la industria con un mecanismo de coordinación nacional diseñado para evaluar y mitigar el impacto social de estas tecnologías.",
+    "La iniciativa regulatoria adopta un modelo de supervisión estructurado por niveles de riesgo y categorías, en una línea similar a la legislación aprobada por la Unión Europea. A través de este esquema, las autoridades chinas pretenden prevenir contingencias durante todo el ciclo de vida de los desarrollos, estableciendo principios éticos obligatorios, responsabilidades legales por incumplimientos en materia de seguridad y requerimientos reforzados para los sistemas encuadrados como «IA clave».",
+    "Hasta el momento, Pekín disponía de un entramado normativo de alcance acotado a problemas específicos: reglas sobre servicios generativos de texto, audio, imagen y video vigentes desde 2023, disposiciones sobre asistentes interactivos y la exigencia de etiquetar contenidos sintéticos a partir de 2025. Sin embargo, la potencia asiática carecía de una ley marco capaz de unificar iniciativas de integración industrial y medidas educativas, tales como la incorporación de tokens como material académico en diversos campus universitarios.",
+    "El alcance del proyecto trasciende las fronteras continentales, ya que la agencia estatal Xinhua lo define como una norma fundamental destinada a cimentar la gobernanza nacional y proyectar un sistema internacional de reglas elaborado junto con otros estados. De este modo, China procura no solo normar el despliegue tecnológico dentro de su territorio, sino también asegurar una posición determinante en las negociaciones de futuros tratados e instrumentos de regulación global.",
+    "Pese al hito que representa la presentación de este borrador, la información disponible aún deja incógnitas de peso respecto a qué tecnologías serán consideradas críticas, las obligaciones puntuales que asumirán las empresas del sector y las sanciones asociadas a eventuales infracciones. Tras su ingreso al parlamento el pasado lunes 28 de diciembre, el texto deberá someterse a rondas de consultas y posibles modificaciones legislativas, en un proceso que por ahora carece de un calendario oficial de aprobación."
+   ],
+   "importa": "El establecimiento de un marco regulatorio integral en China redefinirá los estándares globales de seguridad y cumplimiento para la industria tecnológica internacional.",
+   "fuente": "Xataka",
+   "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+   "titulo_original": "China cambia las reglas de la IA: prepara una ley con 81 artículos para controlar la tecnología que quiere dominar",
+   "imagen": "https://i.blogs.es/93113a/iaaa/840_560.jpeg",
+   "publicado": "2027-01-01T11:00:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "fisica",
+   "seccion_nombre": "Física teórica",
+   "cupo": "fisica",
+   "titular": "¿Por qué la Luna no cae sobre la Tierra si la gravedad la atrae?",
+   "bajada": "Una órbita es el equilibrio exacto entre la caída libre y el impulso lateral, permitiendo que un cuerpo caiga perpetuamente sin llegar nunca al suelo.",
+   "cuerpo": [
+    "Desde la infancia aceptamos que todo objeto lanzado al aire debe regresar al suelo. Si la gravedad terrestre atrae a la Luna con la misma naturaleza que a una manzana, es natural cuestionar por qué nuestro satélite no termina colisionando contra nosotros. La física nos explica que esta caída no se detiene, pero el resultado es distinto a nuestra experiencia cotidiana.",
+    "Lo cierto es que la Luna se encuentra en un estado de caída libre constante hacia el centro de la Tierra. No obstante, posee una velocidad lateral tan alta que, mientras desciende, la superficie del planeta se curva bajo ella. Esto la mantiene siempre en una trayectoria cerrada, ya sea circular o elíptica, evitando que el impacto se produzca realmente.",
+    "Isaac Newton reveló en su obra Principia que la fuerza que retiene a los astros en sus órbitas es la misma que actúa en el ámbito terrestre. Una órbita ocurre cuando el movimiento hacia adelante compensa la atracción gravitatoria. Esta unificación de leyes terminó con la antigua idea de que el cielo y la Tierra se regían por principios científicos diferentes.",
+    "Este fenómeno permite hoy la existencia de satélites geoestacionarios que, como anticipó Arthur C. Clarke, parecen colgar inmóviles sobre un punto fijo del ecuador. Entender las órbitas es comprender que el equilibrio del cosmos depende de una caída que nunca se consuma. El movimiento orbital es, en esencia, el arte de fallar el suelo de manera permanente."
+   ],
+   "importa": "Orbitar no es evitar la gravedad, sino moverse tan rápido que el suelo desaparece antes de que podamos alcanzarlo.",
+   "fuente": "NASA",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+   "titulo_original": "Órbitas: por qué la Luna está siempre cayendo y nunca llega",
+   "imagen": null,
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "curso": {
+    "id": "fisica",
+    "etiqueta": "Física teórica",
+    "leccion": 3,
+    "total": 71,
+    "ambito": "Gravedad",
+    "concepto": "Órbitas: por qué la Luna está siempre cayendo y nunca llega",
+    "caja": "Es como lanzar una pelota con tanta potencia que, al descender, la Tierra se curva justo antes del impacto, obligando al objeto a dar la vuelta al mundo sin tocarlo.",
+    "caja_titulo": "Imagínalo así",
+    "final_titulo": "Para recordar",
+    "manana": "Las mareas: la gravedad que estira",
+    "fuentes": [
+     {
+      "nombre": "NASA",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/"
+     },
+     {
+      "nombre": "NASA",
+      "url": "https://solarsystem.nasa.gov/basics/chapter5-1/"
+     },
+     {
+      "nombre": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/newton-principia/"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_chile",
+   "titular": "Gobierno adelanta el Fondo de Inversión Laboral con US$150 millones para obras públicas",
+   "bajada": "La iniciativa proyecta la creación de al menos 25.000 empleos directos e indirectos, en un escenario donde la tasa de desocupación cayó del 10%, pero aún mantiene a un millón de personas sin trabajo.",
+   "cuerpo": [
+    "El gobierno del Presidente José Antonio Kast anunció una inversión de US$150 millones destinada a la ejecución de 110 nuevos proyectos de obras públicas y de la Subsecretaría de Desarrollo Regional (Subdere). La medida constituye un adelanto del denominado “Fondo de Inversión Laboral”, un plan integral que busca dinamizar el mercado de trabajo y cuyos detalles finales serán dados a conocer durante la próxima semana.",
+    "El anuncio se formalizó tras una reunión entre el ministro del Trabajo y Previsión Social, Diego Schalper, el mandatario y el ministro secretario general de Gobierno, Gonzalo Arenas. Estos recursos forman parte de los 550 mil millones de pesos adicionales previamente anunciados para subsidios al empleo, los cuales han sido reestructurados por la cartera ministerial para dar forma a una agenda de reactivación enfocada mayoritariamente en el segmento juvenil.",
+    "El despliegue de las obras se suma a una estructura ya existente: los proyectos anunciados complementarán a los 241 trazados del Plan Chile Despega y a más de 600 iniciativas de la Subdere. Para coordinar su ejecución, se conformarán equipos de trabajo interministeriales entre Trabajo, Hacienda y Economía, articulados con carteras sectoriales como Obras Públicas, Vivienda, Salud y Educación.",
+    "Según las estimaciones de las autoridades, el plan impulsará la creación de al menos 25.000 puestos de trabajo. Para garantizar la transparencia y la trazabilidad de los empleos generados, la autoridad laboral informó que a partir de 2027 operará el portal digital “Más y Mejores Empleos”, plataforma en la cual la ciudadanía podrá realizar el seguimiento en línea de las obras y sus contrataciones asociadas.",
+    "La medida coincide con un escenario económico complejo. Aunque la tasa de desempleo logró descender del 10% y quebró una racha de cuatro meses consecutivos de caídas en la creación de puestos laborales, el mercado nacional todavía registra la cifra crítica de un millón de personas desocupadas. Como parte de los ajustes estructurales, el Ejecutivo ingresará además una indicación sustitutiva para reformar el Sence, priorizando la reconversión laboral, el impacto de la inteligencia artificial y el fortalecimiento de la educación técnico-profesional."
+   ],
+   "importa": "La aceleración de la inversión pública y la reforma al Sence impactan directamente en la dinámica del mercado laboral del país y en las oportunidades de empleo.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/gobierno-adelanta-parte-de-su-nuevo-plan-laboral-y-anuncia-inversion-de-us150-millones-para-impulsar-nuevos-proyectos/",
+   "titulo_original": "Gobierno adelanta parte de su nuevo plan laboral y anuncia inversión de US$150 millones para impulsar nuevos proyectos",
+   "imagen": "https://www.latercera.com/resizer/v2/BPABKH32LJBPXP6TEPDSH26KVM.JPG?auth=036cd0e4feed18d4eb5aac742ea744a49d433914d4dab77b179abd8b364501cf&smart=true&width=5184&height=3456",
+   "publicado": "2026-12-31T19:16:19+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "economia",
+   "seccion_nombre": "Economía y sociedad",
+   "cupo": "economia_mundo",
+   "titular": "Estados Unidos eleva al 35% los aranceles a los vehículos importados desde Canadá",
+   "bajada": "Donald Trump firmó dos órdenes ejecutivas que intensifican el conflicto comercial norteamericano, mientras Ottawa advierte sobre eventuales represalias por violaciones al T-MEC.",
+   "cuerpo": [
+    "En un nuevo episodio de tensión comercial en Norteamérica, el presidente de Estados Unidos, Donald Trump, firmó dos órdenes ejecutivas destinadas a reestructurar la industria automotriz regional. La primera disposición incrementa del 25% al 35% las tarifas arancelarias aplicadas a automóviles, camiones y repuestos importados desde Canadá, medida que entrará en vigor una semana después de su publicación formal.",
+    "El alza tarifaria impactará directamente a las exportaciones canadienses, incluyendo aquellos vehículos y componentes que hasta ahora ingresaban bajo los marcos de preferencia del Tratado entre México, Estados Unidos y Canadá (T-MEC). La decisión materializa la amenaza realizada por Washington a fines de agosto, luego de que ambas naciones no lograran alcanzar un acuerdo en sus negociaciones bilaterales.",
+    "De forma paralela, la Casa Blanca oficializó una segunda orden ejecutiva que establece una tasa arancelaria preferencial del 10% para cualquier fabricante automotriz —independiente de su país de origen— que inicie trámites para instalar o expandir plantas de producción en territorio estadounidense antes de que concluya el año 2027.",
+    "Desde la administración estadounidense señalaron que ambas iniciativas buscan acelerar la magnitud de la inversión interna en el sector industrial, con el objetivo de fortalecer la base manufacturera local y reducir los riesgos que la dependencia de la producción extranjera representa para la seguridad nacional de Estados Unidos.",
+    "La respuesta de las autoridades canadienses no se hizo esperar. El primer ministro de Canadá, Mark Carney, acusó a la administración estadounidense de vulnerar abiertamente los compromisos contraídos en el T-MEC y advirtió que su gobierno aplicará medidas de represalia proporcional si la Casa Blanca concreta la entrada en vigencia de las nuevas barreras tarifarias."
+   ],
+   "importa": "El incremento del proteccionismo automotriz en Norteamérica distorsiona las cadenas globales de valor e impacta el comercio exterior multilateral.",
+   "fuente": "Deutsche Welle: DW.COM - Economía",
+   "url": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-eco-1009-xml-mrss",
+   "titulo_original": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
+   "imagen": "https://static.dw.com/image/71521189_6.jpg",
+   "publicado": "2026-12-31T23:45:00+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "cultura",
+   "titular": "Teatro a Mil 2027 destaca seis obras nacionales que cruzan clásicos, circo y crítica social",
+   "bajada": "La 34ª edición del festival, que se realizará del 3 al 24 de enero de 2027, incluye montajes de dramaturgos como Gabriel Calderón, August Strindberg y Nicolás Lange, junto a espectáculos inspirados en el universo musical de Mon Laferte.",
+   "cuerpo": [
+    "La 34ª edición del Festival Internacional Teatro a Mil, que se llevará a cabo entre el 3 y el 24 de enero de 2027, presentó una selección de seis producciones vinculadas a creadores y compañías chilenas. La programación abarca desde la relectura de clásicos teatrales hasta propuestas interdisciplinarias de gran formato, abordando problemáticas contemporáneas como el poder, la discriminación y la frustración social.",
+    "En el ámbito dramatúrgico clásico y contemporáneo, destaca Historia de un jabalí (o algo de Ricardo III), obra del uruguayo Gabriel Calderón bajo la dirección de Cristián Plana, donde Francisco Reyes y Marcelo Alonso reflexionan sobre la ambición. Asimismo, Acreedores, texto de August Strindberg adaptado y dirigido por Alexis Moreno, reúne a Reyes, Trinidad González y Mario Horton para examinar la manipulación y los celos en las relaciones de poder.",
+    "Las tensiones de la sociedad actual se reflejan en Ojitos de cordero, coproducción dirigida por los chilenos Pablo Manzi y Andreina Olivari junto a la Comedia Nacional de Montevideo, que explora el significado de ser víctima hoy. Por su parte, el dramaturgo Nicolás Lange presenta la coproducción chileno-neerlandesa The Killing of the First Person, que conecta la persecución homosexual en la Florencia del siglo XV con expresiones contemporáneas de homofobia.",
+    "El mapa creativo del encuentro suma lenguajes escénicos con Te amo, espectáculo de circo contemporáneo dirigido por el australiano Yaron Lifschitz junto a un elenco local, que traslada el imaginario emocional de Mon Laferte a la acrobacia. Finalmente, la compañía La Re-sentida, bajo la dirección de Marco Layera, exhibe Un carnaval de fracasos, montaje que aborda la frustración colectiva a través del humor, el movimiento y la crítica social.",
+    "El festival es presentado por Fundación Teatro a Mil y Escondida | BHP, posicionándose nuevamente como uno de los hitos culturales de la temporada estival en el país. La información detallada sobre funciones y venta de entradas se encuentra disponible en su plataforma oficial."
+   ],
+   "importa": "Ofrece un panorama anticipado de las principales propuestas escénicas que marcarán la cartelera estival, abordando dilemas éticos, sociales y afectivos del presente.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/teatro-a-mil-2027-en-6-obras-destacadas-del-universo-de-shakespeare-a-un-circo-inspirado-en-mon-laferte/",
+   "titulo_original": "Teatro a Mil 2027 en 6 obras destacadas: del universo de Shakespeare a un circo inspirado en Mon Laferte",
+   "imagen": "https://www.latercera.com/resizer/v2/QAHWEYJ6HJBTFAEXD3JM5NQKEY.jpg?auth=a35f6ecd579b83999151795b33a607e340dd34f6eccebabf1a661eeeaa636137&smart=true&width=1824&height=1216",
+   "publicado": "2027-01-01T20:09:37+00:00",
+   "idioma_original": "es",
+   "nota": null
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "literatura",
+   "titular": "La Odisea: el viaje del retorno y el triunfo de la astucia",
+   "bajada": "El poema homérico relata los diez años de regreso de Odiseo a Ítaca, donde la astucia reemplaza a la fuerza bruta de la guerra.",
+   "cuerpo": [
+    "La Odisea es un poema épico atribuido a Homero y compuesto hacia el siglo VIII a. C. Narra los diez años de viaje que emprende el rey Odiseo para volver a Ítaca tras la guerra de Troya.",
+    "A diferencia de la Ilíada, la obra abandona las hazañas bélicas para centrarse en el nostos o regreso al hogar. Su héroe no triunfa por la fuerza física, sino por su mētis o astucia práctica frente a dificultades impuestas por dioses como Poseidón.",
+    "El texto aborda además el valor de la hospitalidad y concede un rol destacado a mujeres y esclavos. Con el tiempo, este relato fundacional dio forma a la identidad cultural del mundo griego y de la literatura occidental."
+   ],
+   "importa": "La Odisea fijó en la literatura la idea de que el verdadero viaje no busca la conquista, sino la tenacidad de volver al hogar.",
+   "fuente": "Wikipedia en español",
+   "url": "https://es.wikipedia.org/wiki/Odisea",
+   "titulo_original": "La Odisea: el largo regreso a casa",
+   "imagen": null,
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "curso": {
+    "id": "literatura",
+    "etiqueta": "Literatura",
+    "leccion": 3,
+    "total": 59,
+    "ambito": "Antigüedad",
+    "concepto": "La Odisea: el largo regreso a casa",
+    "caja": "Preste especial atención a los cantos IX al XII, conocidos como los apólogos, donde el propio Odiseo narra sus aventuras y su enfrentamiento con el cíclope Polifemo.",
+    "caja_titulo": "Por dónde empezar",
+    "final_titulo": "Para recordar",
+    "manana": "Safo: la poeta de la isla de Lesbos",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia en español",
+      "url": "https://es.wikipedia.org/wiki/Odisea"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "cultura_general",
+   "titular": "¿Cómo funcionaba la democracia original de Atenas?",
+   "bajada": "Un sistema de gobierno directo donde los ciudadanos ejercían el poder de forma personal, sin intermediarios ni representantes políticos.",
+   "cuerpo": [
+    "La democracia ateniense surgió en la antigua Grecia como un modelo político donde el poder residía en el «demos» o pueblo. Figuras como Solón y Clístenes fueron claves para transformar un Estado aristocrático en una comunidad de ciudadanos activos.",
+    "A diferencia de nuestras democracias modernas, este era un sistema directo en el que no se elegían representantes para legislar. Los varones libres participaban personalmente en las asambleas y tomaban decisiones ejecutivas sin delegar su voto en terceros.",
+    "Aunque el sistema excluía a mujeres, esclavos y extranjeros, alcanzó niveles de participación ciudadana nunca antes vistos en la historia. El experimento terminó bajo la hegemonía macedonia en el 322 a. C., pero consolidó la idea de que el gobierno pertenece a quienes lo integran."
+   ],
+   "importa": "La democracia en Atenas no era una elección de líderes, sino el ejercicio directo y personal de la soberanía.",
+   "fuente": "Wikipedia en español",
+   "url": "https://es.wikipedia.org/wiki/Democracia_ateniense",
+   "titulo_original": "La democracia ateniense",
+   "imagen": null,
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "curso": {
+    "id": "cultura_general",
+    "etiqueta": "Cultura general",
+    "leccion": 3,
+    "total": 50,
+    "ambito": "Civilizaciones",
+    "concepto": "La democracia ateniense",
+    "caja": "Las opiniones de los votantes en las asambleas solían estar influenciadas por las sátiras políticas que los poetas cómicos presentaban en los teatros de la ciudad.",
+    "caja_titulo": "Un dato curioso",
+    "final_titulo": "Para recordar",
+    "manana": "El Imperio romano",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia en español",
+      "url": "https://es.wikipedia.org/wiki/Democracia_ateniense"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "cultura",
+   "seccion_nombre": "Cultura",
+   "cupo": "cultura_chile",
+   "titular": "¿Qué revelan los gigantescos moáis de Rapa Nui?",
+   "bajada": "Esculpidos entre los siglos VIII y XVII, los moáis representan a los antepasados nativos y marcan la historia de Rapa Nui.",
+   "cuerpo": [
+    "Los moáis son estatuas monolíticas humanoides labradas por los antiguos habitantes de Rapa Nui. La mayoría de las más de novecientas piezas conocidas se esculpieron en la toba volcánica del cerro Rano Raraku.",
+    "Estas figuras representaban a ancestros difuntos instalados sobre plataformas ceremoniales llamadas ahu para proyectar su poder sobrenatural. Al colocarles ojos de coral y pupilas de roca, se convertían en rostros vivientes de los antepasados.",
+    "La interrupción de su labrado dejó vestigios fascinantes como canteras abandonadas y rutas de transporte talladas en la roca. Además, estudios recientes vinculan la ubicación de estas estatuas con la presencia de fuentes de agua potable."
+   ],
+   "importa": "Los moáis no solo honraban la memoria de los ancestros, sino que ordenaban el espacio territorial y sagrado de la isla.",
+   "fuente": "Wikipedia en español",
+   "url": "https://es.wikipedia.org/wiki/Mo%C3%A1i",
+   "titulo_original": "Rapa Nui y los moáis",
+   "imagen": null,
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "curso": {
+    "id": "cultura_chile",
+    "etiqueta": "Cultura de Chile",
+    "leccion": 3,
+    "total": 46,
+    "ambito": "Pueblos originarios",
+    "concepto": "Rapa Nui y los moáis",
+    "caja": "En 1978, la restauración del ahu Nau-Nau confirmó que las estatuas llevaban en sus cavidades oculares placas de coral a modo de ojos.",
+    "caja_titulo": "Un dato curioso",
+    "final_titulo": "Para recordar",
+    "manana": "El pueblo aimara",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia en español",
+      "url": "https://es.wikipedia.org/wiki/Mo%C3%A1i"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "filosofia",
+   "seccion_nombre": "Filosofía",
+   "cupo": "filosofia",
+   "titular": "¿El mundo cambia constantemente o el cambio es solo una ilusión?",
+   "bajada": "Heráclito sostuvo que todo fluye sin pausa, mientras Parménides afirmó que la realidad verdadera es única e inmutable.",
+   "cuerpo": [
+    "Al observar nuestro entorno, notamos que las cosas se transforman y envejecen día a día. Surge entonces una pregunta básica sobre la naturaleza de la realidad: ¿todo está en constante flujo o hay algo permanente?",
+    "Heráclito de Éfeso planteó que el mundo es un cambio continuo donde los opuestos coinciden bajo un mismo principio. Por su parte, Parménides de Elea defendió en su poema que la realidad verdadera es única e inmutable.",
+    "Este desacuerdo entre el cambio incesante y la permanencia dio origen a los grandes debates filosóficos. Nos invita a reflexionar si lo que percibimos a diario mediante los sentidos representa la realidad o solo una apariencia."
+   ],
+   "importa": "¿Qué aspectos de su propia vida considera inmutables a pesar del paso del tiempo?",
+   "fuente": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/heraclitus/",
+   "titulo_original": "Heráclito y Parménides: ¿todo cambia o nada cambia?",
+   "imagen": null,
+   "publicado": null,
+   "idioma_original": "es",
+   "nota": null,
+   "curso": {
+    "id": "filosofia",
+    "etiqueta": "Filosofía",
+    "leccion": 3,
+    "total": 60,
+    "ambito": "Los orígenes",
+    "concepto": "Heráclito y Parménides: ¿todo cambia o nada cambia?",
+    "caja": "Al observar un río, notamos que las aguas cambian a cada segundo aunque el cauce parezca mantenerse constante.",
+    "caja_titulo": "Un ejemplo",
+    "final_titulo": "Para pensar hoy",
+    "manana": "Sócrates: el valor de saber que no se sabe",
+    "fuentes": [
+     {
+      "nombre": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/heraclitus/"
+     },
+     {
+      "nombre": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/parmenides/"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "futbol",
+   "seccion_nombre": "Fútbol chileno",
+   "cupo": "futbol",
+   "titular": "Damián Pizarro es detenido tras choque en Peñalolén y Audax evalúa medidas internas",
+   "bajada": "El delantero se vio involucrado en un accidente de tránsito durante los festejos de Año Nuevo. La institución itálica lamentó el hecho y esperará los antecedentes oficiales para tomar decisiones disciplinarias.",
+   "cuerpo": [
+    "El delantero de Audax Italiano, Damián Pizarro, fue detenido tras protagonizar un accidente de tránsito en la avenida Américo Vespucio, en la comuna de Peñalolén. El hecho ocurrió en el marco de los festejos de fin de año y dejó como saldo personas con lesiones de carácter leve y daños materiales. Según los antecedentes preliminares, el atacante formado en Colo Colo fue acusado de haber chocado y posteriormente huido del lugar, en medio de una presunta carrera clandestina.",
+    "A raíz del suceso, el futbolista quedó a disposición de la justicia para su control de detención. Asimismo, se solicitó la concurrencia de la Sección de Investigación de Accidentes de Tránsito (SIAT) de Carabineros para determinar la dinámica exacta del choque en el que se vieron involucrados tres vehículos.",
+    "Pasadas las 21:00 horas, la dirigencia de Audax Italiano emitió un comunicado en sus canales oficiales para manifestarse sobre el incidente. La institución lamentó profundamente lo ocurrido, expresó su solidaridad con los afectados y recalcó que rechaza cualquier conducta que ponga en riesgo la seguridad de las personas, agregando que el jugador ha estado colaborando con la Fiscalía y Carabineros desde las primeras horas.",
+    "Respecto al futuro del deportista, el club de La Florida puntualizó que, respetando el debido proceso, evaluará la situación de manera interna una vez que se conozcan los antecedentes oficiales. El conflicto acontece a días del inicio de la pretemporada del equipo, que afronta una nueva etapa tras la llegada del entrenador argentino Ezequiel Medrán en reemplazo de Patricio Graff."
+   ],
+   "importa": "El hecho compromete la disciplina del plantel itálico y condiciona el arranque de la pretemporada bajo el mando de su nuevo cuerpo técnico.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/audax-evaluara-internamente-la-situacion-la-reaccion-del-club-italico-tras-el-incidente-de-ano-nuevo-de-damian-pizarro/",
+   "titulo_original": "“Audax evaluará internamente la situación”: la reacción del club itálico tras el incidente de año nuevo de Damián Pizarro",
+   "imagen": "https://www.latercera.com/resizer/v2/AO5TCLPMLBDHXDEU4BWSKSTOLA.jpg?auth=04d390f77d252b581ad4cb24b69a11a29f71d58ceaaad41f0ba5fdec1761733a&smart=true&width=1280&height=854",
+   "publicado": "2027-01-02T01:00:52+00:00",
+   "idioma_original": "es",
+   "nota": null
+  }
+ ]
+}

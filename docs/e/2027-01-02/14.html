@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Qué revelan los gigantescos moáis de Rapa Nui? · El Mañanero</title>
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mañanero">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+</head>
+<body class="lectura">
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">El Mañanero</a>
+  <span class="mini-count">14/16</span>
+</header>
+<article class="pieza pieza-fisica">
+  <p class="kicker">Cultura de Chile · Pueblos originarios</p>
+  <p class="leccion-n">Lección 3 de 46</p>
+  <h1 class="pieza-titular">¿Qué revelan los gigantescos moáis de Rapa Nui?</h1>
+  <div class="en-frase"><h2>En una frase</h2><p>Esculpidos entre los siglos VIII y XVII, los moáis representan a los antepasados nativos y marcan la historia de Rapa Nui.</p></div>
+  <div class="pieza-cuerpo">
+<p>Los moáis son estatuas monolíticas humanoides labradas por los antiguos habitantes de Rapa Nui. La mayoría de las más de novecientas piezas conocidas se esculpieron en la toba volcánica del cerro Rano Raraku.</p><p>Estas figuras representaban a ancestros difuntos instalados sobre plataformas ceremoniales llamadas ahu para proyectar su poder sobrenatural. Al colocarles ojos de coral y pupilas de roca, se convertían en rostros vivientes de los antepasados.</p><p>La interrupción de su labrado dejó vestigios fascinantes como canteras abandonadas y rutas de transporte talladas en la roca. Además, estudios recientes vinculan la ubicación de estas estatuas con la presencia de fuentes de agua potable.</p>  </div>
+  <aside class="imaginalo"><h2>Un dato curioso</h2><p>En 1978, la restauración del ahu Nau-Nau confirmó que las estatuas llevaban en sus cavidades oculares placas de coral a modo de ojos.</p></aside>
+  <aside class="importa"><h2>Para recordar</h2><p>Los moáis no solo honraban la memoria de los ancestros, sino que ordenaban el espacio territorial y sagrado de la isla.</p></aside>
+  <p class="manana"><span>Mañana</span>El pueblo aimara</p>
+  <div class="fuentes">
+    <h2>Fuentes para profundizar</h2>
+    <ul><li><a href="https://es.wikipedia.org/wiki/Mo%C3%A1i" target="_blank" rel="noopener noreferrer">Wikipedia en español ↗</a></li></ul>
+  </div>
+</article>
+<nav class="siguiente" aria-label="Navegación entre piezas">
+<a class="nav-prev" href="13.html"><span>‹ Anterior</span>¿Cómo funcionaba la democracia original de Atenas?</a><a class="nav-next" href="15.html"><span>Siguiente ›</span>¿El mundo cambia constantemente o el cambio es solo una ilusión?</a>
+</nav>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('../../sw.js').then(function (reg) {
+    var links = Array.prototype.map.call(document.querySelectorAll('a[data-prefetch]'), function (a) { return a.href; });
+    if (links.length && reg.active) reg.active.postMessage({ type: 'precache', urls: links });
+  });
+}
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿El mundo cambia constantemente o el cambio es solo una ilusión? · El Mañanero</title>
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mañanero">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+</head>
+<body class="lectura">
+<div class="progreso" aria-hidden="true"><span id="bar"></span></div>
+<header class="minibar">
+  <a class="back" href="index.html" aria-label="Volver a la portada">‹ Portada</a>
+  <a class="mini-title" href="index.html">El Mañanero</a>
+  <span class="mini-count">15/16</span>
+</header>
+<article class="pieza pieza-fisica">
+  <p class="kicker">Filosofía · Los orígenes</p>
+  <p class="leccion-n">Lección 3 de 60</p>
+  <h1 class="pieza-titular">¿El mundo cambia constantemente o el cambio es solo una ilusión?</h1>
+  <div class="en-frase"><h2>En una frase</h2><p>Heráclito sostuvo que todo fluye sin pausa, mientras Parménides afirmó que la realidad verdadera es única e inmutable.</p></div>
+  <div class="pieza-cuerpo">
+<p>Al observar nuestro entorno, notamos que las cosas se transforman y envejecen día a día. Surge entonces una pregunta básica sobre la naturaleza de la realidad: ¿todo está en constante flujo o hay algo permanente?</p><p>Heráclito de Éfeso planteó que el mundo es un cambio continuo donde los opuestos coinciden bajo un mismo principio. Por su parte, Parménides de Elea defendió en su poema que la realidad verdadera es única e inmutable.</p><p>Este desacuerdo entre el cambio incesante y la permanencia dio origen a los grandes debates filosóficos. Nos invita a reflexionar si lo que percibimos a diario mediante los sentidos representa la realidad o solo una apariencia.</p>  </div>
+  <aside class="imaginalo"><h2>Un ejemplo</h2><p>Al observar un río, notamos que las aguas cambian a cada segundo aunque el cauce parezca mantenerse constante.</p></aside>
+  <aside class="importa"><h2>Para pensar hoy</h2><p>¿Qué aspectos de su propia vida considera inmutables a pesar del paso del tiempo?</p></aside>
+  <p class="manana"><span>Mañana</span>Sócrates: el valor de saber que no se sabe</p>
+  <div class="fuentes">
+    <h2>Fuentes para profundizar</h2>
+    <ul><li><a href="https://plato.stanford.edu/entries/heraclitus/" target="_blank" rel="noopener noreferrer">Stanford Encyclopedia of Philosophy ↗</a></li><li><a href="https://plato.stanford.edu/entries/parmenides/" target="_blank" rel="noopener noreferrer">Stanford Encyclopedia of Philosophy ↗</a></li></ul>
+  </div>
+</article>
+<nav class="siguiente" aria-label="Navegación entre piezas">
+<a class="nav-prev" href="14.html"><span>‹ Anterior</span>¿Qué revelan los gigantescos moáis de Rapa Nui?</a><a class="nav-next" href="16.html"><span>Siguiente ›</span>Damián Pizarro es detenido tras choque en Peñalolén y Audax evalúa medidas internas</a>
+</nav>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('../../sw.js').then(function (reg) {
+    var links = Array.prototype.map.call(document.querySelectorAll('a[data-prefetch]'), function (a) { return a.href; });
+    if (links.length && reg.active) reg.active.postMessage({ type: 'precache', urls: links });
+  });
+}
+</script>
+<script>
+(function () {
+  var bar = document.getElementById('bar');
+  function upd() { var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; bar.style.width = (m > 0 ? (h.scrollTop / m) * 100 : 100) + '%'; }
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>
